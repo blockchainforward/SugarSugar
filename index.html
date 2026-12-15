@@ -828,6 +828,25 @@ body::before {
 .class-row .class-desc { color: var(--ink-muted); }
 .class-card .class-tag { color: #FF5A66; }
 .class-new { display: inline-block; margin-left: .5rem; padding: .15rem .55rem; border-radius: 999px; background: var(--accent); color: #fff; font-size: .62rem; letter-spacing: .1em; vertical-align: middle; }
+/* Weekly timetable */
+.week-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.wk-day { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+.wk-head { background: linear-gradient(90deg, var(--accent), #6E0010); color: #FFF2E4; font-family: var(--font-h); font-weight: 800; font-size: 1.05rem; text-align: center; padding: .85rem .5rem .2rem; }
+.wk-loc { background: linear-gradient(90deg, var(--accent), #6E0010); color: rgba(255,242,228,.8); font-size: .7rem; letter-spacing: .06em; text-align: center; padding: 0 .5rem .75rem; }
+.wk-body { padding: 1.1rem 1rem 1.25rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+.wk-class { display: block; text-align: center; text-decoration: none; padding: .9rem .6rem; border-radius: 10px; background: var(--bg-raise); border: 1px solid transparent; transition: border-color .2s, transform .2s; }
+.wk-class:hover { border-color: rgba(200,0,26,.6); transform: translateY(-2px); }
+.wk-name { display: block; font-family: var(--font-h); font-weight: 800; font-size: 1.02rem; line-height: 1.2; color: #FFF2E4; }
+.wk-sub { display: block; font-size: .72rem; color: var(--ink-muted); margin-top: .15rem; }
+.wk-time { display: block; margin-top: .45rem; font-size: .9rem; font-weight: 600; color: var(--accent-h); font-variant-numeric: tabular-nums; }
+.wk-level { display: block; margin-top: .2rem; font-size: .72rem; letter-spacing: .04em; color: rgba(255,242,228,.7); }
+.wk-class.beg .wk-name { color: var(--gold); }
+.wk-class.new { border-style: dashed; border-color: rgba(212,144,16,.5); }
+.wk-tag { display: inline-block; margin-top: .45rem; padding: .12rem .5rem; border-radius: 999px; background: var(--gold); color: #1a0a00; font-size: .62rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.wk-key { text-align: center; font-size: .75rem; color: var(--ink-muted); margin-bottom: 1rem; }
+.wk-key b { color: var(--gold); font-weight: 600; }
+@media (max-width: 900px) { .week-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .week-grid { grid-template-columns: 1fr; } }
 /* Monthly dates */
 .month-dates { margin: 2.5rem 0 1.5rem; }
 .month-dates .lbl { text-align: center; }
@@ -1829,71 +1848,68 @@ footer {
         <p class="sub" data-i18n="sched.sub">Monday to Thursday — in person in Gràcia, Barcelona.</p>
       </div>
     </div>
-    <div class="class-list">
-      <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-row">
-        <div class="class-day" data-i18n="cl.mon">Mon</div>
-        <div class="class-time">20:30 – 21:30</div>
-        <div class="class-info">
-          <div class="class-name" data-i18n="cal.bm">Body Movement</div>
-          <div class="class-desc" data-i18n="cl.bm.desc">Salsa On2 · All levels · Torrent de l'Olla 55, Gràcia</div>
+    <div class="week-grid">
+      <div class="wk-day">
+        <div class="wk-head" data-i18n="wk.mon">Monday</div>
+        <div class="wk-loc">Torrent de l'Olla 55</div>
+        <div class="wk-body">
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class beg">
+            <span class="wk-name" data-i18n="cal.bm">Body Movement</span>
+            <span class="wk-time">20:30</span>
+            <span class="wk-level" data-i18n="lv.all">All levels · beginners welcome</span>
+          </a>
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
+            <span class="wk-name" data-i18n="cl.pe">Pasos &amp; Estilo</span>
+            <span class="wk-time">21:30</span>
+            <span class="wk-level" data-i18n="lv.int">Intermediate</span>
+          </a>
         </div>
-        <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
-      </a>
-      <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-row">
-        <div class="class-day" data-i18n="cl.mon">Mon</div>
-        <div class="class-time">21:30 – 22:30</div>
-        <div class="class-info">
-          <div class="class-name" data-i18n="cl.pe">Pasos &amp; Estilo</div>
-          <div class="class-desc" data-i18n="cl.pe.desc">Salsa On2 · Intermediate · Torrent de l'Olla 55, Gràcia</div>
+      </div>
+      <div class="wk-day">
+        <div class="wk-head" data-i18n="wk.tue">Tuesday</div>
+        <div class="wk-loc">Torrent de l'Olla 55</div>
+        <div class="wk-body">
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
+            <span class="wk-name" data-i18n="wk.jj2">Level 2</span><span class="wk-sub" data-i18n="wk.jj">Shines &amp; Partnerwork · Jorge &amp; Judith</span>
+            <span class="wk-time">20:30</span>
+            <span class="wk-level" data-i18n="lv.int2">Intermediate</span>
+          </a>
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
+            <span class="wk-name" data-i18n="wk.jj3">Level 3</span><span class="wk-sub" data-i18n="wk.jj">Shines &amp; Partnerwork · Jorge &amp; Judith</span>
+            <span class="wk-time">21:30</span>
+            <span class="wk-level" data-i18n="lv.adv">Advanced</span>
+          </a>
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
+            <span class="wk-name" data-i18n="cl.team">JJ Performance Team</span>
+            <span class="wk-time">22:30</span>
+            <span class="wk-level" data-i18n="lv.team">Shows &amp; festivals</span>
+          </a>
         </div>
-        <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
-      </a>
-      <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-row">
-        <div class="class-day" data-i18n="cl.tue">Tue</div>
-        <div class="class-time">20:30 – 21:30</div>
-        <div class="class-info">
-          <div class="class-name" data-i18n="cl.jj2">Level 2 · Shines &amp; Partnerwork</div>
-          <div class="class-desc" data-i18n="cl.jj2.desc">With Jorge &amp; Judith · Intermediate · Torrent de l'Olla 55, Gràcia</div>
+      </div>
+      <div class="wk-day">
+        <div class="wk-head" data-i18n="wk.wed">Wednesday</div>
+        <div class="wk-loc">Torrent de l'Olla 55</div>
+        <div class="wk-body">
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class new">
+            <span class="wk-name" data-i18n="cl.wed.name">Partnerwork &amp; Shines</span>
+            <span class="wk-time" data-i18n="cl.tbc">Time TBC</span>
+            <span class="wk-level" data-i18n="lv.soon">Level coming soon</span><span class="wk-tag" data-i18n="cls.new">New 2027</span>
+          </a>
         </div>
-        <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
-      </a>
-      <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-row">
-        <div class="class-day" data-i18n="cl.tue">Tue</div>
-        <div class="class-time">21:30 – 22:30</div>
-        <div class="class-info">
-          <div class="class-name" data-i18n="cl.jj3">Level 3 · Shines &amp; Partnerwork</div>
-          <div class="class-desc" data-i18n="cl.jj3.desc">With Jorge &amp; Judith · Advanced · Torrent de l'Olla 55, Gràcia</div>
+      </div>
+      <div class="wk-day">
+        <div class="wk-head" data-i18n="wk.thu">Thursday</div>
+        <div class="wk-loc">Ferran Puig 28</div>
+        <div class="wk-body">
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class beg">
+            <span class="wk-name" data-i18n="cal.fund">Fundamentals</span>
+            <span class="wk-time">19:30</span>
+            <span class="wk-level" data-i18n="lv.beg">Beginners · On1 → On2</span>
+          </a>
         </div>
-        <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
-      </a>
-      <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-row">
-        <div class="class-day" data-i18n="cl.tue">Tue</div>
-        <div class="class-time">22:30 –</div>
-        <div class="class-info">
-          <div class="class-name" data-i18n="cl.team">JJ Performance Team</div>
-          <div class="class-desc" data-i18n="cl.team.desc">Choreographies for shows &amp; festivals · Torrent de l'Olla 55, Gràcia</div>
-        </div>
-        <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
-      </a>
-      <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-row">
-        <div class="class-day" data-i18n="cl.wed">Wed</div>
-        <div class="class-time"><span data-i18n="cl.tbc">Time TBC</span></div>
-        <div class="class-info">
-          <div class="class-name" data-i18n="cl.wed.name">Partnerwork &amp; Shines</div>
-          <div class="class-desc" data-i18n="cl.wed.desc">New in 2027 · Torrent de l'Olla 55, Gràcia</div>
-        </div>
-        <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
-      </a>
-      <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-row">
-        <div class="class-day" data-i18n="cl.thu">Thu</div>
-        <div class="class-time">19:30 – 20:30</div>
-        <div class="class-info">
-          <div class="class-name" data-i18n="cal.fund">Fundamentals</div>
-          <div class="class-desc" data-i18n="cl.fund.desc">Salsa On2 · Beginners &amp; On1 → On2 · Ferran Puig 28</div>
-        </div>
-        <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
-      </a>
+      </div>
     </div>
+    <p class="wk-key" data-i18n="wk.key">All classes last 1 hour · <b>Gold</b> = great for beginners · Tap a class to reserve on WhatsApp</p>
     <div class="month-dates">
       <p class="lbl" data-i18n="md.lbl">Monthly dates · Jan – Mar 2027</p>
       <p class="md-note" data-i18n="md.note">Classes are paid by the month, and each month covers four classes. These are the dates each month includes:</p>
@@ -2081,7 +2097,22 @@ const LANG_T = {
     'opt.jj3':'Level 3 · Jorge &amp; Judith (Tue 21:30)',
     'opt.team':'JJ Performance Team (Tue 22:30)',
     'opt.wedc':'Partnerwork &amp; Shines (Wed, new)',
-    'opt.fund':'Fundamentals (Thu 19:30)'
+    'opt.fund':'Fundamentals (Thu 19:30)',
+    'wk.mon':'Monday',
+    'wk.tue':'Tuesday',
+    'wk.wed':'Wednesday',
+    'wk.thu':'Thursday',
+    'wk.jj2':'Level 2',
+    'wk.jj3':'Level 3',
+    'wk.jj':'Shines &amp; Partnerwork · Jorge &amp; Judith',
+    'lv.all':'All levels · beginners welcome',
+    'lv.int':'Intermediate',
+    'lv.int2':'Intermediate',
+    'lv.adv':'Advanced',
+    'lv.team':'Shows &amp; festivals',
+    'lv.soon':'Level coming soon',
+    'lv.beg':'Beginners · On1 → On2',
+    'wk.key':'All classes last 1 hour · <b>Gold</b> = great for beginners · Tap a class to reserve on WhatsApp'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2234,7 +2265,22 @@ const LANG_T = {
     'opt.team':'JJ Performance Team (Mar 22:30)',
     'opt.wedc':'Pareja y Shines (Mié, nueva)',
     'opt.fund':'Fundamentals (Jue 19:30)',
-    'cls1.name':'Body Movement'
+    'cls1.name':'Body Movement',
+    'wk.mon':'Lunes',
+    'wk.tue':'Martes',
+    'wk.wed':'Miércoles',
+    'wk.thu':'Jueves',
+    'wk.jj2':'Nivel 2',
+    'wk.jj3':'Nivel 3',
+    'wk.jj':'Shines &amp; Partnerwork · Jorge &amp; Judith',
+    'lv.all':'Todos los niveles · apta para principiantes',
+    'lv.int':'Intermedio',
+    'lv.int2':'Intermedio',
+    'lv.adv':'Avanzado',
+    'lv.team':'Shows y festivales',
+    'lv.soon':'Nivel por confirmar',
+    'lv.beg':'Principiantes · de On1 a On2',
+    'wk.key':'Todas las clases duran 1 hora · <b>Dorado</b> = ideal para principiantes · Toca una clase para reservar por WhatsApp'
   }
 };
 
