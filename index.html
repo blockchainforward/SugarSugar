@@ -1820,10 +1820,10 @@ footer {
       </div>
       <div class="class-card card-wed">
         <div class="class-card-body">
-          <div class="class-name" data-i18n="cls6.name">Partnerwork &amp; Shines</div>
-          <span class="class-tag"><span data-i18n="cls6.tag">Salsa On2 · Wednesdays</span><span class="class-new" data-i18n="cls.new">New 2027</span></span>
-          <p class="class-desc"><span data-i18n="cls6.desc">A new class for 2027 in Gràcia. Time and level coming soon — message Judith to join the interest list.</span></p>
-          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls6.cta">Join the list →</a>
+          <div class="class-name" data-i18n="cls6.name">Salsa On2 Beginners</div>
+          <span class="class-tag"><span data-i18n="cls6.tag">Salsa On2 · Wed 20:30 – 21:30</span><span class="class-new" data-i18n="cls.new">New 2027</span></span>
+          <p class="class-desc"><span data-i18n="cls6.desc">A new beginners class for 2027 in Gràcia. Learn the basics of Salsa On2 step by step — no experience needed.</span></p>
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
       <div class="class-card card-private">
@@ -1890,10 +1890,10 @@ footer {
         <div class="wk-head" data-i18n="wk.wed">Wednesday</div>
         <div class="wk-loc">Torrent de l'Olla 55</div>
         <div class="wk-body">
-          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class new">
-            <span class="wk-name" data-i18n="cl.wed.name">Partnerwork &amp; Shines</span>
-            <span class="wk-time" data-i18n="cl.tbc">Time TBC</span>
-            <span class="wk-level" data-i18n="lv.soon">Level coming soon</span><span class="wk-tag" data-i18n="cls.new">New 2027</span>
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class beg">
+            <span class="wk-name" data-i18n="cl.wed.name">Salsa On2 Beginners</span>
+            <span class="wk-time">20:30</span>
+            <span class="wk-level" data-i18n="lv.wed">Beginners</span><span class="wk-tag" data-i18n="cls.new">New 2027</span>
           </a>
         </div>
       </div>
@@ -2112,7 +2112,15 @@ const LANG_T = {
     'lv.team':'Shows &amp; festivals',
     'lv.soon':'Level coming soon',
     'lv.beg':'Beginners · On1 → On2',
-    'wk.key':'All classes last 1 hour · <b>Gold</b> = great for beginners · Tap a class to reserve on WhatsApp'
+    'wk.key':'All classes last 1 hour · <b>Gold</b> = great for beginners · Tap a class to reserve on WhatsApp',
+    'cls6.name':'Salsa On2 Beginners',
+    'cls6.tag':'Salsa On2 · Wed 20:30 – 21:30',
+    'cls6.desc':'A new beginners class for 2027 in Gràcia. Learn the basics of Salsa On2 step by step — no experience needed.',
+    'cl.wed.name':'Salsa On2 Beginners',
+    'cl.wed.desc':'New in 2027 · Beginners · Torrent de l\'Olla 55, Gràcia',
+    'lv.wed':'Beginners',
+    'opt.wedc':'Salsa On2 Beginners (Wed 20:30, new)',
+    'faq.a1':'No experience needed to start. Fundamentals on Thursday, Salsa On2 Beginners on Wednesday and Body Movement on Monday welcome beginners; Pasos &amp; Estilo and the Tuesday Level 2 and 3 classes are for dancers with some On2 experience. Not sure which fits? Message Judith and she\'ll recommend the right class.'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2280,7 +2288,15 @@ const LANG_T = {
     'lv.team':'Shows y festivales',
     'lv.soon':'Nivel por confirmar',
     'lv.beg':'Principiantes · de On1 a On2',
-    'wk.key':'Todas las clases duran 1 hora · <b>Dorado</b> = ideal para principiantes · Toca una clase para reservar por WhatsApp'
+    'wk.key':'Todas las clases duran 1 hora · <b>Dorado</b> = ideal para principiantes · Toca una clase para reservar por WhatsApp',
+    'cls6.name':'Salsa On2 Principiantes',
+    'cls6.tag':'Salsa On2 · Mié 20:30 – 21:30',
+    'cls6.desc':'Una clase nueva de principiantes para 2027 en Gràcia. Aprende las bases de la Salsa On2 paso a paso — sin experiencia previa.',
+    'cl.wed.name':'Salsa On2 Principiantes',
+    'cl.wed.desc':'Nueva en 2027 · Principiantes · Torrent de l\'Olla 55, Gràcia',
+    'lv.wed':'Principiantes',
+    'opt.wedc':'Salsa On2 Principiantes (Mié 20:30, nueva)',
+    'faq.a1':'No necesitas experiencia para empezar. Fundamentals (jueves), Salsa On2 Principiantes (miércoles) y Body Movement (lunes) son para principiantes; Pasos &amp; Estilo y los niveles 2 y 3 del martes son para quien ya tiene algo de base en On2. ¿No sabes cuál elegir? Escríbele a Judith y te recomienda la clase ideal.'
   }
 };
 
@@ -2409,7 +2425,7 @@ function setLang(lang) {
             <option data-i18n="opt.jj2">Level 2 · Jorge &amp; Judith (Tue 20:30)</option>
             <option data-i18n="opt.jj3">Level 3 · Jorge &amp; Judith (Tue 21:30)</option>
             <option data-i18n="opt.team">JJ Performance Team (Tue 22:30)</option>
-            <option data-i18n="opt.wedc">Partnerwork &amp; Shines (Wed, new)</option>
+            <option data-i18n="opt.wedc">Salsa On2 Beginners (Wed 20:30, new)</option>
             <option data-i18n="opt.fund">Fundamentals (Thu 19:30)</option>
             <option data-i18n="opt.all">All classes</option>
             <option data-i18n="opt.priv">Private Lessons</option>
