@@ -851,7 +851,8 @@ body::before {
 .month-dates { margin: 2.5rem 0 1.5rem; }
 .month-dates .lbl { text-align: center; }
 .md-note { text-align: center; color: var(--ink-muted); font-size: var(--sz-sm); margin: .5rem auto 1.5rem; max-width: 560px; line-height: 1.6; }
-.md-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.md-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+@media (max-width: 1000px) { .md-grid { grid-template-columns: 1fr 1fr; } }
 .md-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem 1.5rem; }
 .md-day { font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: .75rem; }
 .md-row { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem 0; border-top: 1px solid var(--border); font-size: .82rem; }
@@ -1927,6 +1928,12 @@ footer {
           <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.tue.3">9, 16, 23, 30 Mar</span></div>
         </div>
         <div class="md-card">
+          <div class="md-day" data-i18n="md.wed">Wednesdays</div>
+          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.wed.1">13, 20, 27 Jan · 3 Feb</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.wed.2">10, 17, 24 Feb · 3 Mar</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.wed.3">10, 17, 24, 31 Mar</span></div>
+        </div>
+        <div class="md-card">
           <div class="md-day" data-i18n="md.thu">Thursdays</div>
           <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.thu.1">14, 21, 28 Jan · 4 Feb</span></div>
           <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.thu.2">11, 18, 25 Feb · 4 Mar</span></div>
@@ -2120,7 +2127,11 @@ const LANG_T = {
     'cl.wed.desc':'New in 2027 · Beginners · Torrent de l\'Olla 55, Gràcia',
     'lv.wed':'Beginners',
     'opt.wedc':'Salsa On2 Beginners (Wed 20:30, new)',
-    'faq.a1':'No experience needed to start. Fundamentals on Thursday, Salsa On2 Beginners on Wednesday and Body Movement on Monday welcome beginners; Pasos &amp; Estilo and the Tuesday Level 2 and 3 classes are for dancers with some On2 experience. Not sure which fits? Message Judith and she\'ll recommend the right class.'
+    'faq.a1':'No experience needed to start. Fundamentals on Thursday, Salsa On2 Beginners on Wednesday and Body Movement on Monday welcome beginners; Pasos &amp; Estilo and the Tuesday Level 2 and 3 classes are for dancers with some On2 experience. Not sure which fits? Message Judith and she\'ll recommend the right class.',
+    'md.wed':'Wednesdays',
+    'md.wed.1':'13, 20, 27 Jan · 3 Feb',
+    'md.wed.2':'10, 17, 24 Feb · 3 Mar',
+    'md.wed.3':'10, 17, 24, 31 Mar'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2296,7 +2307,11 @@ const LANG_T = {
     'cl.wed.desc':'Nueva en 2027 · Principiantes · Torrent de l\'Olla 55, Gràcia',
     'lv.wed':'Principiantes',
     'opt.wedc':'Salsa On2 Principiantes (Mié 20:30, nueva)',
-    'faq.a1':'No necesitas experiencia para empezar. Fundamentals (jueves), Salsa On2 Principiantes (miércoles) y Body Movement (lunes) son para principiantes; Pasos &amp; Estilo y los niveles 2 y 3 del martes son para quien ya tiene algo de base en On2. ¿No sabes cuál elegir? Escríbele a Judith y te recomienda la clase ideal.'
+    'faq.a1':'No necesitas experiencia para empezar. Fundamentals (jueves), Salsa On2 Principiantes (miércoles) y Body Movement (lunes) son para principiantes; Pasos &amp; Estilo y los niveles 2 y 3 del martes son para quien ya tiene algo de base en On2. ¿No sabes cuál elegir? Escríbele a Judith y te recomienda la clase ideal.',
+    'md.wed':'Miércoles',
+    'md.wed.1':'13, 20, 27 ene · 3 feb',
+    'md.wed.2':'10, 17, 24 feb · 3 mar',
+    'md.wed.3':'10, 17, 24, 31 mar'
   }
 };
 
