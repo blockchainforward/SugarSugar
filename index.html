@@ -1662,6 +1662,36 @@ footer {
 .lang-btn:hover:not(.active) { color: rgba(255,242,228,.75); }
 @media (max-width: 768px) { .lang-switch { display: none; } }
 
+/* JJ · Jorge & Judith — separate partnership, teal identity */
+.jj-section { --jj: #19C3B0; --jj-d: #0B6E66; background: linear-gradient(180deg, rgba(25,195,176,.08), rgba(25,195,176,.02)); border-top: 1px solid rgba(25,195,176,.35); border-bottom: 1px solid rgba(25,195,176,.35); padding: 5rem 0; }
+.jj-section .lbl, .jj-lbl { color: var(--jj); text-align: center; }
+.jj-hdg { text-align: center; }
+.jj-dot { color: var(--jj); }
+.jj-sub { text-align: center; max-width: 620px; margin: .75rem auto 2.5rem; }
+.jj-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: stretch; }
+.jj-photo { position: relative; min-height: 420px; border-radius: 14px; overflow: hidden; background: url('images/class-jorge-judith.jpg') center/cover no-repeat; display: flex; align-items: flex-end; border: 1px solid rgba(25,195,176,.4); }
+.jj-photo::before { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,20,18,.95), rgba(0,20,18,.35) 60%, rgba(0,0,0,.1)); }
+.jj-photo-body { position: relative; padding: 1.75rem; }
+.jj-name { font-family: var(--font-h); font-weight: 800; font-size: var(--sz-2xl); color: #FFF2E4; margin-bottom: .4rem; }
+.jj-desc { font-size: var(--sz-sm); color: rgba(255,242,228,.85); line-height: 1.6; margin: 0; }
+.jj-panel { background: var(--bg-card); border: 1px solid rgba(25,195,176,.4); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+.jj-day { background: linear-gradient(90deg, var(--jj), var(--jj-d)); color: #fff; font-family: var(--font-h); font-weight: 800; text-align: center; padding: .9rem; }
+.jj-panel .wk-body { padding: 1.1rem 1rem .5rem; }
+.jj-panel .wk-class:hover { border-color: var(--jj); }
+.jj-panel .wk-time { color: var(--jj); }
+.jj-dates { padding: 0 1rem; }
+.jj-md { border-color: rgba(25,195,176,.3); background: transparent; }
+.jj-md .md-day { color: var(--jj); }
+.jj-cta { display: block; margin: 1rem; padding: .85rem; text-align: center; border-radius: 999px; background: var(--jj); color: #00201c; font-weight: 700; text-decoration: none; }
+.jj-cta:hover { filter: brightness(1.1); }
+.nav-jj { color: #19C3B0 !important; }
+@media (max-width: 860px) { .jj-grid { grid-template-columns: 1fr; } .jj-photo { min-height: 300px; } }
+.week-grid { grid-template-columns: repeat(3, 1fr); }
+.md-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1000px) { .md-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 900px) { .week-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 760px) { .md-grid { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .week-grid { grid-template-columns: 1fr; } }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -1673,6 +1703,7 @@ footer {
     <li><a href="about.html" data-i18n="nav.about">About</a></li>
     <li><a href="#classes" data-i18n="nav.classes">Classes</a></li>
     <li><a href="#schedule" data-i18n="nav.schedule">Schedule</a></li>
+    <li><a href="#jj" class="nav-jj">JJ</a></li>
     <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
     <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
   </ul>
@@ -1785,7 +1816,7 @@ footer {
   <div class="container">
     <h2 class="hdg-rule" data-i18n="cls.hdg">Find the Perfect Fit for You.</h2>
     <span class="rule-line"></span>
-    <p class="sub"><span data-i18n="cls.sub">Salsa On2 classes Monday to Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.</span></p>
+    <p class="sub"><span data-i18n="cls.sub">Cadance Salsa On2 classes on Monday, Wednesday and Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.</span></p>
     <div class="classes-grid">
       <div class="class-card card-fund">
         <div class="class-card-body">
@@ -1811,19 +1842,11 @@ footer {
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
-      <div class="class-card card-jj">
-        <div class="class-card-body">
-          <div class="class-name" data-i18n="cls5.name">Shines &amp; Partnerwork</div>
-          <span class="class-tag" data-i18n="cls5.tag">With Jorge &amp; Judith · Tuesdays</span>
-          <p class="class-desc"><span data-i18n="cls5.desc">Level 2 at 20:30 to consolidate your foundations, and Level 3 at 21:30 for more technique and speed. From 22:30, the JJ Performance Team trains choreographies for shows and festivals.</span></p>
-          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
-        </div>
-      </div>
       <div class="class-card card-wed">
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls6.name">Salsa On2 Beginners</div>
-          <span class="class-tag"><span data-i18n="cls6.tag">Salsa On2 · Wed 20:30 – 21:30</span><span class="class-new" data-i18n="cls.new">New 2027</span></span>
-          <p class="class-desc"><span data-i18n="cls6.desc">A new beginners class for 2027 in Gràcia. Learn the basics of Salsa On2 step by step — no experience needed.</span></p>
+          <span class="class-tag"><span data-i18n="cls6.tag">Salsa On2 · Wed 20:30 – 21:30 · Judith &amp; Brian</span><span class="class-new" data-i18n="cls.new">New 2027</span></span>
+          <p class="class-desc"><span data-i18n="cls6.desc">A new beginners class for 2027 with Judith &amp; Brian. Learn the basics of Salsa On2 step by step — no experience needed.</span></p>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
@@ -1846,7 +1869,7 @@ footer {
       <div>
         <p class="lbl" data-i18n="sched.lbl">Weekly Schedule</p>
         <h2 class="hdg" data-i18n="sched.hdg">Every week, on repeat.</h2>
-        <p class="sub" data-i18n="sched.sub">Monday to Thursday — in person in Gràcia, Barcelona.</p>
+        <p class="sub" data-i18n="sched.sub">Monday, Wednesday and Thursday — in person in Gràcia, Barcelona. Looking for Tuesdays? That's JJ, below.</p>
       </div>
     </div>
     <div class="week-grid">
@@ -1867,32 +1890,11 @@ footer {
         </div>
       </div>
       <div class="wk-day">
-        <div class="wk-head" data-i18n="wk.tue">Tuesday</div>
-        <div class="wk-loc">Torrent de l'Olla 55</div>
-        <div class="wk-body">
-          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
-            <span class="wk-name" data-i18n="wk.jj2">Level 2</span><span class="wk-sub" data-i18n="wk.jj">Shines &amp; Partnerwork · Jorge &amp; Judith</span>
-            <span class="wk-time">20:30</span>
-            <span class="wk-level" data-i18n="lv.int2">Intermediate</span>
-          </a>
-          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
-            <span class="wk-name" data-i18n="wk.jj3">Level 3</span><span class="wk-sub" data-i18n="wk.jj">Shines &amp; Partnerwork · Jorge &amp; Judith</span>
-            <span class="wk-time">21:30</span>
-            <span class="wk-level" data-i18n="lv.adv">Advanced</span>
-          </a>
-          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
-            <span class="wk-name" data-i18n="cl.team">JJ Performance Team</span>
-            <span class="wk-time">22:30</span>
-            <span class="wk-level" data-i18n="lv.team">Shows &amp; festivals</span>
-          </a>
-        </div>
-      </div>
-      <div class="wk-day">
         <div class="wk-head" data-i18n="wk.wed">Wednesday</div>
         <div class="wk-loc">Torrent de l'Olla 55</div>
         <div class="wk-body">
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class beg">
-            <span class="wk-name" data-i18n="cl.wed.name">Salsa On2 Beginners</span>
+            <span class="wk-name" data-i18n="cl.wed.name">Salsa On2 Beginners</span><span class="wk-sub" data-i18n="wk.wedt">With Judith &amp; Brian</span>
             <span class="wk-time">20:30</span>
             <span class="wk-level" data-i18n="lv.wed">Beginners</span><span class="wk-tag" data-i18n="cls.new">New 2027</span>
           </a>
@@ -1922,12 +1924,6 @@ footer {
           <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.mon.3">8, 15, 22 Mar · 5 Apr</span></div>
         </div>
         <div class="md-card">
-          <div class="md-day" data-i18n="md.tue">Tuesdays</div>
-          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.tue.1">12, 19, 26 Jan · 2 Feb</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.tue.2">9, 16, 23 Feb · 2 Mar</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.tue.3">9, 16, 23, 30 Mar</span></div>
-        </div>
-        <div class="md-card">
           <div class="md-day" data-i18n="md.wed">Wednesdays</div>
           <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.wed.1">13, 20, 27 Jan · 3 Feb</span></div>
           <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.wed.2">10, 17, 24 Feb · 3 Mar</span></div>
@@ -1942,6 +1938,52 @@ footer {
       </div>
     </div>
     <p class="sched-note"><span data-i18n="sched.note">Every week, January to March 2027 —</span> <a href="https://wa.me/18013884572" target="_blank" rel="noopener" data-i18n="sched.link">reserve your spot via WhatsApp →</a></p>
+  </div>
+</section>
+
+<!-- ═══ JJ · JORGE & JUDITH (separate partnership, not Cadance) ═══ -->
+<section id="jj" class="jj-section">
+  <div class="container">
+    <p class="lbl jj-lbl" data-i18n="jj.lbl">A separate program · In partnership</p>
+    <h2 class="hdg jj-hdg">JJ <span class="jj-dot">·</span> Jorge &amp; Judith</h2>
+    <p class="sub jj-sub" data-i18n="jj.sub">JJ is Jorge and Judith's own Salsa On2 program, run together on Tuesdays. It's separate from Cadance classes, with its own Performance Team.</p>
+    <div class="jj-grid">
+      <div class="jj-photo">
+        <div class="jj-photo-body">
+          <div class="jj-name" data-i18n="cls5.name">Shines &amp; Partnerwork</div>
+          <p class="jj-desc" data-i18n="cls5.desc">Level 2 at 20:30 to consolidate your foundations, and Level 3 at 21:30 for more technique and speed. From 22:30, the JJ Performance Team trains choreographies for shows and festivals.</p>
+        </div>
+      </div>
+      <div class="jj-panel">
+        <div class="jj-day"><span data-i18n="wk.tue">Tuesday</span> · Torrent de l'Olla 55</div>
+        <div class="wk-body">
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
+            <span class="wk-name" data-i18n="wk.jj2">Level 2</span><span class="wk-sub" data-i18n="wk.jj">Shines &amp; Partnerwork · Jorge &amp; Judith</span>
+            <span class="wk-time">20:30</span>
+            <span class="wk-level" data-i18n="lv.int2">Intermediate</span>
+          </a>
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
+            <span class="wk-name" data-i18n="wk.jj3">Level 3</span><span class="wk-sub" data-i18n="wk.jj">Shines &amp; Partnerwork · Jorge &amp; Judith</span>
+            <span class="wk-time">21:30</span>
+            <span class="wk-level" data-i18n="lv.adv">Advanced</span>
+          </a>
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
+            <span class="wk-name" data-i18n="cl.team">JJ Performance Team</span>
+            <span class="wk-time">22:30</span>
+            <span class="wk-level" data-i18n="lv.team">Shows &amp; festivals</span>
+          </a>
+        </div>
+        <div class="jj-dates">
+        <div class="md-card jj-md">
+          <div class="md-day" data-i18n="md.tue">Tuesdays</div>
+          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.tue.1">12, 19, 26 Jan · 2 Feb</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.tue.2">9, 16, 23 Feb · 2 Mar</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.tue.3">9, 16, 23, 30 Mar</span></div>
+        </div>
+        </div>
+        <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="jj-cta" data-i18n="jj.cta">Ask about JJ on WhatsApp →</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -2131,7 +2173,17 @@ const LANG_T = {
     'md.wed':'Wednesdays',
     'md.wed.1':'13, 20, 27 Jan · 3 Feb',
     'md.wed.2':'10, 17, 24 Feb · 3 Mar',
-    'md.wed.3':'10, 17, 24, 31 Mar'
+    'md.wed.3':'10, 17, 24, 31 Mar',
+    'cls.sub':'Cadance Salsa On2 classes on Monday, Wednesday and Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.',
+    'sched.sub':'Monday, Wednesday and Thursday — in person in Gràcia, Barcelona. Looking for Tuesdays? That\'s JJ, below.',
+    'cls6.desc':'A new beginners class for 2027 with Judith &amp; Brian. Learn the basics of Salsa On2 step by step — no experience needed.',
+    'cls6.tag':'Salsa On2 · Wed 20:30 – 21:30 · Judith &amp; Brian',
+    'wk.wedt':'With Judith &amp; Brian',
+    'faq.a1':'No experience needed to start. At Cadance, Fundamentals on Thursday, Salsa On2 Beginners on Wednesday and Body Movement on Monday welcome beginners; Pasos &amp; Estilo is for dancers with some On2 base. Tuesday Level 2 and 3 are part of JJ, Jorge &amp; Judith\'s separate program. Not sure which fits? Message Judith and she\'ll guide you.',
+    'opt.all':'All Cadance classes',
+    'jj.lbl':'A separate program · In partnership',
+    'jj.sub':'JJ is Jorge and Judith\'s own Salsa On2 program, run together on Tuesdays. It\'s separate from Cadance classes, with its own Performance Team.',
+    'jj.cta':'Ask about JJ on WhatsApp →'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2311,7 +2363,17 @@ const LANG_T = {
     'md.wed':'Miércoles',
     'md.wed.1':'13, 20, 27 ene · 3 feb',
     'md.wed.2':'10, 17, 24 feb · 3 mar',
-    'md.wed.3':'10, 17, 24, 31 mar'
+    'md.wed.3':'10, 17, 24, 31 mar',
+    'cls.sub':'Clases de Salsa On2 de Cadance los lunes, miércoles y jueves — presenciales en Gràcia, Barcelona. Empieza con una y suma más a medida que creces.',
+    'sched.sub':'Lunes, miércoles y jueves — presencial en Gràcia, Barcelona. ¿Buscas los martes? Eso es JJ, más abajo.',
+    'cls6.desc':'Nueva clase de principiantes para 2027 con Judith y Brian. Aprende las bases de la Salsa On2 paso a paso, sin experiencia previa.',
+    'cls6.tag':'Salsa On2 · Mié 20:30 – 21:30 · Judith y Brian',
+    'wk.wedt':'Con Judith y Brian',
+    'faq.a1':'No necesitas experiencia para empezar. En Cadance, Fundamentals (jueves), Salsa On2 Principiantes (miércoles) y Body Movement (lunes) son para principiantes; Pasos &amp; Estilo es para quien ya tiene algo de base en On2. Los niveles 2 y 3 del martes son de JJ, el programa aparte de Jorge y Judith. ¿No sabes cuál elegir? Escríbele a Judith y te orienta.',
+    'opt.all':'Todas las clases de Cadance',
+    'jj.lbl':'Un programa aparte · En colaboración',
+    'jj.sub':'JJ es el programa de Salsa On2 de Jorge y Judith, juntos los martes. Va aparte de las clases de Cadance, con su propio Performance Team.',
+    'jj.cta':'Pregunta por JJ en WhatsApp →'
   }
 };
 
@@ -2437,12 +2499,14 @@ function setLang(lang) {
             <option value="" data-i18n="opt.sel">— Select —</option>
             <option data-i18n="opt.bm">Body Movement (Salsa On2 — Mon 20:30)</option>
             <option data-i18n="opt.pe">Pasos &amp; Estilo (Salsa On2 — Mon 21:30)</option>
-            <option data-i18n="opt.jj2">Level 2 · Jorge &amp; Judith (Tue 20:30)</option>
-            <option data-i18n="opt.jj3">Level 3 · Jorge &amp; Judith (Tue 21:30)</option>
-            <option data-i18n="opt.team">JJ Performance Team (Tue 22:30)</option>
             <option data-i18n="opt.wedc">Salsa On2 Beginners (Wed 20:30, new)</option>
             <option data-i18n="opt.fund">Fundamentals (Thu 19:30)</option>
-            <option data-i18n="opt.all">All classes</option>
+            <option data-i18n="opt.all">All Cadance classes</option>
+            <optgroup label="JJ · Jorge &amp; Judith">
+              <option data-i18n="opt.jj2">Level 2 · Jorge &amp; Judith (Tue 20:30)</option>
+              <option data-i18n="opt.jj3">Level 3 · Jorge &amp; Judith (Tue 21:30)</option>
+              <option data-i18n="opt.team">JJ Performance Team (Tue 22:30)</option>
+            </optgroup>
             <option data-i18n="opt.priv">Private Lessons</option>
             <option data-i18n="opt.wed">Wedding Choreography</option>
             <option data-i18n="opt.comp">Competition Prep</option>
@@ -2483,6 +2547,7 @@ function setLang(lang) {
       <li><a href="about.html" data-i18n="nav.about">About</a></li>
       <li><a href="#classes" data-i18n="nav.classes">Classes</a></li>
       <li><a href="#schedule" data-i18n="nav.schedule">Schedule</a></li>
+    <li><a href="#jj" class="nav-jj">JJ</a></li>
       <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
       <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
     </ul>
