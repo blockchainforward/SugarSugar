@@ -694,10 +694,12 @@ body::before {
   transition: transform .25s;
 }
 .class-card:hover { transform: translateY(-4px); }
-.class-card.card-body-mv  { background: url('https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=800&q=80') center/cover no-repeat; }
-.class-card.card-pasos    { background: url('https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=800&q=80') center/cover no-repeat; }
-.class-card.card-bachata  { background: url('https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=800&q=80') center/cover no-repeat; }
-.class-card.card-private  { background: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80') center/cover no-repeat; }
+.class-card.card-body-mv  { background: url('images/class-body-movement.jpg') center/cover no-repeat; }
+.class-card.card-pasos    { background: url('images/class-pasos-estilo.jpg') center/cover no-repeat; }
+.class-card.card-fund     { background: url('images/class-fundamentals.jpg') center/cover no-repeat; }
+.class-card.card-jj       { background: url('images/class-jorge-judith.jpg') center/cover no-repeat; }
+.class-card.card-wed      { background: url('images/class-pareja-shines.jpg') center/cover no-repeat; }
+.class-card.card-private  { background: url('images/class-private.jpg') center/cover no-repeat; }
 /* Dark gradient overlay so text is always legible */
 .class-card::before {
   content: '';
@@ -820,6 +822,24 @@ body::before {
   color: var(--accent);
   white-space: nowrap;
 }
+/* Readable text on cards and schedule rows */
+.class-card .class-name { font-size: var(--sz-2xl); color: #FFF2E4; margin-bottom: .3rem; }
+.class-card .class-desc { font-size: var(--sz-sm); color: rgba(255,242,228,.82); line-height: 1.6; margin: 0 0 1.25rem; letter-spacing: 0; }
+.class-row .class-desc { color: var(--ink-muted); }
+.class-card .class-tag { color: #FF5A66; }
+.class-new { display: inline-block; margin-left: .5rem; padding: .15rem .55rem; border-radius: 999px; background: var(--accent); color: #fff; font-size: .62rem; letter-spacing: .1em; vertical-align: middle; }
+/* Monthly dates */
+.month-dates { margin: 2.5rem 0 1.5rem; }
+.month-dates .lbl { text-align: center; }
+.md-note { text-align: center; color: var(--ink-muted); font-size: var(--sz-sm); margin: .5rem auto 1.5rem; max-width: 560px; line-height: 1.6; }
+.md-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.md-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem 1.5rem; }
+.md-day { font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: .75rem; }
+.md-row { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem 0; border-top: 1px solid var(--border); font-size: .82rem; }
+.md-row:first-of-type { border-top: 0; }
+.md-month { color: var(--ink); font-weight: 600; }
+.md-dates { color: var(--ink-muted); text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 760px) { .md-grid { grid-template-columns: 1fr; } }
 @media (max-width: 600px) {
   .class-row { flex-wrap: wrap; gap: .5rem; }
   .class-time { min-width: auto; }
@@ -1633,7 +1653,7 @@ footer {
     <li><a href="about.html" data-i18n="nav.about">About</a></li>
     <li><a href="#classes" data-i18n="nav.classes">Classes</a></li>
     <li><a href="#schedule" data-i18n="nav.schedule">Schedule</a></li>
-    <li><a href="#testimonials" data-i18n="nav.reviews">Reviews</a></li>
+    <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
     <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
   </ul>
   <div class="nav-social">
@@ -1745,30 +1765,46 @@ footer {
   <div class="container">
     <h2 class="hdg-rule" data-i18n="cls.hdg">Find the Perfect Fit for You.</h2>
     <span class="rule-line"></span>
-    <p class="sub"><span data-i18n="cls.sub">Salsa On2 classes every Monday &amp; Thursday — in person in Barcelona. Take one or all three.</span></p>
+    <p class="sub"><span data-i18n="cls.sub">Salsa On2 classes Monday to Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.</span></p>
     <div class="classes-grid">
+      <div class="class-card card-fund">
+        <div class="class-card-body">
+          <div class="class-name" data-i18n="cls3.name">Fundamentals</div>
+          <span class="class-tag" data-i18n="cls3.tag">Salsa On2 · Thu 19:30 – 20:30</span>
+          <p class="class-desc"><span data-i18n="cls3.desc">The foundations of Salsa On2 — steps, coordination, turns, arm styling and body movement. The perfect start for beginners and for dancers moving from On1 to On2.</span></p>
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
+        </div>
+      </div>
       <div class="class-card card-body-mv">
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls1.name">Body Movement</div>
-          <span class="class-tag">Salsa On2 · Mon 20:30 – 21:30</span>
-          <p class="class-desc"><span data-i18n="cls1.desc">Isolations, ribcage control, and the full-body expression that makes Salsa On2 feel alive. Where the music stops being something you hear and becomes something you feel.</span></p>
+          <span class="class-tag" data-i18n="cls1.tag">Salsa On2 · Mon 20:30 – 21:30</span>
+          <p class="class-desc"><span data-i18n="cls1.desc">Isolations, ribcage control, and the full-body expression that makes Salsa On2 feel alive. Open to beginners too.</span></p>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
       <div class="class-card card-pasos">
         <div class="class-card-body">
-          <div class="class-name">Pasos &amp; Estilo</div>
-          <span class="class-tag">Salsa On2 · Mon 21:30 – 22:30</span>
-          <p class="class-desc"><span data-i18n="cls2.desc">Footwork, turn patterns, and individual styling — arms, timing, presence — that define your voice on the dance floor. Real moves you can take to any salsa social.</span></p>
+          <div class="class-name" data-i18n="cls2.name">Pasos &amp; Estilo</div>
+          <span class="class-tag" data-i18n="cls2.tag">Salsa On2 · Mon 21:30 – 22:30</span>
+          <p class="class-desc"><span data-i18n="cls2.desc">Footwork, turn patterns, and individual styling — arms, timing, presence — that define your voice on the dance floor. For dancers with an On2 base.</span></p>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
-      <div class="class-card card-bachata">
+      <div class="class-card card-jj">
         <div class="class-card-body">
-          <div class="class-name" data-i18n="cls3.name">Fundamentals</div>
-          <span class="class-tag">Pasos &amp; Estilo · Thu 19:30 – 20:30</span>
-          <p class="class-desc"><span data-i18n="cls3.desc">The foundations of Salsa On2 footwork and styling — patterns, timing, and the details that make movement look and feel right. Perfect entry point for new dancers.</span></p>
+          <div class="class-name" data-i18n="cls5.name">Shines &amp; Partnerwork</div>
+          <span class="class-tag" data-i18n="cls5.tag">With Jorge &amp; Judith · Tuesdays</span>
+          <p class="class-desc"><span data-i18n="cls5.desc">Level 2 at 20:30 to consolidate your foundations, and Level 3 at 21:30 for more technique and speed. From 22:30, the JJ Performance Team trains choreographies for shows and festivals.</span></p>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
+        </div>
+      </div>
+      <div class="class-card card-wed">
+        <div class="class-card-body">
+          <div class="class-name" data-i18n="cls6.name">Partnerwork &amp; Shines</div>
+          <span class="class-tag"><span data-i18n="cls6.tag">Salsa On2 · Wednesdays</span><span class="class-new" data-i18n="cls.new">New 2027</span></span>
+          <p class="class-desc"><span data-i18n="cls6.desc">A new class for 2027 in Gràcia. Time and level coming soon — message Judith to join the interest list.</span></p>
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls6.cta">Join the list →</a>
         </div>
       </div>
       <div class="class-card card-private">
@@ -1790,7 +1826,7 @@ footer {
       <div>
         <p class="lbl" data-i18n="sched.lbl">Weekly Schedule</p>
         <h2 class="hdg" data-i18n="sched.hdg">Every week, on repeat.</h2>
-        <p class="sub" data-i18n="sched.sub">Mondays &amp; Thursdays — in person in Barcelona.</p>
+        <p class="sub" data-i18n="sched.sub">Monday to Thursday — in person in Gràcia, Barcelona.</p>
       </div>
     </div>
     <div class="class-list">
@@ -1799,7 +1835,7 @@ footer {
         <div class="class-time">20:30 – 21:30</div>
         <div class="class-info">
           <div class="class-name" data-i18n="cal.bm">Body Movement</div>
-          <div class="class-desc" data-i18n="cl.bm.desc">Salsa On2 · All levels · Gràcia, Barcelona</div>
+          <div class="class-desc" data-i18n="cl.bm.desc">Salsa On2 · All levels · Torrent de l'Olla 55, Gràcia</div>
         </div>
         <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
       </a>
@@ -1808,7 +1844,43 @@ footer {
         <div class="class-time">21:30 – 22:30</div>
         <div class="class-info">
           <div class="class-name" data-i18n="cl.pe">Pasos &amp; Estilo</div>
-          <div class="class-desc" data-i18n="cl.pe.desc">Salsa On2 · Intermediate · Gràcia, Barcelona</div>
+          <div class="class-desc" data-i18n="cl.pe.desc">Salsa On2 · Intermediate · Torrent de l'Olla 55, Gràcia</div>
+        </div>
+        <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
+      </a>
+      <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-row">
+        <div class="class-day" data-i18n="cl.tue">Tue</div>
+        <div class="class-time">20:30 – 21:30</div>
+        <div class="class-info">
+          <div class="class-name" data-i18n="cl.jj2">Level 2 · Shines &amp; Partnerwork</div>
+          <div class="class-desc" data-i18n="cl.jj2.desc">With Jorge &amp; Judith · Intermediate · Torrent de l'Olla 55, Gràcia</div>
+        </div>
+        <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
+      </a>
+      <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-row">
+        <div class="class-day" data-i18n="cl.tue">Tue</div>
+        <div class="class-time">21:30 – 22:30</div>
+        <div class="class-info">
+          <div class="class-name" data-i18n="cl.jj3">Level 3 · Shines &amp; Partnerwork</div>
+          <div class="class-desc" data-i18n="cl.jj3.desc">With Jorge &amp; Judith · Advanced · Torrent de l'Olla 55, Gràcia</div>
+        </div>
+        <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
+      </a>
+      <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-row">
+        <div class="class-day" data-i18n="cl.tue">Tue</div>
+        <div class="class-time">22:30 –</div>
+        <div class="class-info">
+          <div class="class-name" data-i18n="cl.team">JJ Performance Team</div>
+          <div class="class-desc" data-i18n="cl.team.desc">Choreographies for shows &amp; festivals · Torrent de l'Olla 55, Gràcia</div>
+        </div>
+        <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
+      </a>
+      <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-row">
+        <div class="class-day" data-i18n="cl.wed">Wed</div>
+        <div class="class-time"><span data-i18n="cl.tbc">Time TBC</span></div>
+        <div class="class-info">
+          <div class="class-name" data-i18n="cl.wed.name">Partnerwork &amp; Shines</div>
+          <div class="class-desc" data-i18n="cl.wed.desc">New in 2027 · Torrent de l'Olla 55, Gràcia</div>
         </div>
         <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
       </a>
@@ -1817,81 +1889,40 @@ footer {
         <div class="class-time">19:30 – 20:30</div>
         <div class="class-info">
           <div class="class-name" data-i18n="cal.fund">Fundamentals</div>
-          <div class="class-desc" data-i18n="cl.fund.desc">Pasos &amp; Estilo · All levels · Gràcia, Barcelona</div>
+          <div class="class-desc" data-i18n="cl.fund.desc">Salsa On2 · Beginners &amp; On1 → On2 · Ferran Puig 28</div>
         </div>
         <div class="class-row-cta" data-i18n="cl.book">Reserve →</div>
       </a>
     </div>
-    <p class="sched-note">All classes every week — <a href="https://wa.me/18013884572" target="_blank" rel="noopener">reserve your spot via WhatsApp →</a></p>
+    <div class="month-dates">
+      <p class="lbl" data-i18n="md.lbl">Monthly dates · Jan – Mar 2027</p>
+      <p class="md-note" data-i18n="md.note">Classes are paid by the month, and each month covers four classes. These are the dates each month includes:</p>
+      <div class="md-grid">
+        <div class="md-card">
+          <div class="md-day" data-i18n="md.mon">Mondays</div>
+          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.mon.1">11, 18, 25 Jan · 1 Feb</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.mon.2">8, 15, 22 Feb · 1 Mar</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.mon.3">8, 15, 22 Mar · 5 Apr</span></div>
+        </div>
+        <div class="md-card">
+          <div class="md-day" data-i18n="md.tue">Tuesdays</div>
+          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.tue.1">12, 19, 26 Jan · 2 Feb</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.tue.2">9, 16, 23 Feb · 2 Mar</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.tue.3">9, 16, 23, 30 Mar</span></div>
+        </div>
+        <div class="md-card">
+          <div class="md-day" data-i18n="md.thu">Thursdays</div>
+          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.thu.1">14, 21, 28 Jan · 4 Feb</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.thu.2">11, 18, 25 Feb · 4 Mar</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.thu.3">11, 18, 25 Mar · 1 Apr</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="sched-note"><span data-i18n="sched.note">Every week, January to March 2027 —</span> <a href="https://wa.me/18013884572" target="_blank" rel="noopener" data-i18n="sched.link">reserve your spot via WhatsApp →</a></p>
   </div>
 </section>
 
 <!-- ═══ PRIVATE LESSONS ═══ -->
-
-<!-- ═══ REVIEWS ═══ -->
-<section id="testimonials">
-  <div class="container">
-    <p class="lbl" data-i18n="rev.lbl">Student Reviews</p>
-    <h2 class="hdg" data-i18n="rev.hdg">What students say.</h2>
-    <div class="reviews-summary">
-      <div class="reviews-score">5.0</div>
-      <div class="reviews-meta">
-        <div class="reviews-stars">★★★★★</div>
-        <div class="reviews-count" data-i18n="rev.count">Based on student feedback</div>
-      </div>
-    </div>
-    <div class="t-grid">
-      <div class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-quote" data-i18n="rev1.q">I had never danced in my life and Judith had me moving On2 within the first hour. Her Body Movement class broke down exactly why my body wasn't connecting to the music — now it does.</p>
-        <div class="t-attr">
-          <div class="t-name">Sofia R.</div>
-          <div class="t-detail" data-i18n="rev1.det">Body Movement · 3 months</div>
-        </div>
-      </div>
-      <div class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-quote" data-i18n="rev2.q">The Pasos &amp; Estilo class is completely different from anything I'd taken before. Judith teaches you the why behind every turn pattern. Three months in, my salsa went from okay to actually good.</p>
-        <div class="t-attr">
-          <div class="t-name">Marcus T.</div>
-          <div class="t-detail" data-i18n="rev2.det">Pasos &amp; Estilo · 3 months</div>
-        </div>
-      </div>
-      <div class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-quote" data-i18n="rev3.q">I took private lessons with Judith before a wedding where I had to dance in front of everyone. She had me ready in three sessions. Someone asked if I was a professional — I'd been dancing for three weeks.</p>
-        <div class="t-attr">
-          <div class="t-name">Carmen L.</div>
-          <div class="t-detail" data-i18n="rev3.det">Private lessons</div>
-        </div>
-      </div>
-      <div class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-quote" data-i18n="rev4.q">Judith doesn't just teach steps — she teaches you how to feel the music. After two months I finally understand what On2 actually means in your body, not just in your head.</p>
-        <div class="t-attr">
-          <div class="t-name">Lena K.</div>
-          <div class="t-detail" data-i18n="rev4.det">Body Movement · 2 months</div>
-        </div>
-      </div>
-      <div class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-quote" data-i18n="rev5.q">The Fundamentals class on Thursday is exactly what I needed to start. Judith is patient, precise, and makes you feel comfortable making mistakes. My footwork improved after the first session.</p>
-        <div class="t-attr">
-          <div class="t-name">David M.</div>
-          <div class="t-detail" data-i18n="rev5.det">Fundamentals · 1 month</div>
-        </div>
-      </div>
-      <div class="t-card">
-        <div class="t-stars">★★★★★</div>
-        <p class="t-quote" data-i18n="rev6.q">I've taken salsa classes in three different cities. Cadance Company is in a completely different league. The technique is real, the community is warm, and Judith genuinely cares about your progress.</p>
-        <div class="t-attr">
-          <div class="t-name">Ana P.</div>
-          <div class="t-detail" data-i18n="rev6.det">Pasos &amp; Estilo · 5 months</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- ═══ INSTAGRAM ═══ -->
 <section id="instagram" class="ig-section">
@@ -1991,7 +2022,66 @@ const LANG_T = {
     'why.f2.t':'Improve Your Technique','why.f2.b':'Real Salsa On2 — not just steps to copy, but the mechanics behind every turn, isolation, and timing shift explained clearly.',
     'why.f3.t':'Understand Musicality','why.f3.b':'Learn to hear the clave, feel the conga, and let the music lead your body — not the other way around.',
     'why.f4.t':'Have Fun &amp; Connect','why.f4.b':'A warm studio, a real community, and classes that leave you energized — not exhausted. Dance is supposed to feel good.',
-    'why.vid':'Teaching video<br>coming soon'
+    'why.vid':'Teaching video<br>coming soon',
+    'cls.sub':'Salsa On2 classes Monday to Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.',
+    'cls1.tag':'Salsa On2 · Mon 20:30 – 21:30',
+    'cls2.name':'Pasos &amp; Estilo',
+    'cls2.tag':'Salsa On2 · Mon 21:30 – 22:30',
+    'cls1.desc':'Isolations, ribcage control, and the full-body expression that makes Salsa On2 feel alive. Open to beginners too.',
+    'cls2.desc':'Footwork, turn patterns, and individual styling — arms, timing, presence — that define your voice on the dance floor. For dancers with an On2 base.',
+    'cls3.tag':'Salsa On2 · Thu 19:30 – 20:30',
+    'cls3.desc':'The foundations of Salsa On2 — steps, coordination, turns, arm styling and body movement. The perfect start for beginners and for dancers moving from On1 to On2.',
+    'cls5.name':'Shines &amp; Partnerwork',
+    'cls5.tag':'With Jorge &amp; Judith · Tuesdays',
+    'cls5.desc':'Level 2 at 20:30 to consolidate your foundations, and Level 3 at 21:30 for more technique and speed. From 22:30, the JJ Performance Team trains choreographies for shows and festivals.',
+    'cls6.name':'Partnerwork &amp; Shines',
+    'cls6.tag':'Salsa On2 · Wednesdays',
+    'cls.new':'New 2027',
+    'cls6.desc':'A new class for 2027 in Gràcia. Time and level coming soon — message Judith to join the interest list.',
+    'cls6.cta':'Join the list →',
+    'sched.sub':'Monday to Thursday — in person in Gràcia, Barcelona.',
+    'sched.note':'Every week, January to March 2027 —',
+    'sched.link':'reserve your spot via WhatsApp →',
+    'cl.tue':'Tue',
+    'cl.wed':'Wed',
+    'cl.tbc':'Time TBC',
+    'cl.bm.desc':'Salsa On2 · All levels · Torrent de l\'Olla 55, Gràcia',
+    'cl.pe.desc':'Salsa On2 · Intermediate · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj2':'Level 2 · Shines &amp; Partnerwork',
+    'cl.jj2.desc':'With Jorge &amp; Judith · Intermediate · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj3':'Level 3 · Shines &amp; Partnerwork',
+    'cl.jj3.desc':'With Jorge &amp; Judith · Advanced · Torrent de l\'Olla 55, Gràcia',
+    'cl.team':'JJ Performance Team',
+    'cl.team.desc':'Choreographies for shows &amp; festivals · Torrent de l\'Olla 55, Gràcia',
+    'cl.wed.name':'Partnerwork &amp; Shines',
+    'cl.wed.desc':'New in 2027 · Torrent de l\'Olla 55, Gràcia',
+    'cl.fund.desc':'Salsa On2 · Beginners &amp; On1 → On2 · Ferran Puig 28',
+    'md.lbl':'Monthly dates · Jan – Mar 2027',
+    'md.note':'Classes are paid by the month, and each month covers four classes. These are the dates each month includes:',
+    'md.mon':'Mondays',
+    'md.tue':'Tuesdays',
+    'md.thu':'Thursdays',
+    'md.jan':'January',
+    'md.feb':'February',
+    'md.mar':'March',
+    'md.mon.1':'11, 18, 25 Jan · 1 Feb',
+    'md.mon.2':'8, 15, 22 Feb · 1 Mar',
+    'md.mon.3':'8, 15, 22 Mar · 5 Apr',
+    'md.tue.1':'12, 19, 26 Jan · 2 Feb',
+    'md.tue.2':'9, 16, 23 Feb · 2 Mar',
+    'md.tue.3':'9, 16, 23, 30 Mar',
+    'md.thu.1':'14, 21, 28 Jan · 4 Feb',
+    'md.thu.2':'11, 18, 25 Feb · 4 Mar',
+    'md.thu.3':'11, 18, 25 Mar · 1 Apr',
+    'faq.a1':'No experience needed to start. Fundamentals on Thursday and Body Movement on Monday welcome beginners; Pasos &amp; Estilo and the Tuesday Level 2 and 3 classes are for dancers with some On2 experience. Not sure which fits? Message Judith and she\'ll recommend the right class.',
+    'faq.a5':'Message us on WhatsApp at <a href="https://wa.me/18013884572" style="color:var(--accent);text-decoration:none">+1 801 388 4572</a> and tell us which class you’re interested in. Judith confirms your spot and adds you to the class WhatsApp group.',
+    'faq.a6':'Yes. Every class is designed so you can join at any point — Judith structures each session to be accessible whether it\'s your first class or your twentieth. Just message to reserve, or come to a single drop-in class first.',
+    'cont.loc':'Gràcia, Barcelona<br><span style="font-size:var(--sz-sm);font-weight:300;color:var(--ink-muted)">Mon – Wed: Torrent de l\'Olla 55<br>Thu: Ferran Puig 28</span>',
+    'opt.jj2':'Level 2 · Jorge &amp; Judith (Tue 20:30)',
+    'opt.jj3':'Level 3 · Jorge &amp; Judith (Tue 21:30)',
+    'opt.team':'JJ Performance Team (Tue 22:30)',
+    'opt.wedc':'Partnerwork &amp; Shines (Wed, new)',
+    'opt.fund':'Fundamentals (Thu 19:30)'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2081,7 +2171,70 @@ const LANG_T = {
     'why.f2.t':'Mejora Tu Técnica','why.f2.b':'Salsa On2 real — no solo pasos a copiar, sino la mecánica detrás de cada vuelta, aislación y cambio de tiempo explicada claramente.',
     'why.f3.t':'Entiende la Musicalidad','why.f3.b':'Aprende a escuchar la clave, sentir la conga y dejar que la música guíe tu cuerpo — no al revés.',
     'why.f4.t':'Diviértete y Conecta','why.f4.b':'Un estudio cálido, una comunidad real y clases que te dejan con energía — no agotado. Bailar debe sentirse bien.',
-    'why.vid':'Video de clase<br>próximamente'
+    'why.vid':'Video de clase<br>próximamente',
+    'cls.sub':'Clases de Salsa On2 de lunes a jueves — presenciales en Gràcia, Barcelona. Empieza con una y suma más a medida que creces.',
+    'cls1.tag':'Salsa On2 · Lun 20:30 – 21:30',
+    'cls2.name':'Pasos &amp; Estilo',
+    'cls2.tag':'Salsa On2 · Lun 21:30 – 22:30',
+    'cls1.desc':'Aislaciones, control de caja torácica y la expresión corporal que hace que la Salsa On2 cobre vida. También apta para principiantes.',
+    'cls2.desc':'Trabajo de pies, patrones de vueltas y estilo individual — brazos, timing, presencia — que definen tu voz en la pista. Para quien ya tiene base de On2.',
+    'cls3.name':'Fundamentals',
+    'cls3.tag':'Salsa On2 · Jue 19:30 – 20:30',
+    'cls3.desc':'Las bases de la Salsa On2 — pasos, coordinación, giros, estilo de brazos y movimiento corporal. El comienzo perfecto para principiantes y para quien viene de On1 y quiere pasar a On2.',
+    'cls5.name':'Shines &amp; Partnerwork',
+    'cls5.tag':'Con Jorge &amp; Judith · Martes',
+    'cls5.desc':'Nivel 2 a las 20:30 para consolidar bases y Nivel 3 a las 21:30 con más técnica y rapidez. Desde las 22:30, el JJ Performance Team entrena coreografías para shows y festivales.',
+    'cls6.name':'Pareja y Shines',
+    'cls6.tag':'Salsa On2 · Miércoles',
+    'cls.new':'Nueva 2027',
+    'cls6.desc':'Una clase nueva para 2027 en Gràcia. Horario y nivel muy pronto — escríbele a Judith para entrar en la lista de interesados.',
+    'cls6.cta':'Apúntate a la lista →',
+    'sched.sub':'De lunes a jueves — presencial en Gràcia, Barcelona.',
+    'sched.note':'Cada semana, de enero a marzo de 2027 —',
+    'sched.link':'reserva tu plaza por WhatsApp →',
+    'cl.tue':'Mar',
+    'cl.wed':'Mié',
+    'cl.tbc':'Horario por confirmar',
+    'cal.bm':'Body Movement',
+    'cl.bm.desc':'Salsa On2 · Todos los niveles · Torrent de l\'Olla 55, Gràcia',
+    'cl.pe.desc':'Salsa On2 · Intermedio · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj2':'Nivel 2 · Shines &amp; Partnerwork',
+    'cl.jj2.desc':'Con Jorge &amp; Judith · Intermedio · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj3':'Nivel 3 · Shines &amp; Partnerwork',
+    'cl.jj3.desc':'Con Jorge &amp; Judith · Avanzado · Torrent de l\'Olla 55, Gràcia',
+    'cl.team':'JJ Performance Team',
+    'cl.team.desc':'Coreografías para shows y festivales · Torrent de l\'Olla 55, Gràcia',
+    'cl.wed.name':'Pareja y Shines',
+    'cl.wed.desc':'Nueva en 2027 · Torrent de l\'Olla 55, Gràcia',
+    'cal.fund':'Fundamentals',
+    'cl.fund.desc':'Salsa On2 · Principiantes y de On1 a On2 · Ferran Puig 28',
+    'md.lbl':'Fechas de cada mes · ene – mar 2027',
+    'md.note':'Las clases se pagan por mes y cada mes incluye cuatro clases. Estas son las fechas que cubre cada mes:',
+    'md.mon':'Lunes',
+    'md.tue':'Martes',
+    'md.thu':'Jueves',
+    'md.jan':'Enero',
+    'md.feb':'Febrero',
+    'md.mar':'Marzo',
+    'md.mon.1':'11, 18, 25 ene · 1 feb',
+    'md.mon.2':'8, 15, 22 feb · 1 mar',
+    'md.mon.3':'8, 15, 22 mar · 5 abr',
+    'md.tue.1':'12, 19, 26 ene · 2 feb',
+    'md.tue.2':'9, 16, 23 feb · 2 mar',
+    'md.tue.3':'9, 16, 23, 30 mar',
+    'md.thu.1':'14, 21, 28 ene · 4 feb',
+    'md.thu.2':'11, 18, 25 feb · 4 mar',
+    'md.thu.3':'11, 18, 25 mar · 1 abr',
+    'faq.a1':'No necesitas experiencia para empezar. Fundamentals (jueves) y Body Movement (lunes) son para principiantes; Pasos &amp; Estilo y los niveles 2 y 3 del martes son para quien ya tiene algo de base en On2. ¿No sabes cuál elegir? Escríbele a Judith y te recomienda la clase ideal.',
+    'faq.a5':'Escríbenos por WhatsApp al <a href="https://wa.me/18013884572" style="color:var(--accent);text-decoration:none">+1 801 388 4572</a> y dinos qué clase te interesa. Judith confirma tu plaza y te añade al grupo de WhatsApp de la clase.',
+    'faq.a6':'Sí. Todas las clases están pensadas para que puedas unirte en cualquier momento — Judith estructura cada sesión para que sea accesible, sea tu primera clase o la número veinte. Escríbenos para reservar, o ven primero a una clase suelta.',
+    'cont.loc':'Gràcia, Barcelona<br><span style="font-size:var(--sz-sm);font-weight:300;color:var(--ink-muted)">Lun – Mié: Torrent de l\'Olla 55<br>Jue: Ferran Puig 28</span>',
+    'opt.jj2':'Nivel 2 · Jorge &amp; Judith (Mar 20:30)',
+    'opt.jj3':'Nivel 3 · Jorge &amp; Judith (Mar 21:30)',
+    'opt.team':'JJ Performance Team (Mar 22:30)',
+    'opt.wedc':'Pareja y Shines (Mié, nueva)',
+    'opt.fund':'Fundamentals (Jue 19:30)',
+    'cls1.name':'Body Movement'
   }
 };
 
@@ -2133,9 +2286,6 @@ function setLang(lang) {
       </details>
 
       <details>
-      </details>
-
-      <details>
         <summary><span data-i18n="faq.q4">What should I wear?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
         <p class="faq-body" data-i18n="faq.a4">Comfortable clothes you can move in. For footwear, anything with a smooth sole works — avoid thick rubber soles like sneakers, which grip the floor and make turning difficult. Dance shoes are great if you have them; leather-soled shoes or socks on a smooth floor work too. Don't overthink it for your first class.</p>
       </details>
@@ -2168,7 +2318,7 @@ function setLang(lang) {
       <div>
         <div class="cinfo-item">
           <div class="cinfo-lbl" data-i18n="cont.studio">Studio</div>
-          <div class="cinfo-val" data-i18n="cont.loc">Gràcia, Barcelona<br><span style="font-size:var(--sz-sm);font-weight:300;color:var(--ink-muted)">In person — exact address sent on reservation</span></div>
+          <div class="cinfo-val" data-i18n="cont.loc">Gràcia, Barcelona<br><span style="font-size:var(--sz-sm);font-weight:300;color:var(--ink-muted)">Mon – Wed: Torrent de l'Olla 55<br>Thu: Ferran Puig 28</span></div>
         </div>
         <div class="cinfo-item">
           <div class="cinfo-lbl" data-i18n="cont.wa">WhatsApp / Phone</div>
@@ -2210,7 +2360,11 @@ function setLang(lang) {
             <option value="" data-i18n="opt.sel">— Select —</option>
             <option data-i18n="opt.bm">Body Movement (Salsa On2 — Mon 20:30)</option>
             <option data-i18n="opt.pe">Pasos &amp; Estilo (Salsa On2 — Mon 21:30)</option>
-            <option data-i18n="opt.fund">Fundamentals of Pasos &amp; Estilo (Thu 19:30)</option>
+            <option data-i18n="opt.jj2">Level 2 · Jorge &amp; Judith (Tue 20:30)</option>
+            <option data-i18n="opt.jj3">Level 3 · Jorge &amp; Judith (Tue 21:30)</option>
+            <option data-i18n="opt.team">JJ Performance Team (Tue 22:30)</option>
+            <option data-i18n="opt.wedc">Partnerwork &amp; Shines (Wed, new)</option>
+            <option data-i18n="opt.fund">Fundamentals (Thu 19:30)</option>
             <option data-i18n="opt.all">All classes</option>
             <option data-i18n="opt.priv">Private Lessons</option>
             <option data-i18n="opt.wed">Wedding Choreography</option>
@@ -2252,7 +2406,6 @@ function setLang(lang) {
       <li><a href="about.html" data-i18n="nav.about">About</a></li>
       <li><a href="#classes" data-i18n="nav.classes">Classes</a></li>
       <li><a href="#schedule" data-i18n="nav.schedule">Schedule</a></li>
-      <li><a href="#testimonials" data-i18n="nav.reviews">Reviews</a></li>
       <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
       <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
     </ul>
