@@ -1990,6 +1990,9 @@ footer{background:#481C34!important}
 .ig-profile:hover .ig-btn { background: #5E2645; }
 .ig-handle { display: none; }
 @media (max-width: 700px) { .ig-profile { gap: 1rem; padding: 1.1rem; } .ig-id { text-align: center; align-items: center; } .ig-stats { gap: 1.25rem; } }
+/* Who teaches each day */
+.wk-loc { display: flex; flex-direction: column; gap: .15rem; }
+.wk-teach { font-weight: 700; font-size: .82rem; color: #FBF8F3; letter-spacing: .01em; }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2101,13 +2104,13 @@ footer{background:#481C34!important}
       <div>
         <p class="lbl" data-i18n="sched.lbl">Weekly Schedule</p>
         <h2 class="hdg" data-i18n="sched.hdg">Every week, on repeat.</h2>
-        <p class="sub" data-i18n="sched.sub">Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in navy) are JJ, Jorge &amp; Judith's own program, separate from Cadance.</p>
+        <p class="sub" data-i18n="sched.sub">Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in navy) are JJ, Judith &amp; Jorge's own program, separate from Cadance.</p>
       </div>
     </div>
     <div class="week-grid">
       <div class="wk-day">
         <div class="wk-head" data-i18n="wk.mon">Monday</div>
-        <div class="wk-loc">Torrent de l'Olla 55</div>
+        <div class="wk-loc"><span class="wk-teach" data-i18n="wk.withj">With Judith</span>Torrent de l'Olla 55</div>
         <div class="wk-body">
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class beg">
             <span class="wk-name" data-i18n="cal.bm">Body Movement</span>
@@ -2123,7 +2126,7 @@ footer{background:#481C34!important}
       </div>
       <div class="wk-day wk-jj">
         <div class="wk-head"><span data-i18n="wk.tue">Tuesday</span> · JJ</div>
-        <div class="wk-loc"><span data-i18n="wk.jjwith">Jorge &amp; Judith</span> · Torrent de l'Olla 55</div>
+        <div class="wk-loc"><span class="wk-teach" data-i18n="wk.withjj">With Judith &amp; Jorge</span>Torrent de l'Olla 55</div>
         <div class="wk-body">
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class">
             <span class="wk-name" data-i18n="wk.jj2">Level 2</span><span class="wk-sub" data-i18n="cls5.name">Shines &amp; Partnerwork</span>
@@ -2139,10 +2142,10 @@ footer{background:#481C34!important}
       </div>
       <div class="wk-day">
         <div class="wk-head" data-i18n="wk.wed">Wednesday</div>
-        <div class="wk-loc">Torrent de l'Olla 55</div>
+        <div class="wk-loc"><span class="wk-teach" data-i18n="wk.withjb">With Judith &amp; Brian</span>Torrent de l'Olla 55</div>
         <div class="wk-body">
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class beg">
-            <span class="wk-name" data-i18n="cl.wed.name">Salsa On2 Beginners</span><span class="wk-sub" data-i18n="wk.wedt">With Judith &amp; Brian</span>
+            <span class="wk-name" data-i18n="cl.wed.name">Salsa On2 Beginners</span>
             <span class="wk-time">20:30 – 21:30</span>
             <span class="wk-level" data-i18n="lv.wed">Beginners</span>
           </a>
@@ -2150,7 +2153,7 @@ footer{background:#481C34!important}
       </div>
       <div class="wk-day">
         <div class="wk-head" data-i18n="wk.thu">Thursday</div>
-        <div class="wk-loc">Ferran Puig 28</div>
+        <div class="wk-loc"><span class="wk-teach" data-i18n="wk.withj">With Judith</span>Ferran Puig 28</div>
         <div class="wk-body">
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class beg">
             <span class="wk-name" data-i18n="cal.fund">Fundamentals</span>
@@ -2160,14 +2163,14 @@ footer{background:#481C34!important}
         </div>
       </div>
     </div>
-    <p class="wk-key" data-i18n="wk.key">All classes last 1 hour · <i>Navy</i> = JJ with Jorge &amp; Judith · Tap a class to reserve on WhatsApp</p>
+    <p class="wk-key" data-i18n="wk.key">All classes last 1 hour · <i>Navy</i> = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp</p>
     <div class="month-dates">
       <p class="lbl" data-i18n="md.lbl">Monthly dates · Jan – Mar 2027</p>
       <p class="md-note" data-i18n="md.note2">Classes are paid by the month, and each month covers four classes of each day. Pick a month to see its class dates:</p>
       <div class="cal" id="cal">
         <div class="cal-tabs" role="tablist"></div>
         <div class="cal-months"></div>
-        <div class="cal-legend"><span><i class="cal-dot"></i><span data-i18n="cal.cad">Cadance class</span></span><span><i class="cal-dot jj"></i><span data-i18n="cal.jj">JJ · Jorge &amp; Judith</span></span></div>
+        <div class="cal-legend"><span><i class="cal-dot"></i><span data-i18n="cal.cad">Cadance class</span></span><span><i class="cal-dot jj"></i><span data-i18n="cal.jj">JJ · Judith &amp; Jorge</span></span></div>
       </div>
     </div>
     <p class="sched-note"><span data-i18n="sched.note">Every week, January to March 2027 —</span> <a href="https://wa.me/18013884572" target="_blank" rel="noopener" data-i18n="sched.link">reserve your spot via WhatsApp →</a></p>
@@ -2324,7 +2327,7 @@ const LANG_T = {
     'cls3.tag':'Salsa On2 · Thu 19:30 – 20:30',
     'cls3.desc':'The foundations of Salsa On2 — steps, coordination, turns, arm styling and body movement. The perfect start for beginners and for dancers moving from On1 to On2.',
     'cls5.name':'Shines &amp; Partnerwork',
-    'cls5.tag':'With Jorge &amp; Judith · Tuesdays',
+    'cls5.tag':'With Judith &amp; Jorge · Tuesdays',
     'cls5.desc':'Level 2 at 20:30 to consolidate your foundations, and Level 3 at 21:30 for more technique and speed.',
     'cls6.name':'Partnerwork &amp; Shines',
     'cls6.tag':'Salsa On2 · Wednesdays',
@@ -2340,9 +2343,9 @@ const LANG_T = {
     'cl.bm.desc':'Salsa On2 · All levels · Torrent de l\'Olla 55, Gràcia',
     'cl.pe.desc':'Salsa On2 · Intermediate · Torrent de l\'Olla 55, Gràcia',
     'cl.jj2':'Level 2 · Shines &amp; Partnerwork',
-    'cl.jj2.desc':'With Jorge &amp; Judith · Intermediate · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj2.desc':'With Judith &amp; Jorge · Intermediate · Torrent de l\'Olla 55, Gràcia',
     'cl.jj3':'Level 3 · Shines &amp; Partnerwork',
-    'cl.jj3.desc':'With Jorge &amp; Judith · Advanced · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj3.desc':'With Judith &amp; Jorge · Advanced · Torrent de l\'Olla 55, Gràcia',
     'cl.team':'JJ Performance Team',
     'cl.team.desc':'Choreographies for shows &amp; festivals · Torrent de l\'Olla 55, Gràcia',
     'cl.wed.name':'Partnerwork &amp; Shines',
@@ -2369,8 +2372,8 @@ const LANG_T = {
     'faq.a5':'Message us on WhatsApp at <a href="https://wa.me/18013884572" style="color:var(--accent);text-decoration:none">+1 801 388 4572</a> and tell us which class you’re interested in. Judith confirms your spot and adds you to the class WhatsApp group.',
     'faq.a6':'Yes. Every class is designed so you can join at any point — Judith structures each session to be accessible whether it\'s your first class or your twentieth. Just message to reserve, or come to a single drop-in class first.',
     'cont.loc':'Gràcia, Barcelona<br><span style="font-size:var(--sz-sm);font-weight:300;color:var(--ink-muted)">Mon – Wed: Torrent de l\'Olla 55<br>Thu: Ferran Puig 28</span>',
-    'opt.jj2':'Level 2 · Jorge &amp; Judith (Tue 20:30)',
-    'opt.jj3':'Level 3 · Jorge &amp; Judith (Tue 21:30)',
+    'opt.jj2':'Level 2 · Judith &amp; Jorge (Tue 20:30)',
+    'opt.jj3':'Level 3 · Judith &amp; Jorge (Tue 21:30)',
     'opt.team':'JJ Performance Team (Tue 22:30)',
     'opt.wedc':'Partnerwork &amp; Shines (Wed, new)',
     'opt.fund':'Fundamentals (Thu 19:30)',
@@ -2380,7 +2383,7 @@ const LANG_T = {
     'wk.thu':'Thursday',
     'wk.jj2':'Level 2',
     'wk.jj3':'Level 3',
-    'wk.jj':'Shines &amp; Partnerwork · Jorge &amp; Judith',
+    'wk.jj':'Shines &amp; Partnerwork · Judith &amp; Jorge',
     'lv.all':'All levels · beginners welcome',
     'lv.int':'Intermediate',
     'lv.int2':'Intermediate',
@@ -2406,17 +2409,17 @@ const LANG_T = {
     'cls6.desc':'A beginners class with Judith &amp; Brian. Learn the basics of Salsa On2 step by step — no experience needed.',
     'cls6.tag':'Salsa On2 · Wed 20:30 – 21:30 · Judith &amp; Brian',
     'wk.wedt':'With Judith &amp; Brian',
-    'faq.a1':'No experience needed to start. At Cadance, Fundamentals on Thursday, Salsa On2 Beginners on Wednesday and Body Movement on Monday welcome beginners; Pasos &amp; Estilo is for dancers with some On2 base. Tuesday Level 2 and 3 are part of JJ, Jorge &amp; Judith\'s separate program. Not sure which fits? Message Judith and she\'ll guide you.',
+    'faq.a1':'No experience needed to start. At Cadance, Fundamentals on Thursday, Salsa On2 Beginners on Wednesday and Body Movement on Monday welcome beginners; Pasos &amp; Estilo is for dancers with some On2 base. Tuesday Level 2 and 3 are part of JJ, Judith &amp; Jorge\'s separate program. Not sure which fits? Message Judith and she\'ll guide you.',
     'opt.all':'All Cadance classes',
     'jj.lbl':'A separate program · In partnership',
     'jj.sub':'JJ is Jorge and Judith\'s own Salsa On2 program, run together on Tuesdays. It\'s separate from Cadance classes.',
     'jj.cta':'Ask about JJ on WhatsApp →',
-    'sched.sub':'Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in navy) are JJ, Jorge &amp; Judith\'s separate program.',
-    'wk.key':'All classes last 1 hour · <i>Navy</i> = JJ with Jorge &amp; Judith · Tap a class to reserve on WhatsApp',
-    'wk.jjwith':'Jorge &amp; Judith',
+    'sched.sub':'Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in navy) are JJ, Judith &amp; Jorge\'s separate program.',
+    'wk.key':'All classes last 1 hour · <i>Navy</i> = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp',
+    'wk.jjwith':'Judith &amp; Jorge',
     'md.note2':'Classes are paid by the month, and each month covers four classes of each day. Pick a month to see its class dates:',
     'cal.cad':'Cadance class',
-    'cal.jj':'JJ · Jorge &amp; Judith',
+    'cal.jj':'JJ · Judith &amp; Jorge',
     'form.wa':'WhatsApp (optional)',
     'form.err':'Sorry, that didn\'t send. Please try again or message us on WhatsApp.',
     'opt.wedc':'Salsa On2 Beginners (Wed 20:30)',
@@ -2426,7 +2429,10 @@ const LANG_T = {
     'ig.posts':'posts',
     'ig.followers':'followers',
     'ig.following':'following',
-    'ig.followbtn':'Follow'
+    'ig.followbtn':'Follow',
+    'wk.withj':'With Judith',
+    'wk.withjj':'With Judith &amp; Jorge',
+    'wk.withjb':'With Judith &amp; Brian'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2527,7 +2533,7 @@ const LANG_T = {
     'cls3.tag':'Salsa On2 · Jue 19:30 – 20:30',
     'cls3.desc':'Las bases de la Salsa On2 — pasos, coordinación, giros, estilo de brazos y movimiento corporal. El comienzo perfecto para principiantes y para quien viene de On1 y quiere pasar a On2.',
     'cls5.name':'Shines &amp; Partnerwork',
-    'cls5.tag':'Con Jorge &amp; Judith · Martes',
+    'cls5.tag':'Con Judith &amp; Jorge · Martes',
     'cls5.desc':'Nivel 2 a las 20:30 para consolidar bases y Nivel 3 a las 21:30 con más técnica y rapidez.',
     'cls6.name':'Pareja y Shines',
     'cls6.tag':'Salsa On2 · Miércoles',
@@ -2544,9 +2550,9 @@ const LANG_T = {
     'cl.bm.desc':'Salsa On2 · Todos los niveles · Torrent de l\'Olla 55, Gràcia',
     'cl.pe.desc':'Salsa On2 · Intermedio · Torrent de l\'Olla 55, Gràcia',
     'cl.jj2':'Nivel 2 · Shines &amp; Partnerwork',
-    'cl.jj2.desc':'Con Jorge &amp; Judith · Intermedio · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj2.desc':'Con Judith &amp; Jorge · Intermedio · Torrent de l\'Olla 55, Gràcia',
     'cl.jj3':'Nivel 3 · Shines &amp; Partnerwork',
-    'cl.jj3.desc':'Con Jorge &amp; Judith · Avanzado · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj3.desc':'Con Judith &amp; Jorge · Avanzado · Torrent de l\'Olla 55, Gràcia',
     'cl.team':'JJ Performance Team',
     'cl.team.desc':'Coreografías para shows y festivales · Torrent de l\'Olla 55, Gràcia',
     'cl.wed.name':'Pareja y Shines',
@@ -2574,8 +2580,8 @@ const LANG_T = {
     'faq.a5':'Escríbenos por WhatsApp al <a href="https://wa.me/18013884572" style="color:var(--accent);text-decoration:none">+1 801 388 4572</a> y dinos qué clase te interesa. Judith confirma tu plaza y te añade al grupo de WhatsApp de la clase.',
     'faq.a6':'Sí. Todas las clases están pensadas para que puedas unirte en cualquier momento — Judith estructura cada sesión para que sea accesible, sea tu primera clase o la número veinte. Escríbenos para reservar, o ven primero a una clase suelta.',
     'cont.loc':'Gràcia, Barcelona<br><span style="font-size:var(--sz-sm);font-weight:300;color:var(--ink-muted)">Lun – Mié: Torrent de l\'Olla 55<br>Jue: Ferran Puig 28</span>',
-    'opt.jj2':'Nivel 2 · Jorge &amp; Judith (Mar 20:30)',
-    'opt.jj3':'Nivel 3 · Jorge &amp; Judith (Mar 21:30)',
+    'opt.jj2':'Nivel 2 · Judith &amp; Jorge (Mar 20:30)',
+    'opt.jj3':'Nivel 3 · Judith &amp; Jorge (Mar 21:30)',
     'opt.team':'JJ Performance Team (Mar 22:30)',
     'opt.wedc':'Pareja y Shines (Mié, nueva)',
     'opt.fund':'Fundamentals (Jue 19:30)',
@@ -2586,7 +2592,7 @@ const LANG_T = {
     'wk.thu':'Jueves',
     'wk.jj2':'Nivel 2',
     'wk.jj3':'Nivel 3',
-    'wk.jj':'Shines &amp; Partnerwork · Jorge &amp; Judith',
+    'wk.jj':'Shines &amp; Partnerwork · Judith &amp; Jorge',
     'lv.all':'Todos los niveles · apta para principiantes',
     'lv.int':'Intermedio',
     'lv.int2':'Intermedio',
@@ -2612,17 +2618,17 @@ const LANG_T = {
     'cls6.desc':'Clase de principiantes con Judith y Brian. Aprende las bases de la Salsa On2 paso a paso, sin experiencia previa.',
     'cls6.tag':'Salsa On2 · Mié 20:30 – 21:30 · Judith y Brian',
     'wk.wedt':'Con Judith y Brian',
-    'faq.a1':'No necesitas experiencia para empezar. En Cadance, Fundamentals (jueves), Salsa On2 Principiantes (miércoles) y Body Movement (lunes) son para principiantes; Pasos &amp; Estilo es para quien ya tiene algo de base en On2. Los niveles 2 y 3 del martes son de JJ, el programa aparte de Jorge y Judith. ¿No sabes cuál elegir? Escríbele a Judith y te orienta.',
+    'faq.a1':'No necesitas experiencia para empezar. En Cadance, Fundamentals (jueves), Salsa On2 Principiantes (miércoles) y Body Movement (lunes) son para principiantes; Pasos &amp; Estilo es para quien ya tiene algo de base en On2. Los niveles 2 y 3 del martes son de JJ, el programa aparte de Judith y Jorge. ¿No sabes cuál elegir? Escríbele a Judith y te orienta.',
     'opt.all':'Todas las clases de Cadance',
     'jj.lbl':'Un programa aparte · En colaboración',
-    'jj.sub':'JJ es el programa de Salsa On2 de Jorge y Judith, juntos los martes. Va aparte de las clases de Cadance.',
+    'jj.sub':'JJ es el programa de Salsa On2 de Judith y Jorge, juntos los martes. Va aparte de las clases de Cadance.',
     'jj.cta':'Pregunta por JJ en WhatsApp →',
-    'sched.sub':'De lunes a jueves — presencial en Gràcia, Barcelona. Los martes (en azul marino) son JJ, el programa aparte de Jorge y Judith.',
-    'wk.key':'Todas las clases duran 1 hora · <i>Azul marino</i> = JJ con Jorge y Judith · Toca una clase para reservar por WhatsApp',
-    'wk.jjwith':'Jorge y Judith',
+    'sched.sub':'De lunes a jueves — presencial en Gràcia, Barcelona. Los martes (en azul marino) son JJ, el programa aparte de Judith y Jorge.',
+    'wk.key':'Todas las clases duran 1 hora · <i>Azul marino</i> = JJ con Judith y Jorge · Toca una clase para reservar por WhatsApp',
+    'wk.jjwith':'Judith y Jorge',
     'md.note2':'Las clases se pagan por mes, y cada mes incluye cuatro clases de cada día. Elige un mes para ver sus fechas:',
     'cal.cad':'Clase de Cadance',
-    'cal.jj':'JJ · Jorge y Judith',
+    'cal.jj':'JJ · Judith y Jorge',
     'form.wa':'WhatsApp (opcional)',
     'form.err':'Vaya, no se ha enviado. Inténtalo de nuevo o escríbenos por WhatsApp.',
     'opt.wedc':'Salsa On2 Principiantes (Mié 20:30)',
@@ -2632,7 +2638,10 @@ const LANG_T = {
     'ig.posts':'publicaciones',
     'ig.followers':'seguidores',
     'ig.following':'seguidos',
-    'ig.followbtn':'Seguir'
+    'ig.followbtn':'Seguir',
+    'wk.withj':'Con Judith',
+    'wk.withjj':'Con Judith y Jorge',
+    'wk.withjb':'Con Judith y Brian'
   }
 };
 
@@ -2773,9 +2782,9 @@ function setLang(lang) {
             <option data-i18n="opt.wedc">Salsa On2 Beginners (Wed 20:30)</option>
             <option data-i18n="opt.fund">Fundamentals (Thu 19:30)</option>
             <option data-i18n="opt.all">All Cadance classes</option>
-            <optgroup label="JJ · Jorge &amp; Judith">
-              <option data-i18n="opt.jj2">Level 2 · Jorge &amp; Judith (Tue 20:30)</option>
-              <option data-i18n="opt.jj3">Level 3 · Jorge &amp; Judith (Tue 21:30)</option>
+            <optgroup label="JJ · Judith &amp; Jorge">
+              <option data-i18n="opt.jj2">Level 2 · Judith &amp; Jorge (Tue 20:30)</option>
+              <option data-i18n="opt.jj3">Level 3 · Judith &amp; Jorge (Tue 21:30)</option>
             </optgroup>
             <option data-i18n="opt.priv">Private Lessons</option>
             <option data-i18n="opt.wed">Wedding Choreography</option>
