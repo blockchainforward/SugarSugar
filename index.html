@@ -1816,8 +1816,9 @@ body::before { display: none; }
 .form-error { color: #F2CDB0; font-size: var(--sz-sm); margin: 0; }
 .form-submit:disabled { opacity: .7; cursor: wait; }
 /* Hero: self-hosted video, wide crop on desktop, full vertical on phones */
-.hero-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
-@media (orientation: portrait) { .hero-vid { object-position: 50% 60%; } }
+.hero-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+.video-showcase-bg { top: var(--nav-h, 104px); }
+@media (orientation: portrait) { .hero-vid { object-position: 50% 55%; } }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2739,6 +2740,10 @@ async function handleSubmit(e) {
   render();
 })();
 </script>
+<script>
+(function(){var n=document.getElementById('nav');if(!n)return;function f(){document.documentElement.style.setProperty('--nav-h',n.offsetHeight+'px');}f();addEventListener('resize',f);})();
+</script>
+
 
 <!-- ═══ FLOATING WHATSAPP WIDGET ═══ -->
 <div class="wa-widget">
