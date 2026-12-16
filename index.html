@@ -1993,6 +1993,36 @@ footer{background:#481C34!important}
 /* Who teaches each day */
 .wk-loc { display: flex; flex-direction: column; gap: .15rem; }
 .wk-teach { font-weight: 700; font-size: .82rem; color: #FBF8F3; letter-spacing: .01em; }
+/* ═══ Book Judith ═══ */
+.bk { padding: 4.5rem 0 5rem; background: #FBF8F3; }
+.bk-wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.5rem; display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: 3.5rem; align-items: start; }
+.bk-media { position: relative; aspect-ratio: 3/4; border-radius: 22px; overflow: hidden; background: #2A1220; box-shadow: 0 20px 50px rgba(51,33,44,.22); position: sticky; top: calc(var(--nav-h,104px) + 1.5rem); }
+.bk-badge { position: absolute; left: 1rem; bottom: 1rem; z-index: 2; background: rgba(251,248,243,.94); color: #5A2441; font-weight: 700; font-size: .8rem; padding: .5rem .9rem; border-radius: 999px; }
+.bk .lbl { color: #743155; text-align: left; }
+.bk-hdg { font-size: clamp(2rem, 3.6vw, 3rem); font-weight: 800; letter-spacing: -.03em; color: #33212C; margin: .4rem 0 .8rem; line-height: 1.05; }
+.bk-intro { color: #5E4B57; font-size: 1.05rem; line-height: 1.6; margin: 0 0 1.5rem; max-width: 560px; }
+.bk-list { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; grid-template-columns: 1fr 1fr; gap: .9rem 1.5rem; }
+.bk-list li { display: flex; flex-direction: column; gap: .2rem; padding-left: .9rem; border-left: 3px solid #743155; }
+.bk-list b { color: #33212C; font-size: .98rem; }
+.bk-list span { color: #6A5562; font-size: .88rem; line-height: 1.45; }
+.bk-facts { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.75rem; }
+.bk-facts span { background: #F1E6EC; color: #5A2441; font-size: .82rem; font-weight: 600; padding: .45rem .8rem; border-radius: 999px; }
+.bk-form { background: #FFFFFF; border: 1px solid #EADDE4; border-radius: 18px; padding: 1.25rem; display: grid; gap: .7rem; }
+.bk-row { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+.bk-form input, .bk-form select, .bk-form textarea { width: 100%; font: inherit; font-size: 16px; color: #33212C; background: #FBF8F3; border: 1px solid #E3D5DC; border-radius: 10px; padding: .75rem .9rem; }
+.bk-form input:focus, .bk-form select:focus, .bk-form textarea:focus { outline: 2px solid #743155; outline-offset: 1px; }
+.bk-btn { justify-self: start; background: #743155; color: #FBF8F3; border: 0; border-radius: 999px; padding: .85rem 1.8rem; font: inherit; font-weight: 700; cursor: pointer; min-height: 44px; }
+.bk-btn:hover { background: #5E2645; }
+.bk-btn:disabled { opacity: .7; cursor: wait; }
+.bk-ok { color: #2F6B45; font-weight: 600; margin: 0; }
+.bk-err { color: #A3304B; font-weight: 600; margin: 0; }
+.bk-mail { margin: 0; font-size: .88rem; color: #6A5562; }
+.bk-mail a { color: #743155; font-weight: 600; }
+@media (max-width: 860px) {
+  .bk-wrap { grid-template-columns: 1fr; gap: 2rem; }
+  .bk-media { position: relative; top: auto; max-width: 420px; width: 100%; margin: 0 auto; }
+  .bk-list, .bk-row { grid-template-columns: 1fr; }
+}
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2004,6 +2034,7 @@ footer{background:#481C34!important}
     <li><a href="about.html" data-i18n="nav.about">About</a></li>
     <li><a href="#classes" data-i18n="nav.classes">Classes</a></li>
     <li><a href="#schedule" data-i18n="nav.schedule">Schedule</a></li>
+    <li><a href="#booking" data-i18n="nav.book">Book Judith</a></li>
     <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
     <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
   </ul>
@@ -2208,6 +2239,57 @@ footer{background:#481C34!important}
     </div>
   </div>
 </section>
+
+<!-- ═══ BOOK JUDITH (promoters, festivals, schools) ═══ -->
+<section id="booking" class="bk">
+  <div class="bk-wrap">
+    <div class="bk-media">
+      <video class="card-vid" muted loop playsinline preload="none" poster="images/booking-show.jpg" aria-hidden="true"><source src="videos/booking-show.mp4" type="video/mp4"></video>
+      <span class="bk-badge" data-i18n="bk.badge">World Vice Champion · Salsa On2 2024</span>
+    </div>
+    <div class="bk-body">
+      <p class="lbl" data-i18n="bk.lbl">For promoters, festivals &amp; schools</p>
+      <h2 class="bk-hdg" data-i18n="bk.hdg">Bring Judith to your event.</h2>
+      <p class="bk-intro" data-i18n="bk.intro">Workshops, shows and intensives with a World Vice Champion — for salsa festivals, congresses and dance schools around the world.</p>
+      <ul class="bk-list">
+        <li><b data-i18n="bk.o1t">Workshops &amp; masterclasses</b><span data-i18n="bk.o1">Salsa On2 technique, shines, styling, body movement and Afro-Cuban.</span></li>
+        <li><b data-i18n="bk.o2t">Festivals &amp; congresses</b><span data-i18n="bk.o2">Workshops, social dancing and performances for your line-up.</span></li>
+        <li><b data-i18n="bk.o3t">Shows &amp; performances</b><span data-i18n="bk.o3">Solo and partner shows for events and galas.</span></li>
+        <li><b data-i18n="bk.o4t">School intensives</b><span data-i18n="bk.o4">Weekend bootcamps and teacher training for dance schools.</span></li>
+      </ul>
+      <div class="bk-facts">
+        <span data-i18n="bk.f1">🏆 World Vice Champion 2024</span>
+        <span data-i18n="bk.f2">🌍 Europe &amp; Asia tour 2025</span>
+        <span data-i18n="bk.f3">📱 29.2K followers</span>
+        <span data-i18n="bk.f4">🗣️ English · Español · Deutsch · Português</span>
+      </div>
+      <form class="bk-form" id="bkForm" onsubmit="bookSubmit(event)">
+        <div class="bk-row">
+          <input name="name" required placeholder="Your name" data-i18n-ph="bk.ph.name" aria-label="Your name">
+          <input name="email" type="email" required placeholder="Email" data-i18n-ph="bk.ph.email" aria-label="Email">
+        </div>
+        <div class="bk-row">
+          <input name="event" placeholder="Event / school name" data-i18n-ph="bk.ph.event" aria-label="Event or school name">
+          <input name="where" placeholder="City · dates" data-i18n-ph="bk.ph.where" aria-label="City and dates">
+        </div>
+        <select name="type" aria-label="Type of booking">
+          <option data-i18n="bk.t1">Workshops / masterclass</option>
+          <option data-i18n="bk.t2">Festival / congress</option>
+          <option data-i18n="bk.t3">Show / performance</option>
+          <option data-i18n="bk.t4">School intensive</option>
+          <option data-i18n="bk.t5">Something else</option>
+        </select>
+        <textarea name="details" rows="3" placeholder="Tell us about your event…" data-i18n-ph="bk.ph.details" aria-label="Details"></textarea>
+        <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
+        <button type="submit" class="bk-btn" data-i18n="bk.btn">Request a booking →</button>
+        <p class="bk-ok" id="bkOk" hidden data-i18n="bk.ok">Thank you! Judith will get back to you within 48 hours.</p>
+        <p class="bk-err" id="bkErr" hidden data-i18n="bk.err">That didn't send. Please email cadancedanceco@gmail.com.</p>
+        <p class="bk-mail"><span data-i18n="bk.mail">Or email</span> <a href="mailto:cadancedanceco@gmail.com?subject=Booking%20request%20-%20Judith%20Marie">cadancedanceco@gmail.com</a></p>
+      </form>
+    </div>
+  </div>
+</section>
+
 
 
 <!-- ═══ PRIVATE LESSONS ═══ -->
@@ -2432,7 +2514,21 @@ const LANG_T = {
     'ig.followbtn':'Follow',
     'wk.withj':'Judith',
     'wk.withjj':'Judith &amp; Jorge',
-    'wk.withjb':'Judith &amp; Brian'
+    'wk.withjb':'Judith &amp; Brian',
+    'nav.book':'Book Judith',
+    'opt.book':'Workshop / festival booking',
+    'bk.badge':'World Vice Champion · Salsa On2 2024',
+    'bk.lbl':'For promoters, festivals &amp; schools',
+    'bk.hdg':'Bring Judith to your event.',
+    'bk.intro':'Workshops, shows and intensives with a World Vice Champion — for salsa festivals, congresses and dance schools around the world.',
+    'bk.o1t':'Workshops &amp; masterclasses','bk.o1':'Salsa On2 technique, shines, styling, body movement and Afro-Cuban.',
+    'bk.o2t':'Festivals &amp; congresses','bk.o2':'Workshops, social dancing and performances for your line-up.',
+    'bk.o3t':'Shows &amp; performances','bk.o3':'Solo and partner shows for events and galas.',
+    'bk.o4t':'School intensives','bk.o4':'Weekend bootcamps and teacher training for dance schools.',
+    'bk.f1':'🏆 World Vice Champion 2024','bk.f2':'🌍 Europe &amp; Asia tour 2025','bk.f3':'📱 29.2K followers','bk.f4':'🗣️ English · Español · Deutsch · Português',
+    'bk.ph.name':'Your name','bk.ph.email':'Email','bk.ph.event':'Event / school name','bk.ph.where':'City · dates','bk.ph.details':'Tell us about your event…',
+    'bk.t1':'Workshops / masterclass','bk.t2':'Festival / congress','bk.t3':'Show / performance','bk.t4':'School intensive','bk.t5':'Something else',
+    'bk.btn':'Request a booking →','bk.ok':'Thank you! Judith will get back to you within 48 hours.','bk.err':'That didn\'t send. Please email cadancedanceco@gmail.com.','bk.mail':'Or email'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2641,7 +2737,21 @@ const LANG_T = {
     'ig.followbtn':'Seguir',
     'wk.withj':'Judith',
     'wk.withjj':'Judith y Jorge',
-    'wk.withjb':'Judith y Brian'
+    'wk.withjb':'Judith y Brian',
+    'nav.book':'Contratar a Judith',
+    'opt.book':'Workshop / festival (contratación)',
+    'bk.badge':'Subcampeona del Mundo · Salsa On2 2024',
+    'bk.lbl':'Para promotores, festivales y escuelas',
+    'bk.hdg':'Lleva a Judith a tu evento.',
+    'bk.intro':'Workshops, shows e intensivos con una subcampeona del mundo — para festivales y congresos de salsa y escuelas de baile de todo el mundo.',
+    'bk.o1t':'Workshops y masterclasses','bk.o1':'Técnica de Salsa On2, shines, estilo, body movement y afrocubano.',
+    'bk.o2t':'Festivales y congresos','bk.o2':'Workshops, baile social y shows para tu cartel.',
+    'bk.o3t':'Shows y actuaciones','bk.o3':'Shows en solitario y en pareja para eventos y galas.',
+    'bk.o4t':'Intensivos para escuelas','bk.o4':'Bootcamps de fin de semana y formación de profesores.',
+    'bk.f1':'🏆 Subcampeona del Mundo 2024','bk.f2':'🌍 Gira por Europa y Asia 2025','bk.f3':'📱 29.2K seguidores','bk.f4':'🗣️ English · Español · Deutsch · Português',
+    'bk.ph.name':'Tu nombre','bk.ph.email':'Email','bk.ph.event':'Evento / escuela','bk.ph.where':'Ciudad · fechas','bk.ph.details':'Cuéntanos sobre tu evento…',
+    'bk.t1':'Workshops / masterclass','bk.t2':'Festival / congreso','bk.t3':'Show / actuación','bk.t4':'Intensivo para escuela','bk.t5':'Otra cosa',
+    'bk.btn':'Solicitar contratación →','bk.ok':'Gracias! Judith te responderá en 48 horas.','bk.err':'No se ha enviado. Escríbenos a cadancedanceco@gmail.com.','bk.mail':'O escribe a'
   }
 };
 
@@ -2743,7 +2853,7 @@ function setLang(lang) {
         </div>
         <div class="cinfo-item">
           <div class="cinfo-lbl" data-i18n="cont.email">Email</div>
-          <div class="cinfo-val" style="font-size:var(--sz-base);font-weight:400">hello@cadanceco.com</div>
+          <div class="cinfo-val" style="font-size:var(--sz-base);font-weight:400"><a href="mailto:cadancedanceco@gmail.com" style="color:inherit">cadancedanceco@gmail.com</a></div>
         </div>
         <div class="cinfo-item">
           <div class="cinfo-lbl" data-i18n="cont.follow">Follow Along</div>
@@ -2787,6 +2897,7 @@ function setLang(lang) {
               <option data-i18n="opt.jj3">Level 3 · Judith &amp; Jorge (Tue 21:30)</option>
             </optgroup>
             <option data-i18n="opt.priv">Private Lessons</option>
+            <option data-i18n="opt.book">Workshop / festival booking</option>
             <option data-i18n="opt.wed">Wedding Choreography</option>
             <option data-i18n="opt.comp">Competition Prep</option>
             <option data-i18n="opt.other">Something else</option>
@@ -2814,6 +2925,7 @@ function setLang(lang) {
       <li><a href="about.html" data-i18n="nav.about">About</a></li>
       <li><a href="#classes" data-i18n="nav.classes">Classes</a></li>
       <li><a href="#schedule" data-i18n="nav.schedule">Schedule</a></li>
+      <li><a href="#booking" data-i18n="nav.book">Book Judith</a></li>
       <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
       <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
     </ul>
@@ -2971,6 +3083,26 @@ document.addEventListener('DOMContentLoaded', function() {
   new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){v.play().catch(function(){});} else {v.pause();} });}).observe(v);
 })();
 </script>
+<script>
+/* Booking form → same studio worker endpoint (saved in Airtable "Website enquiries") */
+async function bookSubmit(e){
+  e.preventDefault();
+  var f=e.target, b=f.querySelector('.bk-btn'), ok=document.getElementById('bkOk'), er=document.getElementById('bkErr');
+  ok.hidden=true; er.hidden=true;
+  var d=Object.fromEntries(new FormData(f).entries());
+  var payload={ firstName:d.name, lastName:'', email:d.email, website:d.website||'',
+    interest:'BOOKING · '+d.type, lang:(document.documentElement.lang==='es'?'es':'en'),
+    message:'Event/school: '+(d.event||'-')+'\nCity & dates: '+(d.where||'-')+'\n\n'+(d.details||'') };
+  var t=b.innerHTML; b.disabled=true; b.innerHTML='…';
+  try{
+    var r=await fetch('https://studio-assistant.blockchainforward.workers.dev/contact?company=cadance',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+    if(!r.ok) throw new Error(r.status);
+    ok.hidden=false; f.reset();
+  }catch(_){ er.hidden=false; }
+  finally{ b.disabled=false; b.innerHTML=t; }
+}
+</script>
+
 
 
 
