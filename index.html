@@ -1728,6 +1728,22 @@ footer { background: #1E2038; }
 .jj-cta { color: #fff; }
 h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 500; letter-spacing: -0.01em; }
 .hero, .video-showcase, .video-showcase-bg { background-color: var(--bg); }
+/* Class tiles: looping video backgrounds, portrait tiles 3 + 2 */
+.classes-grid { grid-template-columns: repeat(6, minmax(0,1fr)); }
+.classes-grid .class-card { grid-column: span 2; aspect-ratio: 3 / 4; min-height: 0; }
+.classes-grid .class-card:nth-child(4) { grid-column: 2 / 4; }
+.classes-grid .class-card:nth-child(5) { grid-column: 4 / 6; }
+.card-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.class-card::before { background: linear-gradient(to top, rgba(20,22,40,.92) 0%, rgba(20,22,40,.55) 45%, rgba(20,22,40,0) 75%); }
+@media (max-width: 900px) {
+  .classes-grid { grid-template-columns: 1fr 1fr; }
+  .classes-grid .class-card, .classes-grid .class-card:nth-child(4), .classes-grid .class-card:nth-child(5) { grid-column: auto; }
+}
+@media (max-width: 600px) {
+  .classes-grid { grid-template-columns: 1fr; }
+  .classes-grid .class-card { aspect-ratio: 4 / 5; }
+}
+@media (prefers-reduced-motion: reduce) { .card-vid { display: none; } }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -1854,6 +1870,7 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
     <p class="sub"><span data-i18n="cls.sub">Cadance Salsa On2 classes on Monday, Wednesday and Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.</span></p>
     <div class="classes-grid">
       <div class="class-card card-fund">
+        <video class="card-vid" autoplay muted loop playsinline preload="metadata" poster="images/poster-fundamentals.jpg" aria-hidden="true"><source src="videos/class-fundamentals.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls3.name">Fundamentals</div>
           <span class="class-tag" data-i18n="cls3.tag">Salsa On2 · Thu 19:30 – 20:30</span>
@@ -1862,6 +1879,7 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
         </div>
       </div>
       <div class="class-card card-body-mv">
+        <video class="card-vid" autoplay muted loop playsinline preload="metadata" poster="images/poster-body-movement.jpg" aria-hidden="true"><source src="videos/class-body-movement.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls1.name">Body Movement</div>
           <span class="class-tag" data-i18n="cls1.tag">Salsa On2 · Mon 20:30 – 21:30</span>
@@ -1870,6 +1888,7 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
         </div>
       </div>
       <div class="class-card card-pasos">
+        <video class="card-vid" autoplay muted loop playsinline preload="metadata" poster="images/poster-pasos-estilo.jpg" aria-hidden="true"><source src="videos/class-pasos-estilo.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls2.name">Pasos &amp; Estilo</div>
           <span class="class-tag" data-i18n="cls2.tag">Salsa On2 · Mon 21:30 – 22:30</span>
@@ -1878,6 +1897,7 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
         </div>
       </div>
       <div class="class-card card-wed">
+        <video class="card-vid" autoplay muted loop playsinline preload="metadata" poster="images/poster-beginners.jpg" aria-hidden="true"><source src="videos/class-beginners.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls6.name">Salsa On2 Beginners</div>
           <span class="class-tag"><span data-i18n="cls6.tag">Salsa On2 · Wed 20:30 – 21:30 · Judith &amp; Brian</span><span class="class-new" data-i18n="cls.new">New 2027</span></span>
@@ -1886,6 +1906,7 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
         </div>
       </div>
       <div class="class-card card-private">
+        <video class="card-vid" autoplay muted loop playsinline preload="metadata" poster="images/poster-private.jpg" aria-hidden="true"><source src="videos/class-private.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls4.name">Private Lessons</div>
           <span class="class-tag" data-i18n="cls4.tag">One-on-One · In Person</span>
