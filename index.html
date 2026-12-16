@@ -2026,6 +2026,13 @@ footer{background:#481C34!important}
 .bk-cta { display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; }
 a.bk-btn { display: inline-block; text-decoration: none; }
 @media (max-width: 860px) { .bk-cta { align-items: center; } }
+/* 6 class tiles: 3 + 3; JJ tile in navy */
+.classes-grid .class-card, .classes-grid .class-card:nth-child(4), .classes-grid .class-card:nth-child(5) { grid-column: span 2 !important; }
+.card-jjt::before { background: linear-gradient(to top, rgba(22,24,48,.93) 0%, rgba(22,24,48,.78) 40%, rgba(22,24,48,.35) 58%, rgba(22,24,48,0) 72%) !important; }
+.card-jjt .class-cta { background: rgba(38,40,70,.55) !important; border-color: #C7D0EA !important; }
+.card-jjt .class-tag { color: #C7D0EA !important; }
+.jj-flag { position: absolute; top: 1rem; left: 1rem; z-index: 3; background: #262846; color: #FBF8F3; font-weight: 800; font-size: .8rem; letter-spacing: .06em; padding: .35rem .7rem; border-radius: 999px; }
+@media (max-width: 900px) { .classes-grid .class-card, .classes-grid .class-card:nth-child(4), .classes-grid .class-card:nth-child(5) { grid-column: auto !important; } }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2080,7 +2087,7 @@ a.bk-btn { display: inline-block; text-decoration: none; }
   <div class="container">
     <h2 class="hdg-rule" data-i18n="cls.hdg">Find the Perfect Fit for You.</h2>
     <span class="rule-line"></span>
-    <p class="sub"><span data-i18n="cls.sub">Cadance Salsa On2 classes on Monday, Wednesday and Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.</span></p>
+    <p class="sub"><span data-i18n="cls.sub">Salsa On2 classes Monday to Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.</span></p>
     <div class="classes-grid">
       <div class="class-card card-body-mv">
         <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-body-movement.jpg" aria-hidden="true"><source src="videos/class-body-movement-v3.mp4" type="video/mp4"></video>
@@ -2097,6 +2104,16 @@ a.bk-btn { display: inline-block; text-decoration: none; }
           <div class="class-name" data-i18n="cls2.name">Pasos &amp; Estilo</div>
           <span class="class-tag" data-i18n="cls2.tag">Salsa On2 · Mon 21:30 – 22:30</span>
           <p class="class-desc"><span data-i18n="cls2.desc">Footwork, turn patterns, and individual styling — arms, timing, presence — that define your voice on the dance floor. For dancers with an On2 base.</span></p>
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
+        </div>
+      </div>
+      <div class="class-card card-jjt">
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-jj.jpg" aria-hidden="true"><source src="videos/class-jj-v3.mp4" type="video/mp4"></video>
+        <span class="jj-flag">JJ</span>
+        <div class="class-card-body">
+          <div class="class-name" data-i18n="cljj.name">Shines &amp; Partnerwork</div>
+          <span class="class-tag" data-i18n="cljj.tag">JJ · Tue 20:30 – 22:30 · Judith &amp; Jorge</span>
+          <p class="class-desc"><span data-i18n="cljj.desc">Judith &amp; Jorge's own program, separate from Cadance. Level 2 (intermediate) at 20:30 and Level 3 (advanced) at 21:30.</span></p>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
@@ -2468,7 +2485,7 @@ const LANG_T = {
     'md.wed.1':'13, 20, 27 Jan · 3 Feb',
     'md.wed.2':'10, 17, 24 Feb · 3 Mar',
     'md.wed.3':'10, 17, 24, 31 Mar',
-    'cls.sub':'Cadance Salsa On2 classes on Monday, Wednesday and Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.',
+    'cls.sub':'Salsa On2 classes Monday to Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.',
     'sched.sub':'Monday, Wednesday and Thursday — in person in Gràcia, Barcelona. Looking for Tuesdays? That\'s JJ, below.',
     'cls6.desc':'A beginners class with Judith &amp; Brian. Learn the basics of Salsa On2 step by step — no experience needed.',
     'cls6.tag':'Salsa On2 · Wed 20:30 – 21:30 · Judith &amp; Brian',
@@ -2510,7 +2527,10 @@ const LANG_T = {
     'bk.f1':'🏆 World Vice Champion 2024','bk.f2':'🌍 Europe &amp; Asia tour 2025','bk.f3':'📱 29.2K followers','bk.f4':'🗣️ English · Español · Deutsch · Português',
     'bk.ph.name':'Your name','bk.ph.email':'Email','bk.ph.event':'Event / school name','bk.ph.where':'City · dates','bk.ph.details':'Tell us about your event…',
     'bk.t1':'Workshops / masterclass','bk.t2':'Festival / congress','bk.t3':'Show / performance','bk.t4':'School intensive','bk.t5':'Something else',
-    'bk.btn':'Request a booking →','bk.ok':'Thank you! Judith will get back to you within 48 hours.','bk.err':'That didn\'t send. Please email cadancedanceco@gmail.com.','bk.mail':'Or email'
+    'bk.btn':'Request a booking →','bk.ok':'Thank you! Judith will get back to you within 48 hours.','bk.err':'That didn\'t send. Please email cadancedanceco@gmail.com.','bk.mail':'Or email',
+    'cljj.name':'Shines &amp; Partnerwork',
+    'cljj.tag':'JJ · Tue 20:30 – 22:30 · Judith &amp; Jorge',
+    'cljj.desc':'Judith &amp; Jorge\'s own program, separate from Cadance. Level 2 (intermediate) at 20:30 and Level 3 (advanced) at 21:30.'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2691,7 +2711,7 @@ const LANG_T = {
     'md.wed.1':'13, 20, 27 ene · 3 feb',
     'md.wed.2':'10, 17, 24 feb · 3 mar',
     'md.wed.3':'10, 17, 24, 31 mar',
-    'cls.sub':'Clases de Salsa On2 de Cadance los lunes, miércoles y jueves — presenciales en Gràcia, Barcelona. Empieza con una y suma más a medida que creces.',
+    'cls.sub':'Clases de Salsa On2 de lunes a jueves — presenciales en Gràcia, Barcelona. Empieza con una y suma más a medida que creces.',
     'sched.sub':'Lunes, miércoles y jueves — presencial en Gràcia, Barcelona. ¿Buscas los martes? Eso es JJ, más abajo.',
     'cls6.desc':'Clase de principiantes con Judith y Brian. Aprende las bases de la Salsa On2 paso a paso, sin experiencia previa.',
     'cls6.tag':'Salsa On2 · Mié 20:30 – 21:30 · Judith y Brian',
@@ -2733,7 +2753,10 @@ const LANG_T = {
     'bk.f1':'🏆 Subcampeona del Mundo 2024','bk.f2':'🌍 Gira por Europa y Asia 2025','bk.f3':'📱 29.2K seguidores','bk.f4':'🗣️ English · Español · Deutsch · Português',
     'bk.ph.name':'Tu nombre','bk.ph.email':'Email','bk.ph.event':'Evento / escuela','bk.ph.where':'Ciudad · fechas','bk.ph.details':'Cuéntanos sobre tu evento…',
     'bk.t1':'Workshops / masterclass','bk.t2':'Festival / congreso','bk.t3':'Show / actuación','bk.t4':'Intensivo para escuela','bk.t5':'Otra cosa',
-    'bk.btn':'Solicitar contratación →','bk.ok':'Gracias! Judith te responderá en 48 horas.','bk.err':'No se ha enviado. Escríbenos a cadancedanceco@gmail.com.','bk.mail':'O escribe a'
+    'bk.btn':'Solicitar contratación →','bk.ok':'Gracias! Judith te responderá en 48 horas.','bk.err':'No se ha enviado. Escríbenos a cadancedanceco@gmail.com.','bk.mail':'O escribe a',
+    'cljj.name':'Shines &amp; Partnerwork',
+    'cljj.tag':'JJ · Mar 20:30 – 22:30 · Judith y Jorge',
+    'cljj.desc':'El programa de Judith y Jorge, aparte de Cadance. Nivel 2 (intermedio) a las 20:30 y Nivel 3 (avanzado) a las 21:30.'
   }
 };
 
