@@ -1815,6 +1815,9 @@ body::before { display: none; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .form-error { color: #F2CDB0; font-size: var(--sz-sm); margin: 0; }
 .form-submit:disabled { opacity: .7; cursor: wait; }
+/* Hero: self-hosted video, wide crop on desktop, full vertical on phones */
+.hero-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+@media (orientation: portrait) { .hero-vid { object-position: 50% 60%; } }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -1853,11 +1856,10 @@ body::before { display: none; }
 <!-- ═══ VIDEO SHOWCASE / HERO ═══ -->
 <div class="video-showcase" id="top">
   <div class="video-showcase-bg">
-    <iframe
-      src="https://player.vimeo.com/video/1225021383?background=1&autoplay=1&loop=1&mute=1&autopause=0"
-      allow="autoplay; fullscreen"
-      title="Cadance Company dance class video"
-    ></iframe>
+    <video class="hero-vid" autoplay muted loop playsinline preload="auto" poster="images/hero-wide.jpg" aria-hidden="true">
+      <source src="videos/hero-tall.mp4" type="video/mp4" media="(orientation: portrait)">
+      <source src="videos/hero-wide.mp4" type="video/mp4">
+    </video>
   </div>
   <div class="video-showcase-overlay">
     <h2 class="video-showcase-title" data-i18n="hero.title">Salsa Classes in Barcelona<br>with Judith Marie.</h2>
