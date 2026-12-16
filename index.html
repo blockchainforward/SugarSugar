@@ -1974,6 +1974,22 @@ footer{background:#481C34!important}
 .ig-follow { display: inline-block; margin-top: 1.75rem; padding: .8rem 1.8rem; border-radius: 999px; border: 1.5px solid rgba(251,248,243,.6); color: #FBF8F3; text-decoration: none; font-weight: 600; font-size: .95rem; }
 .ig-follow:hover { background: #FBF8F3; color: #5A2441; }
 @media (max-width: 700px) { .ig-grid2 { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+/* Instagram profile card */
+.ig-profile { display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; justify-content: center; max-width: 900px; margin: 1.5rem auto 0;
+  padding: 1.25rem 1.75rem; background: #FBF8F3; border-radius: 20px; text-decoration: none; color: #33212C; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.ig-ava { width: 72px; height: 72px; border-radius: 50%; padding: 3px; background: conic-gradient(from 210deg, #F9CE34, #EE2A7B, #6228D7, #F9CE34); flex: none; }
+.ig-ava img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 3px solid #FBF8F3; display: block; }
+.ig-id { display: flex; flex-direction: column; text-align: left; gap: .15rem; }
+.ig-id strong { font-size: 1.15rem; font-weight: 700; }
+.ig-id span { font-size: .92rem; color: #6A5562; }
+.ig-stats { display: flex; gap: 1.75rem; }
+.ig-stats > span { display: flex; flex-direction: column; align-items: center; line-height: 1.2; }
+.ig-stats b { font-size: 1.2rem; font-weight: 800; }
+.ig-stats small { font-size: .82rem; color: #6A5562; }
+.ig-btn { display: inline-flex; align-items: center; gap: .5rem; background: #743155; color: #FBF8F3; padding: .7rem 1.4rem; border-radius: 12px; font-weight: 700; }
+.ig-profile:hover .ig-btn { background: #5E2645; }
+.ig-handle { display: none; }
+@media (max-width: 700px) { .ig-profile { gap: 1rem; padding: 1.1rem; } .ig-id { text-align: center; align-items: center; } .ig-stats { gap: 1.25rem; } }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2196,7 +2212,16 @@ footer{background:#481C34!important}
 <!-- ═══ INSTAGRAM ═══ -->
 <section id="instagram" class="ig-section">
   <h2 class="ig-hdg" data-i18n="ig.hdg">Follow Along</h2>
-  <a href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener" class="ig-handle">@judithmariepetri</a>
+  <a class="ig-profile" href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener">
+    <span class="ig-ava"><img src="images/ig-avatar.jpg" alt="Judith Marie" width="120" height="120"></span>
+    <span class="ig-id"><strong>judithmariepetri</strong><span>Judith Marie | Salsa and Bachata</span></span>
+    <span class="ig-stats">
+      <span><b>423</b><small data-i18n="ig.posts">posts</small></span>
+      <span><b>29.2K</b><small data-i18n="ig.followers">followers</small></span>
+      <span><b>4.4K</b><small data-i18n="ig.following">following</small></span>
+    </span>
+    <span class="ig-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span data-i18n="ig.followbtn">Follow</span></span>
+  </a>
   <div class="ig-widget-wrap">
     <script>
 // ── Language Switcher ─────────────────────────────────────────────
@@ -2397,7 +2422,11 @@ const LANG_T = {
     'opt.wedc':'Salsa On2 Beginners (Wed 20:30)',
     'wa.hi':'Hi there! 👋',
     'wa.msg2':'Have a question? Send us a message here.',
-    'ig.follow':'Follow on Instagram →'
+    'ig.follow':'Follow on Instagram →',
+    'ig.posts':'posts',
+    'ig.followers':'followers',
+    'ig.following':'following',
+    'ig.followbtn':'Follow'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2599,7 +2628,11 @@ const LANG_T = {
     'opt.wedc':'Salsa On2 Principiantes (Mié 20:30)',
     'wa.hi':'Hola! 👋',
     'wa.msg2':'Tienes alguna pregunta? Escríbenos aquí.',
-    'ig.follow':'Síguenos en Instagram →'
+    'ig.follow':'Síguenos en Instagram →',
+    'ig.posts':'publicaciones',
+    'ig.followers':'seguidores',
+    'ig.following':'seguidos',
+    'ig.followbtn':'Seguir'
   }
 };
 
@@ -2632,7 +2665,6 @@ function setLang(lang) {
       <a class="ig-tile2" href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener"><img src="images/ig-5.jpg" alt="Cadance on Instagram" loading="lazy" width="480" height="480"></a>
       <a class="ig-tile2" href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener"><img src="images/ig-6.jpg" alt="Cadance on Instagram" loading="lazy" width="480" height="480"></a>
     </div>
-    <a class="ig-follow" href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener" data-i18n="ig.follow">Follow on Instagram →</a>
   </div>
 </section>
 
