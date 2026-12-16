@@ -2037,6 +2037,10 @@ a.bk-btn { display: inline-block; text-decoration: none; }
 .jj-classes li { display: flex; justify-content: space-between; gap: .75rem; padding: .55rem .8rem; border-radius: 10px; background: rgba(251,248,243,.12); border: 1px solid rgba(251,248,243,.18); color: #FBF8F3; font-size: .9rem; }
 .jj-classes b { font-weight: 700; }
 .jj-classes span { font-weight: 600; color: #C7D0EA; white-space: nowrap; }
+/* Simple tile info rows (all tiles) */
+.class-card .jj-classes span { color: #EBD5DF; }
+.card-jjt .jj-classes span { color: #C7D0EA; }
+.class-card .class-desc { display: none; }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2097,8 +2101,10 @@ a.bk-btn { display: inline-block; text-decoration: none; }
         <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-body-movement.jpg" aria-hidden="true"><source src="videos/class-body-movement-v3.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls1.name">Body Movement</div>
-          <span class="class-tag" data-i18n="cls1.tag">Salsa On2 · Mon 20:30 – 21:30</span>
-          <p class="class-desc"><span data-i18n="cls1.desc">Isolations, ribcage control, and the full-body expression that makes Salsa On2 feel alive. Open to beginners too.</span></p>
+          <span class="class-tag" data-i18n="tl.bm.tag">Mondays · Judith</span>
+          <ul class="jj-classes">
+            <li><b data-i18n="tl.all">All levels</b><span>20:30 – 21:30</span></li>
+          </ul>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
@@ -2106,8 +2112,10 @@ a.bk-btn { display: inline-block; text-decoration: none; }
         <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-fundamentals.jpg" aria-hidden="true"><source src="videos/class-fundamentals-v3.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls2.name">Pasos &amp; Estilo</div>
-          <span class="class-tag" data-i18n="cls2.tag">Salsa On2 · Mon 21:30 – 22:30</span>
-          <p class="class-desc"><span data-i18n="cls2.desc">Footwork, turn patterns, and individual styling — arms, timing, presence — that define your voice on the dance floor. For dancers with an On2 base.</span></p>
+          <span class="class-tag" data-i18n="tl.pe.tag">Mondays · Judith</span>
+          <ul class="jj-classes">
+            <li><b data-i18n="tl.int">Intermediate</b><span>21:30 – 22:30</span></li>
+          </ul>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
@@ -2128,8 +2136,10 @@ a.bk-btn { display: inline-block; text-decoration: none; }
         <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-beginners.jpg" aria-hidden="true"><source src="videos/class-beginners-v3.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls6.name">Salsa On2 Beginners</div>
-          <span class="class-tag"><span data-i18n="cls6.tag">Salsa On2 · Wed 20:30 – 21:30 · Judith &amp; Brian</span></span>
-          <p class="class-desc"><span data-i18n="cls6.desc">A beginners class with Judith &amp; Brian. Learn the basics of Salsa On2 step by step — no experience needed.</span></p>
+          <span class="class-tag" data-i18n="tl.wed.tag">Wednesdays · Judith &amp; Brian</span>
+          <ul class="jj-classes">
+            <li><b data-i18n="tl.beg">Beginners</b><span>20:30 – 21:30</span></li>
+          </ul>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
@@ -2137,8 +2147,10 @@ a.bk-btn { display: inline-block; text-decoration: none; }
         <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-pasos-estilo.jpg" aria-hidden="true"><source src="videos/class-pasos-estilo-v3.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls3.name">Fundamentals</div>
-          <span class="class-tag" data-i18n="cls3.tag">Salsa On2 · Thu 19:30 – 20:30</span>
-          <p class="class-desc"><span data-i18n="cls3.desc">The foundations of Salsa On2 — steps, coordination, turns, arm styling and body movement. The perfect start for beginners and for dancers moving from On1 to On2.</span></p>
+          <span class="class-tag" data-i18n="tl.fund.tag">Thursdays · Judith</span>
+          <ul class="jj-classes">
+            <li><b data-i18n="tl.fundl">Beginners · On1 → On2</b><span>19:30 – 20:30</span></li>
+          </ul>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
@@ -2146,8 +2158,10 @@ a.bk-btn { display: inline-block; text-decoration: none; }
         <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-private.jpg" aria-hidden="true"><source src="videos/class-private-v3.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls4.name">Private Lessons</div>
-          <span class="class-tag" data-i18n="cls4.tag">One-on-One · In Person</span>
-          <p class="class-desc"><span data-i18n="cls4.desc">Sessions built entirely around your goals — competition prep, wedding choreography, accelerated technique. Judith works around you, not a fixed curriculum.</span></p>
+          <span class="class-tag" data-i18n="tl.priv.tag">One-on-one · Judith</span>
+          <ul class="jj-classes">
+            <li><b data-i18n="tl.privl">Your goals</b><span data-i18n="tl.appt">By appointment</span></li>
+          </ul>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls4.cta">Book Now →</a>
         </div>
       </div>
@@ -2539,7 +2553,18 @@ const LANG_T = {
     'cljj.tag':'JJ · Tuesdays · Judith &amp; Jorge',
     'cljj.desc':'Judith &amp; Jorge\'s own program, separate from Cadance. Level 2 (intermediate) at 20:30 and Level 3 (advanced) at 21:30.',
     'cljj.l2':'Level 2 · Intermediate',
-    'cljj.l3':'Level 3 · Advanced'
+    'cljj.l3':'Level 3 · Advanced',
+    'tl.bm.tag':'Mondays · Judith',
+    'tl.all':'All levels',
+    'tl.pe.tag':'Mondays · Judith',
+    'tl.int':'Intermediate',
+    'tl.wed.tag':'Wednesdays · Judith &amp; Brian',
+    'tl.beg':'Beginners',
+    'tl.fund.tag':'Thursdays · Judith',
+    'tl.fundl':'Beginners · On1 → On2',
+    'tl.priv.tag':'One-on-one · Judith',
+    'tl.privl':'Your goals',
+    'tl.appt':'By appointment'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2767,7 +2792,18 @@ const LANG_T = {
     'cljj.tag':'JJ · Martes · Judith y Jorge',
     'cljj.desc':'El programa de Judith y Jorge, aparte de Cadance. Nivel 2 (intermedio) a las 20:30 y Nivel 3 (avanzado) a las 21:30.',
     'cljj.l2':'Nivel 2 · Intermedio',
-    'cljj.l3':'Nivel 3 · Avanzado'
+    'cljj.l3':'Nivel 3 · Avanzado',
+    'tl.bm.tag':'Lunes · Judith',
+    'tl.all':'Todos los niveles',
+    'tl.pe.tag':'Lunes · Judith',
+    'tl.int':'Intermedio',
+    'tl.wed.tag':'Miércoles · Judith y Brian',
+    'tl.beg':'Principiantes',
+    'tl.fund.tag':'Jueves · Judith',
+    'tl.fundl':'Principiantes · On1 → On2',
+    'tl.priv.tag':'Clases individuales · Judith',
+    'tl.privl':'A tu medida',
+    'tl.appt':'Con cita'
   }
 };
 
