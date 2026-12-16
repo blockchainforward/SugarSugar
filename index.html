@@ -1932,6 +1932,14 @@ footer{background:#481C34!important}
 .nav-links.open{background:#5A2441!important}
 .nav-toggle span{background:#33212C!important}
 .wa-link,.lt a.wa-link{color:#EBD5DF!important}
+/* Hero: text block centred and closer to Judith; Judith's head fully visible */
+@media (min-width: 900px) and (orientation: landscape) {
+  .video-showcase { padding-left: 19vw !important; }
+  .video-showcase-overlay { text-align: center !important; align-items: center !important; max-width: min(620px, 40vw) !important; }
+  .video-showcase-title, .video-showcase-sub { text-align: center !important; margin-left: auto !important; margin-right: auto !important; }
+  .video-showcase-cta { margin-left: auto !important; margin-right: auto !important; }
+  .hero-judith { right: 11vw; height: calc(100% - var(--nav-h, 104px) - 3.5rem); }
+}
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
