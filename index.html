@@ -1778,6 +1778,18 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
 .cal-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); display: inline-block; }
 .cal-dot.jj { background: #148F84; }
 @media (max-width: 640px) { .cal-months { grid-template-columns: 1fr; } }
+/* Cream header: navy text, brown language switch */
+body::before { display: none; }
+.nav, .nav.stuck { background: rgba(251,248,243,.96); border-bottom-color: var(--border); }
+.nav .nav-links a, .nav .nav-social a { color: #262846 !important; }
+.nav .nav-links a:hover, .nav .nav-social a:hover { color: var(--accent) !important; }
+.nav .nav-logo img { filter: brightness(0) invert(14%) sepia(25%) saturate(1400%) hue-rotate(205deg); }
+.nav-toggle span { background: #262846; }
+.nav-links.open a { color: #FBF8F3 !important; }
+.lang-switch { background: transparent; border: 1px solid var(--accent); }
+.lang-btn { color: var(--accent); }
+.lang-btn.active { background: var(--accent); color: #FFFEFA; }
+.lang-btn:hover:not(.active) { color: var(--accent-h); background: rgba(169,109,81,.1); }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
