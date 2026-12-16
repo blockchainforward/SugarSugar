@@ -1792,6 +1792,10 @@ body::before { display: none; }
 .lang-btn:hover:not(.active) { color: var(--accent-h); background: rgba(169,109,81,.1); }
 /* Hero video: 16:9 cover, centred, no letterbox bands */
 .video-showcase-bg iframe { top: 50%; left: 50%; transform: translate(-50%, -50%); width: max(100vw, 177.78vh); height: max(100vh, 56.25vw); }
+/* Bio photo matches the text panel height; tighter gap before classes */
+.about-photo img { position: absolute; inset: 0; }
+@media (max-width: 900px) { .about-photo { min-height: 520px; } }
+#classes { padding-top: 4.5rem; }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -1844,7 +1848,7 @@ body::before { display: none; }
 </div>
 
 <!-- ═══ ABOUT ═══ -->
-<section id="about" style="padding:3rem 0 5rem 0;">
+<section id="about" style="padding:3rem 0 0 0;">
   <div class="about-grid">
     <div class="about-photo">
         <img src="images/judith-bio.jpg" alt="Judith Marie — Cadance Company dance instructor">
