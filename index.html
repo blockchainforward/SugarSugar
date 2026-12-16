@@ -2033,6 +2033,10 @@ a.bk-btn { display: inline-block; text-decoration: none; }
 .card-jjt .class-tag { color: #C7D0EA !important; }
 .jj-flag { position: absolute; top: 1rem; left: 1rem; z-index: 3; background: #262846; color: #FBF8F3; font-weight: 800; font-size: .8rem; letter-spacing: .06em; padding: .35rem .7rem; border-radius: 999px; }
 @media (max-width: 900px) { .classes-grid .class-card, .classes-grid .class-card:nth-child(4), .classes-grid .class-card:nth-child(5) { grid-column: auto !important; } }
+.jj-classes { list-style: none; padding: 0; margin: .6rem 0 1rem; display: grid; gap: .45rem; }
+.jj-classes li { display: flex; justify-content: space-between; gap: .75rem; padding: .55rem .8rem; border-radius: 10px; background: rgba(251,248,243,.12); border: 1px solid rgba(251,248,243,.18); color: #FBF8F3; font-size: .9rem; }
+.jj-classes b { font-weight: 700; }
+.jj-classes span { font-weight: 600; color: #C7D0EA; white-space: nowrap; }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2112,8 +2116,11 @@ a.bk-btn { display: inline-block; text-decoration: none; }
         <span class="jj-flag">JJ</span>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cljj.name">Shines &amp; Partnerwork</div>
-          <span class="class-tag" data-i18n="cljj.tag">JJ · Tue 20:30 – 22:30 · Judith &amp; Jorge</span>
-          <p class="class-desc"><span data-i18n="cljj.desc">Judith &amp; Jorge's own program, separate from Cadance. Level 2 (intermediate) at 20:30 and Level 3 (advanced) at 21:30.</span></p>
+          <span class="class-tag" data-i18n="cljj.tag">JJ · Tuesdays · Judith &amp; Jorge</span>
+          <ul class="jj-classes">
+            <li><b data-i18n="cljj.l2">Level 2 · Intermediate</b><span>20:30 – 21:30</span></li>
+            <li><b data-i18n="cljj.l3">Level 3 · Advanced</b><span>21:30 – 22:30</span></li>
+          </ul>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
@@ -2529,8 +2536,10 @@ const LANG_T = {
     'bk.t1':'Workshops / masterclass','bk.t2':'Festival / congress','bk.t3':'Show / performance','bk.t4':'School intensive','bk.t5':'Something else',
     'bk.btn':'Request a booking →','bk.ok':'Thank you! Judith will get back to you within 48 hours.','bk.err':'That didn\'t send. Please email cadancedanceco@gmail.com.','bk.mail':'Or email',
     'cljj.name':'Shines &amp; Partnerwork',
-    'cljj.tag':'JJ · Tue 20:30 – 22:30 · Judith &amp; Jorge',
-    'cljj.desc':'Judith &amp; Jorge\'s own program, separate from Cadance. Level 2 (intermediate) at 20:30 and Level 3 (advanced) at 21:30.'
+    'cljj.tag':'JJ · Tuesdays · Judith &amp; Jorge',
+    'cljj.desc':'Judith &amp; Jorge\'s own program, separate from Cadance. Level 2 (intermediate) at 20:30 and Level 3 (advanced) at 21:30.',
+    'cljj.l2':'Level 2 · Intermediate',
+    'cljj.l3':'Level 3 · Advanced'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2755,8 +2764,10 @@ const LANG_T = {
     'bk.t1':'Workshops / masterclass','bk.t2':'Festival / congreso','bk.t3':'Show / actuación','bk.t4':'Intensivo para escuela','bk.t5':'Otra cosa',
     'bk.btn':'Solicitar contratación →','bk.ok':'Gracias! Judith te responderá en 48 horas.','bk.err':'No se ha enviado. Escríbenos a cadancedanceco@gmail.com.','bk.mail':'O escribe a',
     'cljj.name':'Shines &amp; Partnerwork',
-    'cljj.tag':'JJ · Mar 20:30 – 22:30 · Judith y Jorge',
-    'cljj.desc':'El programa de Judith y Jorge, aparte de Cadance. Nivel 2 (intermedio) a las 20:30 y Nivel 3 (avanzado) a las 21:30.'
+    'cljj.tag':'JJ · Martes · Judith y Jorge',
+    'cljj.desc':'El programa de Judith y Jorge, aparte de Cadance. Nivel 2 (intermedio) a las 20:30 y Nivel 3 (avanzado) a las 21:30.',
+    'cljj.l2':'Nivel 2 · Intermedio',
+    'cljj.l3':'Nivel 3 · Avanzado'
   }
 };
 
