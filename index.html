@@ -1744,6 +1744,21 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
   .classes-grid .class-card { aspect-ratio: 4 / 5; }
 }
 @media (prefers-reduced-motion: reduce) { .card-vid { display: none; } }
+/* JJ Tuesday inside the main schedule: teal */
+.week-grid { grid-template-columns: repeat(4, minmax(0,1fr)); }
+.md-grid { grid-template-columns: repeat(4, minmax(0,1fr)); }
+@media (max-width: 1000px) { .md-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 900px) { .week-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 760px) { .md-grid { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .week-grid { grid-template-columns: 1fr; } }
+.wk-jj { border-color: rgba(20,143,132,.4); }
+.wk-jj .wk-head, .wk-jj .wk-loc { background: linear-gradient(90deg, #148F84, #0B5E57); }
+.wk-jj .wk-class { background: rgba(20,143,132,.08); }
+.wk-jj .wk-class:hover { border-color: #148F84; }
+.wk-jj .wk-time { color: #0B5E57; }
+.month-dates .jj-md { border-color: rgba(20,143,132,.4); background: rgba(20,143,132,.05); }
+.month-dates .jj-md .md-day { color: #148F84; }
+.wk-key i { color: #148F84; font-style: normal; font-weight: 600; }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -1891,8 +1906,8 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
         <video class="card-vid" autoplay muted loop playsinline preload="metadata" poster="images/poster-beginners.jpg" aria-hidden="true"><source src="videos/class-beginners.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls6.name">Salsa On2 Beginners</div>
-          <span class="class-tag"><span data-i18n="cls6.tag">Salsa On2 · Wed 20:30 – 21:30 · Judith &amp; Brian</span><span class="class-new" data-i18n="cls.new">New 2027</span></span>
-          <p class="class-desc"><span data-i18n="cls6.desc">A new beginners class for 2027 with Judith &amp; Brian. Learn the basics of Salsa On2 step by step — no experience needed.</span></p>
+          <span class="class-tag"><span data-i18n="cls6.tag">Salsa On2 · Wed 20:30 – 21:30 · Judith &amp; Brian</span></span>
+          <p class="class-desc"><span data-i18n="cls6.desc">A beginners class with Judith &amp; Brian. Learn the basics of Salsa On2 step by step — no experience needed.</span></p>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
@@ -1925,7 +1940,7 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
       <div>
         <p class="lbl" data-i18n="sched.lbl">Weekly Schedule</p>
         <h2 class="hdg" data-i18n="sched.hdg">Every week, on repeat.</h2>
-        <p class="sub" data-i18n="sched.sub">Monday, Wednesday and Thursday — in person in Gràcia, Barcelona. Looking for Tuesdays? That's JJ, below.</p>
+        <p class="sub" data-i18n="sched.sub">Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in teal) are JJ, Jorge &amp; Judith's separate program.</p>
       </div>
     </div>
     <div class="week-grid">
@@ -1945,6 +1960,22 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
           </a>
         </div>
       </div>
+      <div class="wk-day wk-jj">
+        <div class="wk-head"><span data-i18n="wk.tue">Tuesday</span> · JJ</div>
+        <div class="wk-loc"><span data-i18n="wk.jjwith">Jorge &amp; Judith</span> · Torrent de l'Olla 55</div>
+        <div class="wk-body">
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class">
+            <span class="wk-name" data-i18n="wk.jj2">Level 2</span><span class="wk-sub" data-i18n="cls5.name">Shines &amp; Partnerwork</span>
+            <span class="wk-time">20:30</span>
+            <span class="wk-level" data-i18n="lv.int2">Intermediate</span>
+          </a>
+          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class">
+            <span class="wk-name" data-i18n="wk.jj3">Level 3</span><span class="wk-sub" data-i18n="cls5.name">Shines &amp; Partnerwork</span>
+            <span class="wk-time">21:30</span>
+            <span class="wk-level" data-i18n="lv.adv">Advanced</span>
+          </a>
+        </div>
+      </div>
       <div class="wk-day">
         <div class="wk-head" data-i18n="wk.wed">Wednesday</div>
         <div class="wk-loc">Torrent de l'Olla 55</div>
@@ -1952,7 +1983,7 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class beg">
             <span class="wk-name" data-i18n="cl.wed.name">Salsa On2 Beginners</span><span class="wk-sub" data-i18n="wk.wedt">With Judith &amp; Brian</span>
             <span class="wk-time">20:30</span>
-            <span class="wk-level" data-i18n="lv.wed">Beginners</span><span class="wk-tag" data-i18n="cls.new">New 2027</span>
+            <span class="wk-level" data-i18n="lv.wed">Beginners</span>
           </a>
         </div>
       </div>
@@ -1968,7 +1999,7 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
         </div>
       </div>
     </div>
-    <p class="wk-key" data-i18n="wk.key">All classes last 1 hour · <b>Brown</b> = great for beginners · Tap a class to reserve on WhatsApp</p>
+    <p class="wk-key" data-i18n="wk.key">All classes last 1 hour · <b>Brown</b> = great for beginners · <i>Teal</i> = JJ with Jorge &amp; Judith · Tap a class to reserve on WhatsApp</p>
     <div class="month-dates">
       <p class="lbl" data-i18n="md.lbl">Monthly dates · Jan – Mar 2027</p>
       <p class="md-note" data-i18n="md.note">Classes are paid by the month, and each month covers four classes. These are the dates each month includes:</p>
@@ -1978,6 +2009,12 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
           <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.mon.1">11, 18, 25 Jan · 1 Feb</span></div>
           <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.mon.2">8, 15, 22 Feb · 1 Mar</span></div>
           <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.mon.3">8, 15, 22 Mar · 5 Apr</span></div>
+        </div>
+        <div class="md-card jj-md">
+          <div class="md-day" data-i18n="md.tue">Tuesdays</div>
+          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.tue.1">12, 19, 26 Jan · 2 Feb</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.tue.2">9, 16, 23 Feb · 2 Mar</span></div>
+          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.tue.3">9, 16, 23, 30 Mar</span></div>
         </div>
         <div class="md-card">
           <div class="md-day" data-i18n="md.wed">Wednesdays</div>
@@ -2228,14 +2265,17 @@ const LANG_T = {
     'md.wed.3':'10, 17, 24, 31 Mar',
     'cls.sub':'Cadance Salsa On2 classes on Monday, Wednesday and Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.',
     'sched.sub':'Monday, Wednesday and Thursday — in person in Gràcia, Barcelona. Looking for Tuesdays? That\'s JJ, below.',
-    'cls6.desc':'A new beginners class for 2027 with Judith &amp; Brian. Learn the basics of Salsa On2 step by step — no experience needed.',
+    'cls6.desc':'A beginners class with Judith &amp; Brian. Learn the basics of Salsa On2 step by step — no experience needed.',
     'cls6.tag':'Salsa On2 · Wed 20:30 – 21:30 · Judith &amp; Brian',
     'wk.wedt':'With Judith &amp; Brian',
     'faq.a1':'No experience needed to start. At Cadance, Fundamentals on Thursday, Salsa On2 Beginners on Wednesday and Body Movement on Monday welcome beginners; Pasos &amp; Estilo is for dancers with some On2 base. Tuesday Level 2 and 3 are part of JJ, Jorge &amp; Judith\'s separate program. Not sure which fits? Message Judith and she\'ll guide you.',
     'opt.all':'All Cadance classes',
     'jj.lbl':'A separate program · In partnership',
     'jj.sub':'JJ is Jorge and Judith\'s own Salsa On2 program, run together on Tuesdays. It\'s separate from Cadance classes.',
-    'jj.cta':'Ask about JJ on WhatsApp →'
+    'jj.cta':'Ask about JJ on WhatsApp →',
+    'sched.sub':'Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in teal) are JJ, Jorge &amp; Judith\'s separate program.',
+    'wk.key':'All classes last 1 hour · <b>Brown</b> = great for beginners · <i>Teal</i> = JJ with Jorge &amp; Judith · Tap a class to reserve on WhatsApp',
+    'wk.jjwith':'Jorge &amp; Judith'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2418,14 +2458,17 @@ const LANG_T = {
     'md.wed.3':'10, 17, 24, 31 mar',
     'cls.sub':'Clases de Salsa On2 de Cadance los lunes, miércoles y jueves — presenciales en Gràcia, Barcelona. Empieza con una y suma más a medida que creces.',
     'sched.sub':'Lunes, miércoles y jueves — presencial en Gràcia, Barcelona. ¿Buscas los martes? Eso es JJ, más abajo.',
-    'cls6.desc':'Nueva clase de principiantes para 2027 con Judith y Brian. Aprende las bases de la Salsa On2 paso a paso, sin experiencia previa.',
+    'cls6.desc':'Clase de principiantes con Judith y Brian. Aprende las bases de la Salsa On2 paso a paso, sin experiencia previa.',
     'cls6.tag':'Salsa On2 · Mié 20:30 – 21:30 · Judith y Brian',
     'wk.wedt':'Con Judith y Brian',
     'faq.a1':'No necesitas experiencia para empezar. En Cadance, Fundamentals (jueves), Salsa On2 Principiantes (miércoles) y Body Movement (lunes) son para principiantes; Pasos &amp; Estilo es para quien ya tiene algo de base en On2. Los niveles 2 y 3 del martes son de JJ, el programa aparte de Jorge y Judith. ¿No sabes cuál elegir? Escríbele a Judith y te orienta.',
     'opt.all':'Todas las clases de Cadance',
     'jj.lbl':'Un programa aparte · En colaboración',
     'jj.sub':'JJ es el programa de Salsa On2 de Jorge y Judith, juntos los martes. Va aparte de las clases de Cadance.',
-    'jj.cta':'Pregunta por JJ en WhatsApp →'
+    'jj.cta':'Pregunta por JJ en WhatsApp →',
+    'sched.sub':'De lunes a jueves — presencial en Gràcia, Barcelona. Los martes (en turquesa) son JJ, el programa aparte de Jorge y Judith.',
+    'wk.key':'Todas las clases duran 1 hora · <b>Marrón</b> = ideal para principiantes · <i>Turquesa</i> = JJ con Jorge y Judith · Toca una clase para reservar por WhatsApp',
+    'wk.jjwith':'Jorge y Judith'
   }
 };
 
