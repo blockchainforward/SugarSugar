@@ -1759,6 +1759,25 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
 .month-dates .jj-md { border-color: rgba(20,143,132,.4); background: rgba(20,143,132,.05); }
 .month-dates .jj-md .md-day { color: #148F84; }
 .wk-key i { color: #148F84; font-style: normal; font-weight: 600; }
+/* Class calendar */
+.cal { max-width: 860px; margin: 0 auto; }
+.cal-tabs { display: flex; justify-content: center; gap: .5rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.cal-tab { font: 600 .9rem var(--font-b); padding: .6rem 1.3rem; min-height: 44px; border-radius: 999px; border: 1px solid var(--border); background: var(--bg-card); color: var(--ink); cursor: pointer; }
+.cal-tab[aria-selected="true"] { background: var(--ink); color: #FFFEFA; border-color: var(--ink); }
+.cal-tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cal-months { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1rem; }
+.cal-month { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem 1.25rem 1rem; }
+.cal-mname { font-family: var(--font-h); font-size: 1.25rem; color: var(--ink); text-align: center; margin-bottom: .75rem; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0,1fr)); gap: .25rem; text-align: center; }
+.cal-dow { font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-muted); padding-bottom: .35rem; }
+.cal-d { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; font-size: .85rem; color: var(--ink-dim); border-radius: 50%; font-variant-numeric: tabular-nums; }
+.cal-d.on { background: var(--accent); color: #FFFEFA; font-weight: 600; }
+.cal-d.on.jj { background: #148F84; }
+.cal-legend { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 1rem; font-size: .8rem; color: var(--ink-muted); }
+.cal-legend > span { display: inline-flex; align-items: center; gap: .45rem; }
+.cal-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); display: inline-block; }
+.cal-dot.jj { background: #148F84; }
+@media (max-width: 640px) { .cal-months { grid-template-columns: 1fr; } }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -1940,7 +1959,7 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
       <div>
         <p class="lbl" data-i18n="sched.lbl">Weekly Schedule</p>
         <h2 class="hdg" data-i18n="sched.hdg">Every week, on repeat.</h2>
-        <p class="sub" data-i18n="sched.sub">Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in teal) are JJ, Jorge &amp; Judith's separate program.</p>
+        <p class="sub" data-i18n="sched.sub">Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in teal) are JJ, Jorge &amp; Judith's own program, separate from Cadance.</p>
       </div>
     </div>
     <div class="week-grid">
@@ -2002,77 +2021,14 @@ h1, h2, h3, .hdg, .hdg-rule, .class-name, .jj-name, .about-hdg { font-weight: 50
     <p class="wk-key" data-i18n="wk.key">All classes last 1 hour · <b>Brown</b> = great for beginners · <i>Teal</i> = JJ with Jorge &amp; Judith · Tap a class to reserve on WhatsApp</p>
     <div class="month-dates">
       <p class="lbl" data-i18n="md.lbl">Monthly dates · Jan – Mar 2027</p>
-      <p class="md-note" data-i18n="md.note">Classes are paid by the month, and each month covers four classes. These are the dates each month includes:</p>
-      <div class="md-grid">
-        <div class="md-card">
-          <div class="md-day" data-i18n="md.mon">Mondays</div>
-          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.mon.1">11, 18, 25 Jan · 1 Feb</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.mon.2">8, 15, 22 Feb · 1 Mar</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.mon.3">8, 15, 22 Mar · 5 Apr</span></div>
-        </div>
-        <div class="md-card jj-md">
-          <div class="md-day" data-i18n="md.tue">Tuesdays</div>
-          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.tue.1">12, 19, 26 Jan · 2 Feb</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.tue.2">9, 16, 23 Feb · 2 Mar</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.tue.3">9, 16, 23, 30 Mar</span></div>
-        </div>
-        <div class="md-card">
-          <div class="md-day" data-i18n="md.wed">Wednesdays</div>
-          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.wed.1">13, 20, 27 Jan · 3 Feb</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.wed.2">10, 17, 24 Feb · 3 Mar</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.wed.3">10, 17, 24, 31 Mar</span></div>
-        </div>
-        <div class="md-card">
-          <div class="md-day" data-i18n="md.thu">Thursdays</div>
-          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.thu.1">14, 21, 28 Jan · 4 Feb</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.thu.2">11, 18, 25 Feb · 4 Mar</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.thu.3">11, 18, 25 Mar · 1 Apr</span></div>
-        </div>
+      <p class="md-note" data-i18n="md.note2">Classes are paid by the month, and each month covers four classes of each day. Pick a month to see its class dates:</p>
+      <div class="cal" id="cal">
+        <div class="cal-tabs" role="tablist"></div>
+        <div class="cal-months"></div>
+        <div class="cal-legend"><span><i class="cal-dot"></i><span data-i18n="cal.cad">Cadance class</span></span><span><i class="cal-dot jj"></i><span data-i18n="cal.jj">JJ · Jorge &amp; Judith</span></span></div>
       </div>
     </div>
     <p class="sched-note"><span data-i18n="sched.note">Every week, January to March 2027 —</span> <a href="https://wa.me/18013884572" target="_blank" rel="noopener" data-i18n="sched.link">reserve your spot via WhatsApp →</a></p>
-  </div>
-</section>
-
-<!-- ═══ JJ · JORGE & JUDITH (separate partnership, not Cadance) ═══ -->
-<section id="jj" class="jj-section">
-  <div class="container">
-    <p class="lbl jj-lbl" data-i18n="jj.lbl">A separate program · In partnership</p>
-    <h2 class="hdg jj-hdg">JJ <span class="jj-dot">·</span> Jorge &amp; Judith</h2>
-    <p class="sub jj-sub" data-i18n="jj.sub">JJ is Jorge and Judith's own Salsa On2 program, run together on Tuesdays. It's separate from Cadance classes.</p>
-    <div class="jj-grid">
-      <div class="jj-photo">
-        <div class="jj-photo-body">
-          <div class="jj-name" data-i18n="cls5.name">Shines &amp; Partnerwork</div>
-          <p class="jj-desc" data-i18n="cls5.desc">Level 2 at 20:30 to consolidate your foundations, and Level 3 at 21:30 for more technique and speed.</p>
-        </div>
-      </div>
-      <div class="jj-panel">
-        <div class="jj-day"><span data-i18n="wk.tue">Tuesday</span> · Torrent de l'Olla 55</div>
-        <div class="wk-body">
-          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
-            <span class="wk-name" data-i18n="wk.jj2">Level 2</span><span class="wk-sub" data-i18n="wk.jj">Shines &amp; Partnerwork · Jorge &amp; Judith</span>
-            <span class="wk-time">20:30</span>
-            <span class="wk-level" data-i18n="lv.int2">Intermediate</span>
-          </a>
-          <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class ">
-            <span class="wk-name" data-i18n="wk.jj3">Level 3</span><span class="wk-sub" data-i18n="wk.jj">Shines &amp; Partnerwork · Jorge &amp; Judith</span>
-            <span class="wk-time">21:30</span>
-            <span class="wk-level" data-i18n="lv.adv">Advanced</span>
-          </a>
-          
-        </div>
-        <div class="jj-dates">
-        <div class="md-card jj-md">
-          <div class="md-day" data-i18n="md.tue">Tuesdays</div>
-          <div class="md-row"><span class="md-month" data-i18n="md.jan">January</span><span class="md-dates" data-i18n="md.tue.1">12, 19, 26 Jan · 2 Feb</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.feb">February</span><span class="md-dates" data-i18n="md.tue.2">9, 16, 23 Feb · 2 Mar</span></div>
-          <div class="md-row"><span class="md-month" data-i18n="md.mar">March</span><span class="md-dates" data-i18n="md.tue.3">9, 16, 23, 30 Mar</span></div>
-        </div>
-        </div>
-        <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="jj-cta" data-i18n="jj.cta">Ask about JJ on WhatsApp →</a>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -2275,7 +2231,10 @@ const LANG_T = {
     'jj.cta':'Ask about JJ on WhatsApp →',
     'sched.sub':'Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in teal) are JJ, Jorge &amp; Judith\'s separate program.',
     'wk.key':'All classes last 1 hour · <b>Brown</b> = great for beginners · <i>Teal</i> = JJ with Jorge &amp; Judith · Tap a class to reserve on WhatsApp',
-    'wk.jjwith':'Jorge &amp; Judith'
+    'wk.jjwith':'Jorge &amp; Judith',
+    'md.note2':'Classes are paid by the month, and each month covers four classes of each day. Pick a month to see its class dates:',
+    'cal.cad':'Cadance class',
+    'cal.jj':'JJ · Jorge &amp; Judith'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2468,7 +2427,10 @@ const LANG_T = {
     'jj.cta':'Pregunta por JJ en WhatsApp →',
     'sched.sub':'De lunes a jueves — presencial en Gràcia, Barcelona. Los martes (en turquesa) son JJ, el programa aparte de Jorge y Judith.',
     'wk.key':'Todas las clases duran 1 hora · <b>Marrón</b> = ideal para principiantes · <i>Turquesa</i> = JJ con Jorge y Judith · Toca una clase para reservar por WhatsApp',
-    'wk.jjwith':'Jorge y Judith'
+    'wk.jjwith':'Jorge y Judith',
+    'md.note2':'Las clases se pagan por mes, y cada mes incluye cuatro clases de cada día. Elige un mes para ver sus fechas:',
+    'cal.cad':'Clase de Cadance',
+    'cal.jj':'JJ · Jorge y Judith'
   }
 };
 
@@ -2708,6 +2670,7 @@ function handleSubmit(e) {
   const popup = document.getElementById('wa-popup');
   const closeBtn = document.getElementById('wa-close-btn');
   const btn = document.getElementById('wa-open-btn');
+  if (!popup || !closeBtn || !btn) return;
   let dismissed = false;
   // auto-show after 3s if not dismissed
   setTimeout(() => { if (!dismissed) popup.classList.remove('hidden'); }, 3000);
@@ -2722,6 +2685,39 @@ function handleSubmit(e) {
       popup.classList.remove('hidden');
     }
   });
+})();
+
+</script>
+<script>
+/* Class calendar */
+(function(){
+  var root=document.getElementById('cal'); if(!root) return;
+  var P=[
+    {k:'jan',d:{1:[11,18,25],2:[1]},tu:{1:[12,19,26],2:[2]},w:{1:[13,20,27],2:[3]},th:{1:[14,21,28],2:[4]},m:[1,2]},
+    {k:'feb',d:{2:[8,15,22],3:[1]},tu:{2:[9,16,23],3:[2]},w:{2:[10,17,24],3:[3]},th:{2:[11,18,25],3:[4]},m:[2,3]},
+    {k:'mar',d:{3:[8,15,22],4:[5]},tu:{3:[9,16,23,30]},w:{3:[10,17,24,31]},th:{3:[11,18,25],4:[1]},m:[3,4]}
+  ];
+  var N={en:{m:['January','February','March','April'],dow:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],t:'pass'},
+         es:{m:['Enero','Febrero','Marzo','Abril'],dow:['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'],t:''}};
+  var cur=0;
+  function has(o,mo,day){return o[mo]&&o[mo].indexOf(day)>-1;}
+  function render(){
+    var L=document.documentElement.lang==='es'?N.es:N.en, p=P[cur];
+    root.querySelector('.cal-tabs').innerHTML=P.map(function(x,i){return '<button class="cal-tab" role="tab" aria-selected="'+(i===cur)+'" data-i="'+i+'">'+L.m[i]+'</button>';}).join('');
+    root.querySelector('.cal-months').innerHTML=p.m.map(function(mo){
+      var first=(new Date(2027,mo-1,1).getDay()+6)%7, days=new Date(2027,mo,0).getDate(), cells='';
+      for(var e=0;e<first;e++) cells+='<span></span>';
+      for(var d=1;d<=days;d++){
+        var cad=has(p.d,mo,d)||has(p.w,mo,d)||has(p.th,mo,d), jj=has(p.tu,mo,d);
+        cells+='<span class="cal-d'+(cad||jj?' on':'')+(jj?' jj':'')+'">'+d+'</span>';
+      }
+      return '<div class="cal-month"><div class="cal-mname">'+L.m[mo-1]+' 2027</div><div class="cal-grid">'+L.dow.map(function(x){return '<span class="cal-dow">'+x+'</span>';}).join('')+cells+'</div></div>';
+    }).join('');
+  }
+  root.addEventListener('click',function(ev){var b=ev.target.closest('.cal-tab'); if(!b) return; cur=+b.getAttribute('data-i'); render();});
+  root.addEventListener('keydown',function(ev){ if(ev.key!=='ArrowRight'&&ev.key!=='ArrowLeft') return; cur=(cur+(ev.key==='ArrowRight'?1:2))%3; render(); var t=root.querySelectorAll('.cal-tab')[cur]; if(t) t.focus();});
+  new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  render();
 })();
 </script>
 
