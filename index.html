@@ -1901,6 +1901,13 @@ footer { background: #33463A !important; }
   .hero-judith { left: 50%; transform: translateX(-50%); height: 58svh; width: auto; max-width: 95vw; object-fit: contain; object-position: bottom; }
   .video-showcase-overlay { position: relative !important; inset: auto !important; background: none !important; justify-content: flex-start !important; padding: 2.2rem 1.5rem 62svh !important; }
 }
+/* Hero without the right-hand video: text left, Judith right */
+@media (min-width: 900px) and (orientation: landscape) {
+  .video-showcase { grid-template-columns: minmax(0,1fr) !important; }
+  .video-showcase-overlay { max-width: min(560px, 42vw) !important; }
+  .video-showcase-title { font-size: clamp(2.4rem, 4.2vw, 4rem) !important; }
+  .hero-judith { left: auto; right: 9vw; transform: none; }
+}
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -1942,11 +1949,6 @@ footer { background: #33463A !important; }
     <video autoplay muted loop playsinline preload="auto" poster="images/hero-grid.jpg"><source src="videos/hero-grid.mp4" type="video/mp4"></video>
   </div>
   <img class="hero-judith" src="images/judith-cutout.webp" alt="Judith Marie" width="1006" height="2262">
-  <div class="video-showcase-bg">
-    <video class="hero-vid" autoplay muted loop playsinline preload="auto" poster="images/hero-tall.jpg" aria-hidden="true">
-      <source src="videos/hero-tall-v4.mp4" type="video/mp4">
-    </video>
-  </div>
   <div class="video-showcase-overlay">
     <h2 class="video-showcase-title" data-i18n="hero.title">Salsa Classes in Barcelona<br>with Judith Marie.</h2>
     <p class="video-showcase-sub" data-i18n="hero.sub">Live weekly classes, personalized feedback, and real connections — dance in Barcelona or from anywhere in the world.</p>
