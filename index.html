@@ -1812,6 +1812,9 @@ body::before { display: none; }
 #contact .contact-form { gap: .8rem; }
 .wa-link:hover { color: var(--accent); }
 @media (max-width: 860px) { #contact .contact-grid { grid-template-columns: 1fr; } }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-error { color: #F2CDB0; font-size: var(--sz-sm); margin: 0; }
+.form-submit:disabled { opacity: .7; cursor: wait; }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2233,7 +2236,10 @@ const LANG_T = {
     'wk.jjwith':'Jorge &amp; Judith',
     'md.note2':'Classes are paid by the month, and each month covers four classes of each day. Pick a month to see its class dates:',
     'cal.cad':'Cadance class',
-    'cal.jj':'JJ · Jorge &amp; Judith'
+    'cal.jj':'JJ · Jorge &amp; Judith',
+    'form.wa':'WhatsApp (optional)',
+    'form.err':'Sorry, that didn\'t send. Please try again or message us on WhatsApp.',
+    'opt.wedc':'Salsa On2 Beginners (Wed 20:30)'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2429,7 +2435,10 @@ const LANG_T = {
     'wk.jjwith':'Jorge y Judith',
     'md.note2':'Las clases se pagan por mes, y cada mes incluye cuatro clases de cada día. Elige un mes para ver sus fechas:',
     'cal.cad':'Clase de Cadance',
-    'cal.jj':'JJ · Jorge y Judith'
+    'cal.jj':'JJ · Jorge y Judith',
+    'form.wa':'WhatsApp (opcional)',
+    'form.err':'Vaya, no se ha enviado. Inténtalo de nuevo o escríbenos por WhatsApp.',
+    'opt.wedc':'Salsa On2 Principiantes (Mié 20:30)'
   }
 };
 
@@ -2550,12 +2559,17 @@ function setLang(lang) {
           <input id="em" type="email" name="email" placeholder="you@email.com" data-i18n-ph="ph.em" required>
         </div>
         <div class="field">
+          <label for="wa" data-i18n="form.wa">WhatsApp (optional)</label>
+          <input id="wa" type="tel" name="whatsapp" placeholder="+34 600 000 000" autocomplete="tel">
+        </div>
+        <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" type="text" name="website" tabindex="-1" autocomplete="off"></div>
+        <div class="field">
           <label for="interest" data-i18n="form.interest">I'm interested in</label>
           <select id="interest" name="interest">
             <option value="" data-i18n="opt.sel">— Select —</option>
             <option data-i18n="opt.bm">Body Movement (Salsa On2 — Mon 20:30)</option>
             <option data-i18n="opt.pe">Pasos &amp; Estilo (Salsa On2 — Mon 21:30)</option>
-            <option data-i18n="opt.wedc">Salsa On2 Beginners (Wed 20:30, new)</option>
+            <option data-i18n="opt.wedc">Salsa On2 Beginners (Wed 20:30)</option>
             <option data-i18n="opt.fund">Fundamentals (Thu 19:30)</option>
             <option data-i18n="opt.all">All Cadance classes</option>
             <optgroup label="JJ · Jorge &amp; Judith">
@@ -2573,6 +2587,7 @@ function setLang(lang) {
           <textarea id="msg" name="message" placeholder="Tell Judith about your experience level and what you're hoping to work on…" data-i18n-ph="ph.msg"></textarea>
         </div>
         <button type="submit" class="form-submit" data-i18n="form.submit">Send Message →</button>
+        <p id="formError" class="form-error" data-i18n="form.err" hidden>Sorry, that didn't send. Please try again or message us on WhatsApp.</p>
         <p id="formSuccess" data-i18n="form.ok">Thanks! Judith will be in touch within 24–48 hours.</p>
       </form>
     </div>
@@ -2644,11 +2659,27 @@ function handleNL(e) {
   e.target.reset();
 }
 
-// Contact form
-function handleSubmit(e) {
+// Contact form → Airtable (via the studio assistant worker)
+async function handleSubmit(e) {
   e.preventDefault();
-  document.getElementById('formSuccess').style.display = 'block';
-  e.target.reset();
+  const form = e.target, btn = form.querySelector('.form-submit');
+  const ok = document.getElementById('formSuccess'), err = document.getElementById('formError');
+  ok.style.display = 'none'; err.hidden = true;
+  const data = Object.fromEntries(new FormData(form).entries());
+  data.lang = document.documentElement.lang === 'es' ? 'es' : 'en';
+  const label = btn.innerHTML; btn.disabled = true; btn.innerHTML = '…';
+  try {
+    const res = await fetch('https://studio-assistant.blockchainforward.workers.dev/contact?company=cadance', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data)
+    });
+    if (!res.ok) throw new Error(res.status);
+    ok.style.display = 'block';
+    form.reset();
+  } catch (_) {
+    err.hidden = false;
+  } finally {
+    btn.disabled = false; btn.innerHTML = label;
+  }
 }
 
 // WhatsApp floating widget
