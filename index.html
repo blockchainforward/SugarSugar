@@ -1965,6 +1965,15 @@ footer{background:#481C34!important}
 .footer-logo img { filter: none !important; }
 .hero-judith { filter: none !important; }
 .hero-grid video, .card-vid { transform: translateZ(0); }
+/* Instagram: light self-hosted grid (replaces the slow Elfsight widget) */
+.ig-widget-wrap { background: none !important; padding: 0 !important; max-width: 1100px; margin: 2rem auto 0; }
+.ig-grid2 { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: .6rem; padding: 0 1rem; }
+.ig-tile2 { display: block; aspect-ratio: 1; border-radius: 12px; overflow: hidden; position: relative; }
+.ig-tile2 img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s; }
+.ig-tile2:hover img { transform: scale(1.05); }
+.ig-follow { display: inline-block; margin-top: 1.75rem; padding: .8rem 1.8rem; border-radius: 999px; border: 1.5px solid rgba(251,248,243,.6); color: #FBF8F3; text-decoration: none; font-weight: 600; font-size: .95rem; }
+.ig-follow:hover { background: #FBF8F3; color: #5A2441; }
+@media (max-width: 700px) { .ig-grid2 { grid-template-columns: repeat(3, minmax(0,1fr)); } }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2189,8 +2198,6 @@ footer{background:#481C34!important}
   <h2 class="ig-hdg" data-i18n="ig.hdg">Follow Along</h2>
   <a href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener" class="ig-handle">@judithmariepetri</a>
   <div class="ig-widget-wrap">
-    <!-- Elfsight Instagram Feed | Untitled Instagram Feed -->
-    <script src="https://elfsightcdn.com/platform.js" async></script>
     <script>
 // ── Language Switcher ─────────────────────────────────────────────
 const LANG_T = {
@@ -2389,7 +2396,8 @@ const LANG_T = {
     'form.err':'Sorry, that didn\'t send. Please try again or message us on WhatsApp.',
     'opt.wedc':'Salsa On2 Beginners (Wed 20:30)',
     'wa.hi':'Hi there! 👋',
-    'wa.msg2':'Have a question? Send us a message here.'
+    'wa.msg2':'Have a question? Send us a message here.',
+    'ig.follow':'Follow on Instagram →'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2590,7 +2598,8 @@ const LANG_T = {
     'form.err':'Vaya, no se ha enviado. Inténtalo de nuevo o escríbenos por WhatsApp.',
     'opt.wedc':'Salsa On2 Principiantes (Mié 20:30)',
     'wa.hi':'Hola! 👋',
-    'wa.msg2':'Tienes alguna pregunta? Escríbenos aquí.'
+    'wa.msg2':'Tienes alguna pregunta? Escríbenos aquí.',
+    'ig.follow':'Síguenos en Instagram →'
   }
 };
 
@@ -2615,7 +2624,15 @@ function setLang(lang) {
 })();
 
 </script>
-    <div class="elfsight-app-d9dd2563-a137-4f9b-8134-6dd6a64077dd" data-elfsight-app-lazy></div>
+    <div class="ig-grid2">
+      <a class="ig-tile2" href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener"><img src="images/ig-1.jpg" alt="Cadance on Instagram" loading="lazy" width="480" height="480"></a>
+      <a class="ig-tile2" href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener"><img src="images/ig-2.jpg" alt="Cadance on Instagram" loading="lazy" width="480" height="480"></a>
+      <a class="ig-tile2" href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener"><img src="images/ig-3.jpg" alt="Cadance on Instagram" loading="lazy" width="480" height="480"></a>
+      <a class="ig-tile2" href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener"><img src="images/ig-4.jpg" alt="Cadance on Instagram" loading="lazy" width="480" height="480"></a>
+      <a class="ig-tile2" href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener"><img src="images/ig-5.jpg" alt="Cadance on Instagram" loading="lazy" width="480" height="480"></a>
+      <a class="ig-tile2" href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener"><img src="images/ig-6.jpg" alt="Cadance on Instagram" loading="lazy" width="480" height="480"></a>
+    </div>
+    <a class="ig-follow" href="https://www.instagram.com/judithmariepetri" target="_blank" rel="noopener" data-i18n="ig.follow">Follow on Instagram →</a>
   </div>
 </section>
 
