@@ -1830,6 +1830,50 @@ h1, h2, h3, .hdg, .class-name, .jj-name, .about-hdg, .wk-name, .wk-head, .cal-mn
 .about-text .lbl, .lt .lbl, .lt .cinfo-lbl, .lt label, #contact .lbl { color: #AEB9E0 !important; }
 .wa-link, .lt a.wa-link { color: #C7D0EA !important; }
 .wk-class.beg .wk-name { color: var(--ink) !important; }
+
+/* ═══ Sage green + cream theme ═══ */
+:root { --ink: #2E3B33; --accent: #5F7D68; --accent-h: #4C6854; --gold: #5F7D68; --sand: #CFDCCF; --olive: #3F5446; }
+.about-text, .ig-section, section.lt { background: #3F5446 !important; }
+.lt { --bg: #3F5446; --bg-card: #4A6052; --bg-raise: #536A5B; --border: #61786A; --ink: #FBF8F3; }
+footer { background: #33463A !important; }
+.nav-links.open { background: #3F5446; }
+.wk-day:not(.wk-jj) .wk-head, .wk-day:not(.wk-jj) .wk-loc { background: linear-gradient(90deg, #5F7D68, #4C6854); }
+.cal-tab[aria-selected="true"] { background: #3F5446; border-color: #3F5446; }
+.cal-d.on { background: #5F7D68; }
+/* JJ (Tuesday) now navy so it stays distinct from the green */
+.wk-jj { border-color: rgba(38,40,70,.3) !important; }
+.wk-jj .wk-head, .wk-jj .wk-loc { background: linear-gradient(90deg, #262846, #3A3D66) !important; }
+.wk-jj .wk-class { background: rgba(38,40,70,.06) !important; }
+.wk-jj .wk-class:hover { border-color: #262846 !important; }
+.wk-jj .wk-time, .wk-key i { color: #262846 !important; }
+.cal-d.on.jj, .cal-dot.jj { background: #262846 !important; }
+.month-dates .jj-md { border-color: rgba(38,40,70,.3); background: rgba(38,40,70,.04); }
+.month-dates .jj-md .md-day { color: #262846; }
+.class-card::before { background: linear-gradient(to top, rgba(30,42,34,.92) 0%, rgba(30,42,34,.78) 40%, rgba(30,42,34,.35) 58%, rgba(30,42,34,0) 72%); }
+.class-card .class-tag { color: #CFDCCF; }
+.class-cta { background: rgba(95,125,104,.45); border-color: #CFDCCF; }
+.nav .nav-logo img, .nav:not(.stuck) .nav-logo img { filter: brightness(0) invert(20%) sepia(15%) saturate(700%) hue-rotate(90deg); }
+.nav .nav-links a, .nav .nav-social a { color: #2E3B33 !important; }
+.nav-toggle span { background: #2E3B33; }
+.about-text .lbl, .lt .lbl, .lt .cinfo-lbl, .lt label { color: #CFDCCF !important; }
+.wa-link, .lt a.wa-link { color: #CFDCCF !important; }
+.form-error { color: #F3D6C6; }
+
+/* ═══ Hero: full upright video. Computer: text left, video right. Phone: full screen ═══ */
+.video-showcase-bg { background: #FBF8F3; }
+@media (min-width: 900px) and (orientation: landscape) {
+  .video-showcase { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); align-items: center; gap: 3rem;
+    min-height: 100vh; height: auto; overflow: visible; padding: calc(var(--nav-h, 104px) + 2rem) 6vw 3rem; background: #FBF8F3; }
+  .video-showcase-bg { position: relative !important; inset: auto !important; top: auto !important; grid-column: 2; grid-row: 1;
+    height: calc(100vh - var(--nav-h, 104px) - 5rem); max-height: 860px; aspect-ratio: 9 / 16; width: auto; justify-self: center;
+    border-radius: 22px; overflow: hidden; box-shadow: 0 24px 60px rgba(46,59,51,.18); }
+  .hero-vid { object-position: 50% 50% !important; }
+  .video-showcase-overlay { position: relative !important; inset: auto !important; grid-column: 1; grid-row: 1; background: none !important;
+    text-align: left !important; align-items: flex-start !important; padding: 0 !important; max-width: 600px; }
+  .video-showcase-title { color: #2E3B33 !important; text-shadow: none !important; font-size: clamp(2.4rem, 4.4vw, 4rem) !important; line-height: 1.05 !important; text-align: left !important; }
+  .video-showcase-sub { color: #55605A !important; text-shadow: none !important; text-align: left !important; margin-left: 0 !important; font-size: 1.1rem !important; }
+  .video-showcase-cta { margin-left: 0 !important; }
+}
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -1868,9 +1912,8 @@ h1, h2, h3, .hdg, .class-name, .jj-name, .about-hdg, .wk-name, .wk-head, .cal-mn
 <!-- ═══ VIDEO SHOWCASE / HERO ═══ -->
 <div class="video-showcase" id="top">
   <div class="video-showcase-bg">
-    <video class="hero-vid" autoplay muted loop playsinline preload="auto" poster="images/hero-wide.jpg" aria-hidden="true">
-      <source src="videos/hero-tall-v3.mp4" type="video/mp4" media="(orientation: portrait)">
-      <source src="videos/hero-wide-v3.mp4" type="video/mp4">
+    <video class="hero-vid" autoplay muted loop playsinline preload="auto" poster="images/hero-tall.jpg" aria-hidden="true">
+      <source src="videos/hero-tall-v4.mp4" type="video/mp4">
     </video>
   </div>
   <div class="video-showcase-overlay">
@@ -1975,7 +2018,7 @@ h1, h2, h3, .hdg, .class-name, .jj-name, .about-hdg, .wk-name, .wk-head, .cal-mn
       <div>
         <p class="lbl" data-i18n="sched.lbl">Weekly Schedule</p>
         <h2 class="hdg" data-i18n="sched.hdg">Every week, on repeat.</h2>
-        <p class="sub" data-i18n="sched.sub">Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in teal) are JJ, Jorge &amp; Judith's own program, separate from Cadance.</p>
+        <p class="sub" data-i18n="sched.sub">Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in navy) are JJ, Jorge &amp; Judith's own program, separate from Cadance.</p>
       </div>
     </div>
     <div class="week-grid">
@@ -2034,7 +2077,7 @@ h1, h2, h3, .hdg, .class-name, .jj-name, .about-hdg, .wk-name, .wk-head, .cal-mn
         </div>
       </div>
     </div>
-    <p class="wk-key" data-i18n="wk.key">All classes last 1 hour · <i>Teal</i> = JJ with Jorge &amp; Judith · Tap a class to reserve on WhatsApp</p>
+    <p class="wk-key" data-i18n="wk.key">All classes last 1 hour · <i>Navy</i> = JJ with Jorge &amp; Judith · Tap a class to reserve on WhatsApp</p>
     <div class="month-dates">
       <p class="lbl" data-i18n="md.lbl">Monthly dates · Jan – Mar 2027</p>
       <p class="md-note" data-i18n="md.note2">Classes are paid by the month, and each month covers four classes of each day. Pick a month to see its class dates:</p>
@@ -2245,8 +2288,8 @@ const LANG_T = {
     'jj.lbl':'A separate program · In partnership',
     'jj.sub':'JJ is Jorge and Judith\'s own Salsa On2 program, run together on Tuesdays. It\'s separate from Cadance classes.',
     'jj.cta':'Ask about JJ on WhatsApp →',
-    'sched.sub':'Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in teal) are JJ, Jorge &amp; Judith\'s separate program.',
-    'wk.key':'All classes last 1 hour · <i>Teal</i> = JJ with Jorge &amp; Judith · Tap a class to reserve on WhatsApp',
+    'sched.sub':'Monday to Thursday — in person in Gràcia, Barcelona. Tuesdays (in navy) are JJ, Jorge &amp; Judith\'s separate program.',
+    'wk.key':'All classes last 1 hour · <i>Navy</i> = JJ with Jorge &amp; Judith · Tap a class to reserve on WhatsApp',
     'wk.jjwith':'Jorge &amp; Judith',
     'md.note2':'Classes are paid by the month, and each month covers four classes of each day. Pick a month to see its class dates:',
     'cal.cad':'Cadance class',
@@ -2444,8 +2487,8 @@ const LANG_T = {
     'jj.lbl':'Un programa aparte · En colaboración',
     'jj.sub':'JJ es el programa de Salsa On2 de Jorge y Judith, juntos los martes. Va aparte de las clases de Cadance.',
     'jj.cta':'Pregunta por JJ en WhatsApp →',
-    'sched.sub':'De lunes a jueves — presencial en Gràcia, Barcelona. Los martes (en turquesa) son JJ, el programa aparte de Jorge y Judith.',
-    'wk.key':'Todas las clases duran 1 hora · <i>Turquesa</i> = JJ con Jorge y Judith · Toca una clase para reservar por WhatsApp',
+    'sched.sub':'De lunes a jueves — presencial en Gràcia, Barcelona. Los martes (en azul marino) son JJ, el programa aparte de Jorge y Judith.',
+    'wk.key':'Todas las clases duran 1 hora · <i>Azul marino</i> = JJ con Jorge y Judith · Toca una clase para reservar por WhatsApp',
     'wk.jjwith':'Jorge y Judith',
     'md.note2':'Las clases se pagan por mes, y cada mes incluye cuatro clases de cada día. Elige un mes para ver sus fechas:',
     'cal.cad':'Clase de Cadance',
