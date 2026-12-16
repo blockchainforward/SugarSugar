@@ -1950,6 +1950,16 @@ footer{background:#481C34!important}
 .wa-msg strong { font-weight: 700; font-size: 1rem; }
 .wa-avatar { width: 48px; height: 48px; }
 @media (max-width: 600px) { .wa-popup { max-width: 250px; } .wa-msg { font-size: .88rem; } }
+/* Menu: easier to read */
+@media (min-width: 900px) {
+  .nav .nav-links a { font-size: 1rem !important; font-weight: 600 !important; color: #33212C !important; letter-spacing: -.005em; position: relative; }
+  .nav .nav-links a::after { content: ''; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; background: #743155; transform: scaleX(0); transition: transform .2s; }
+  .nav .nav-links a:hover { color: #743155 !important; }
+  .nav .nav-links a:hover::after { transform: scaleX(1); }
+  .nav .nav-social a svg { width: 21px; height: 21px; }
+  .lang-btn { font-weight: 700; }
+  .nav .nav-social { margin-left: 1.25rem; }
+}
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
