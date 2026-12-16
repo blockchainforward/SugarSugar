@@ -2043,6 +2043,8 @@ a.bk-btn { display: inline-block; text-decoration: none; }
 .class-card .class-desc { display: none; }
 /* Tile buttons: full width of the info box, text centred */
 .class-card .class-cta { display: flex !important; justify-content: center; align-items: center; width: 100%; box-sizing: border-box; text-align: center; }
+.footer-copy { color: rgba(251,248,243,.55) !important; }
+img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: none; }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2565,7 +2567,8 @@ const LANG_T = {
     'tl.fundl':'Beginners · On1 → On2',
     'tl.priv.tag':'One-on-one · Judith',
     'tl.privl':'Your goals',
-    'tl.appt':'By appointment'
+    'tl.appt':'By appointment',
+    'ft.rights':'All rights reserved. Design, photos and videos may not be copied or reused without permission.'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2804,7 +2807,8 @@ const LANG_T = {
     'tl.fundl':'Principiantes · On1 → On2',
     'tl.priv.tag':'Clases individuales · Judith',
     'tl.privl':'A tu medida',
-    'tl.appt':'Con cita'
+    'tl.appt':'Con cita',
+    'ft.rights':'Todos los derechos reservados. Prohibida la copia o reutilización del diseño, fotos y vídeos sin permiso.'
   }
 };
 
@@ -2982,7 +2986,7 @@ function setLang(lang) {
       <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
       <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
     </ul>
-    <p class="footer-copy">&copy; 2026 Cadance Company</p>
+    <p class="footer-copy">&copy; 2026 Cadance Company · <span data-i18n="ft.rights">All rights reserved. Design, photos and videos may not be copied or reused without permission.</span></p>
   </div>
 </footer>
 
@@ -3155,6 +3159,12 @@ async function bookSubmit(e){
   finally{ b.disabled=false; b.innerHTML=t; }
 }
 </script>
+<script>
+/* Discourage saving photos and videos (right-click / long-press / drag) */
+document.addEventListener('contextmenu', function(e){ if (e.target.closest('img, video, .hero-grid, .class-card, .bk-media')) e.preventDefault(); });
+document.addEventListener('dragstart', function(e){ if (e.target.closest('img, video')) e.preventDefault(); });
+</script>
+
 
 
 
