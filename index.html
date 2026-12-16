@@ -2023,6 +2023,9 @@ footer{background:#481C34!important}
   .bk-media { position: relative; top: auto; max-width: 420px; width: 100%; margin: 0 auto; }
   .bk-list, .bk-row { grid-template-columns: 1fr; }
 }
+.bk-cta { display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; }
+a.bk-btn { display: inline-block; text-decoration: none; }
+@media (max-width: 860px) { .bk-cta { align-items: center; } }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2263,29 +2266,10 @@ footer{background:#481C34!important}
         <span data-i18n="bk.f3">📱 29.2K followers</span>
         <span data-i18n="bk.f4">🗣️ English · Español · Deutsch · Português</span>
       </div>
-      <form class="bk-form" id="bkForm" onsubmit="bookSubmit(event)">
-        <div class="bk-row">
-          <input name="name" required placeholder="Your name" data-i18n-ph="bk.ph.name" aria-label="Your name">
-          <input name="email" type="email" required placeholder="Email" data-i18n-ph="bk.ph.email" aria-label="Email">
-        </div>
-        <div class="bk-row">
-          <input name="event" placeholder="Event / school name" data-i18n-ph="bk.ph.event" aria-label="Event or school name">
-          <input name="where" placeholder="City · dates" data-i18n-ph="bk.ph.where" aria-label="City and dates">
-        </div>
-        <select name="type" aria-label="Type of booking">
-          <option data-i18n="bk.t1">Workshops / masterclass</option>
-          <option data-i18n="bk.t2">Festival / congress</option>
-          <option data-i18n="bk.t3">Show / performance</option>
-          <option data-i18n="bk.t4">School intensive</option>
-          <option data-i18n="bk.t5">Something else</option>
-        </select>
-        <textarea name="details" rows="3" placeholder="Tell us about your event…" data-i18n-ph="bk.ph.details" aria-label="Details"></textarea>
-        <div class="hp" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></div>
-        <button type="submit" class="bk-btn" data-i18n="bk.btn">Request a booking →</button>
-        <p class="bk-ok" id="bkOk" hidden data-i18n="bk.ok">Thank you! Judith will get back to you within 48 hours.</p>
-        <p class="bk-err" id="bkErr" hidden data-i18n="bk.err">That didn't send. Please email cadancedanceco@gmail.com.</p>
-        <p class="bk-mail"><span data-i18n="bk.mail">Or email</span> <a href="mailto:cadancedanceco@gmail.com?subject=Booking%20request%20-%20Judith%20Marie">cadancedanceco@gmail.com</a></p>
-      </form>
+      <div class="bk-cta">
+        <a class="bk-btn" href="mailto:cadancedanceco@gmail.com?subject=Booking%20request%20-%20Judith%20Marie&amp;body=Hi%20Judith%2C%0A%0AEvent%20%2F%20school%3A%20%0ACity%20%26%20dates%3A%20%0AWhat%20we%20have%20in%20mind%3A%20%0A%0AThanks!" data-i18n="bk.btn">Request a booking →</a>
+        <p class="bk-mail"><span data-i18n="bk.mail">Or email</span> <a href="mailto:cadancedanceco@gmail.com">cadancedanceco@gmail.com</a></p>
+      </div>
     </div>
   </div>
 </section>
