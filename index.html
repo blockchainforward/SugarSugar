@@ -1798,6 +1798,20 @@ body::before { display: none; }
 #classes { padding-top: 4.5rem; }
 #classes { padding-bottom: 2rem; }
 #schedule { padding-top: 3.5rem; }
+/* Compact FAQ and contact */
+#faq, #contact { padding-top: 4.5rem; padding-bottom: 4.5rem; }
+#faq .faq-list { max-width: 760px; margin: 2rem auto 0; }
+#faq summary { padding: .95rem 0; font-size: .95rem; }
+#faq .faq-plus { font-size: 1.15rem; }
+#faq .faq-body { font-size: .92rem; padding-bottom: 1.1rem; }
+#contact .contact-grid { max-width: 940px; margin: 2.5rem auto 0; gap: 3rem; grid-template-columns: 4fr 6fr; }
+#contact .cinfo-item { margin-bottom: 1.4rem; }
+#contact .cinfo-val { font-size: 1.1rem; }
+#contact .field input, #contact .field select { padding-top: .65rem; padding-bottom: .65rem; font-size: .92rem; }
+#contact .field textarea { min-height: 100px; font-size: .92rem; }
+#contact .contact-form { gap: .8rem; }
+.wa-link:hover { color: var(--accent); }
+@media (max-width: 860px) { #contact .contact-grid { grid-template-columns: 1fr; } }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
