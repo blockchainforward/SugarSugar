@@ -2083,7 +2083,9 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 /* course cards */
 .ol-courses { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.5rem; margin-top: 2.5rem; }
 .ol-card { background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 14px 40px rgba(51,33,44,.10); display: flex; flex-direction: column; }
-.ol-card-img { position: relative; aspect-ratio: 16/10; background: #5A2441 center top/cover no-repeat; }
+.ol-card-img { position: relative; display: block; aspect-ratio: 4/5; background: #5A2441; overflow: hidden; }
+.ol-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+.ol-card.soon .ol-card-img::after { z-index: 1; }
 .ol-card.soon .ol-card-img::after { content: ""; position: absolute; inset: 0; background: rgba(72,28,52,.45); }
 .ol-badge { position: absolute; left: 1rem; top: 1rem; z-index: 2; background: #FBF8F3; color: #5A2441; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .4rem .75rem; border-radius: 999px; }
 .ol-card.soon .ol-badge { background: #33212C; color: #FBF8F3; }
@@ -3002,6 +3004,15 @@ function setLang(lang) {
     try { localStorage.setItem(KEY, '1'); } catch(_) {}
     setUnlocked();
   });
+
+  // Course card videos: play only while on screen
+  var vids = [].slice.call(document.querySelectorAll('.ol-vid'));
+  if(vids.length && 'IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
+      if(e.isIntersecting){ if(v.preload !== 'auto'){ v.preload = 'auto'; v.load(); } v.play().catch(function(){}); } else { v.pause(); }
+    }); }, {rootMargin:'200px 0px'});
+    vids.forEach(function(v){ io.observe(v); });
+  }
 
   // "Coming soon" waitlists
   document.querySelectorAll('.ol-wait').forEach(function(f){

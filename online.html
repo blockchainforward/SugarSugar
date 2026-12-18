@@ -2083,7 +2083,9 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 /* course cards */
 .ol-courses { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.5rem; margin-top: 2.5rem; }
 .ol-card { background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 14px 40px rgba(51,33,44,.10); display: flex; flex-direction: column; }
-.ol-card-img { position: relative; aspect-ratio: 16/10; background: #5A2441 center top/cover no-repeat; }
+.ol-card-img { position: relative; display: block; aspect-ratio: 4/5; background: #5A2441; overflow: hidden; }
+.ol-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+.ol-card.soon .ol-card-img::after { z-index: 1; }
 .ol-card.soon .ol-card-img::after { content: ""; position: absolute; inset: 0; background: rgba(72,28,52,.45); }
 .ol-badge { position: absolute; left: 1rem; top: 1rem; z-index: 2; background: #FBF8F3; color: #5A2441; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .4rem .75rem; border-radius: 999px; }
 .ol-card.soon .ol-badge { background: #33212C; color: #FBF8F3; }
@@ -2243,7 +2245,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
     <h2 class="ol-h2" data-i18n="on.chdg">Pick a skill. Train it properly.</h2>
     <div class="ol-courses" style="text-align:left">
       <article class="ol-card">
-        <a class="ol-card-img" href="online-spins.html" style="background-image:url(images/online-spin.jpg)" aria-label="Spin Training"><span class="ol-badge" data-i18n="on.now">Available now</span></a>
+        <a class="ol-card-img" href="online-spins.html" aria-label="Spin Training"><video class="ol-vid" muted loop playsinline preload="none" poster="images/booking-show.jpg" aria-hidden="true"><source src="videos/booking-show.mp4" type="video/mp4"></video><span class="ol-badge" data-i18n="on.now">Available now</span></a>
         <div class="ol-card-b">
           <h3 data-i18n="on.spin.t">Spin Training</h3>
           <span class="ol-meta" data-i18n="on.spin.m">10 days · 19 video lessons</span>
@@ -2253,7 +2255,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
         </div>
       </article>
       <article class="ol-card soon">
-        <div class="ol-card-img" style="background-image:url(images/online-ladies.jpg)"><span class="ol-badge" data-i18n="on.soon">Coming soon</span></div>
+        <div class="ol-card-img"><video class="ol-vid" muted loop playsinline preload="none" poster="images/poster-private.jpg" aria-hidden="true"><source src="videos/class-private-v3.mp4" type="video/mp4"></video><span class="ol-badge" data-i18n="on.soon">Coming soon</span></div>
         <div class="ol-card-b">
           <h3 data-i18n="on.ladies.t">Ladies Styling</h3>
           <p data-i18n="on.ladies.d">Arms, body lines and styling to make every move your own.</p>
@@ -2261,7 +2263,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
         </div>
       </article>
       <article class="ol-card soon">
-        <div class="ol-card-img" style="background-image:url(images/online-footwork.jpg)"><span class="ol-badge" data-i18n="on.soon">Coming soon</span></div>
+        <div class="ol-card-img"><video class="ol-vid" muted loop playsinline preload="none" poster="images/poster-beginners.jpg" aria-hidden="true"><source src="videos/class-beginners-v3.mp4" type="video/mp4"></video><span class="ol-badge" data-i18n="on.soon">Coming soon</span></div>
         <div class="ol-card-b">
           <h3 data-i18n="on.foot.t">Footwork Technique</h3>
           <p data-i18n="on.foot.d">Clean, fast feet: shines, weight transfer and precision on the 2.</p>
@@ -2961,6 +2963,15 @@ function setLang(lang) {
     try { localStorage.setItem(KEY, '1'); } catch(_) {}
     setUnlocked();
   });
+
+  // Course card videos: play only while on screen
+  var vids = [].slice.call(document.querySelectorAll('.ol-vid'));
+  if(vids.length && 'IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
+      if(e.isIntersecting){ if(v.preload !== 'auto'){ v.preload = 'auto'; v.load(); } v.play().catch(function(){}); } else { v.pause(); }
+    }); }, {rootMargin:'200px 0px'});
+    vids.forEach(function(v){ io.observe(v); });
+  }
 
   // "Coming soon" waitlists
   document.querySelectorAll('.ol-wait').forEach(function(f){
