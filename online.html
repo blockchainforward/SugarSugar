@@ -2081,7 +2081,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 /* course cards */
 .ol-courses { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.5rem; margin-top: 2.5rem; }
 .ol-card { background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 14px 40px rgba(51,33,44,.10); display: flex; flex-direction: column; }
-.ol-card-img { position: relative; aspect-ratio: 16/10; background: #5A2441 center/cover no-repeat; }
+.ol-card-img { position: relative; aspect-ratio: 16/10; background: #5A2441 center top/cover no-repeat; }
 .ol-card.soon .ol-card-img::after { content: ""; position: absolute; inset: 0; background: rgba(72,28,52,.45); }
 .ol-badge { position: absolute; left: 1rem; top: 1rem; z-index: 2; background: #FBF8F3; color: #5A2441; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .4rem .75rem; border-radius: 999px; }
 .ol-card.soon .ol-badge { background: #33212C; color: #FBF8F3; }
@@ -2241,7 +2241,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
     <h2 class="ol-h2" data-i18n="on.chdg">Pick a skill. Train it properly.</h2>
     <div class="ol-courses" style="text-align:left">
       <article class="ol-card">
-        <a class="ol-card-img" href="online-spins.html" style="background-image:url(https://i.ytimg.com/vi/Fvf7Gnpaqjk/hqdefault.jpg)" aria-label="Spin Training"><span class="ol-badge" data-i18n="on.now">Available now</span></a>
+        <a class="ol-card-img" href="online-spins.html" style="background-image:url(images/online-spin.jpg)" aria-label="Spin Training"><span class="ol-badge" data-i18n="on.now">Available now</span></a>
         <div class="ol-card-b">
           <h3 data-i18n="on.spin.t">Spin Training</h3>
           <span class="ol-meta" data-i18n="on.spin.m">10 days · 19 video lessons</span>
@@ -2251,7 +2251,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
         </div>
       </article>
       <article class="ol-card soon">
-        <div class="ol-card-img" style="background-image:url(images/poster-body-movement.jpg)"><span class="ol-badge" data-i18n="on.soon">Coming soon</span></div>
+        <div class="ol-card-img" style="background-image:url(images/online-ladies.jpg)"><span class="ol-badge" data-i18n="on.soon">Coming soon</span></div>
         <div class="ol-card-b">
           <h3 data-i18n="on.ladies.t">Ladies Styling</h3>
           <p data-i18n="on.ladies.d">Arms, body lines and styling to make every move your own.</p>
@@ -2259,7 +2259,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
         </div>
       </article>
       <article class="ol-card soon">
-        <div class="ol-card-img" style="background-image:url(images/poster-pasos-estilo.jpg)"><span class="ol-badge" data-i18n="on.soon">Coming soon</span></div>
+        <div class="ol-card-img" style="background-image:url(images/online-footwork.jpg)"><span class="ol-badge" data-i18n="on.soon">Coming soon</span></div>
         <div class="ol-card-b">
           <h3 data-i18n="on.foot.t">Footwork Technique</h3>
           <p data-i18n="on.foot.d">Clean, fast feet: shines, weight transfer and precision on the 2.</p>
@@ -2939,7 +2939,7 @@ function setLang(lang) {
   }
   if(unlocked) setUnlocked();
   document.querySelectorAll('[data-yt]').forEach(function(b){
-    b.style.backgroundImage = 'url(https://i.ytimg.com/vi/'+b.dataset.yt+'/hqdefault.jpg)';
+    b.style.backgroundImage = 'url(https://i.ytimg.com/vi/'+b.dataset.yt+'/maxresdefault.jpg)';
     b.addEventListener('click', function(){
       if(b.hasAttribute('data-free') && !unlocked){
         gate.scrollIntoView({behavior:'smooth', block:'center'});

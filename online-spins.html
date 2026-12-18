@@ -2081,7 +2081,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 /* course cards */
 .ol-courses { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.5rem; margin-top: 2.5rem; }
 .ol-card { background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 14px 40px rgba(51,33,44,.10); display: flex; flex-direction: column; }
-.ol-card-img { position: relative; aspect-ratio: 16/10; background: #5A2441 center/cover no-repeat; }
+.ol-card-img { position: relative; aspect-ratio: 16/10; background: #5A2441 center top/cover no-repeat; }
 .ol-card.soon .ol-card-img::after { content: ""; position: absolute; inset: 0; background: rgba(72,28,52,.45); }
 .ol-badge { position: absolute; left: 1rem; top: 1rem; z-index: 2; background: #FBF8F3; color: #5A2441; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .4rem .75rem; border-radius: 999px; }
 .ol-card.soon .ol-badge { background: #33212C; color: #FBF8F3; }
@@ -2980,7 +2980,7 @@ function setLang(lang) {
   }
   if(unlocked) setUnlocked();
   document.querySelectorAll('[data-yt]').forEach(function(b){
-    b.style.backgroundImage = 'url(https://i.ytimg.com/vi/'+b.dataset.yt+'/hqdefault.jpg)';
+    b.style.backgroundImage = 'url(https://i.ytimg.com/vi/'+b.dataset.yt+'/maxresdefault.jpg)';
     b.addEventListener('click', function(){
       if(b.hasAttribute('data-free') && !unlocked){
         gate.scrollIntoView({behavior:'smooth', block:'center'});
