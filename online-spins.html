@@ -2059,6 +2059,16 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 @media (min-width: 901px) and (max-width: 1240px) { .nav-links { gap: 1.1rem !important; } .nav-links a { font-size: .9rem !important; } .nav-cta { padding-left: 1rem !important; padding-right: 1rem !important; } }
 .nav-cta { white-space: nowrap; }
 @media (min-width: 901px) and (max-width: 1120px) { .nav-social { display: none !important; } }
+/* ═══ Hero v4: one class video full width, text centred ═══ */
+.video-showcase { display: block !important; padding: 0 !important; height: 100vh; height: 100svh; min-height: 560px; max-height: 1000px; background: #2A1220 !important; }
+.hero-grid { top: var(--nav-h, 96px) !important; }
+.hero-grid video { object-position: center 30%; }
+.hero-grid::after { background: linear-gradient(180deg, rgba(42,18,32,.50) 0%, rgba(42,18,32,.42) 45%, rgba(42,18,32,.72) 100%) !important; }
+.video-showcase-overlay { position: absolute !important; inset: var(--nav-h, 96px) 0 0 0 !important; max-width: none !important; padding: 2rem 1.5rem !important; display: flex !important; flex-direction: column; align-items: center !important; justify-content: center !important; text-align: center !important; background: none !important; }
+.video-showcase-title { text-align: center !important; color: #FBF8F3 !important; font-size: clamp(2.3rem, 5.2vw, 4.6rem) !important; max-width: 900px; text-shadow: 0 2px 30px rgba(0,0,0,.35) !important; }
+.video-showcase-sub { text-align: center !important; margin: 0 auto !important; color: rgba(251,248,243,.9) !important; font-size: clamp(1rem, 1.6vw, 1.2rem) !important; max-width: 600px; text-shadow: 0 1px 14px rgba(0,0,0,.4) !important; }
+.video-showcase-cta { margin: .6rem auto 0 !important; }
+@media (max-width: 700px) { .video-showcase { height: 82svh !important; min-height: 540px !important; } .hero-grid video { object-position: 45% 30%; } }
 
 /* ═══ Online pages ═══ */
 .ol-hero { background: #5A2441; color: #FBF8F3; padding: calc(var(--nav-h,96px) + 4.5rem) 1.5rem 4.5rem; text-align: center; }
@@ -2704,7 +2714,8 @@ const LANG_T = {
     'tl.privl':'Your goals',
     'tl.appt':'By appointment',
     'ft.rights':'All rights reserved. Design, photos and videos may not be copied or reused without permission.',
-    'nav.online':'Online'
+    'nav.online':'Online',
+    'cont.walink':'↗ Open WhatsApp to book'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2945,7 +2956,8 @@ const LANG_T = {
     'tl.privl':'A tu medida',
     'tl.appt':'Con cita',
     'ft.rights':'Todos los derechos reservados. Prohibida la copia o reutilización del diseño, fotos y vídeos sin permiso.',
-    'nav.online':'Online'
+    'nav.online':'Online',
+    'cont.walink':'↗ Abrir WhatsApp para reservar'
   }
 };
 
