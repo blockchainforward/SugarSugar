@@ -2069,6 +2069,8 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 .video-showcase-sub { text-align: center !important; margin: 0 auto !important; color: rgba(251,248,243,.9) !important; font-size: clamp(1rem, 1.6vw, 1.2rem) !important; max-width: 600px; text-shadow: 0 1px 14px rgba(0,0,0,.4) !important; }
 .video-showcase-cta { margin: .6rem auto 0 !important; }
 @media (max-width: 700px) { .video-showcase { height: 82svh !important; min-height: 540px !important; } .hero-grid video { object-position: 45% 30%; } }
+.nl-check { display: flex; gap: .6rem; align-items: flex-start; font-size: .9rem; line-height: 1.45; color: rgba(251,248,243,.85); margin: .2rem 0 1rem; cursor: pointer; }
+.nl-check input { width: 18px; height: 18px; margin-top: 2px; accent-color: #EBD5DF; flex-shrink: 0; }
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2593,7 +2595,8 @@ const LANG_T = {
     'tl.appt':'By appointment',
     'ft.rights':'All rights reserved. Design, photos and videos may not be copied or reused without permission.',
     'nav.online':'Online',
-    'cont.walink':'↗ Open WhatsApp to book'
+    'cont.walink':'↗ Open WhatsApp to book',
+    'form.nl':'Send me Cadance news by email (class dates, workshops, events). Unsubscribe any time.'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2835,7 +2838,8 @@ const LANG_T = {
     'tl.appt':'Con cita',
     'ft.rights':'Todos los derechos reservados. Prohibida la copia o reutilización del diseño, fotos y vídeos sin permiso.',
     'nav.online':'Online',
-    'cont.walink':'↗ Abrir WhatsApp para reservar'
+    'cont.walink':'↗ Abrir WhatsApp para reservar',
+    'form.nl':'Quiero recibir novedades de Cadance por email (fechas, talleres, eventos). Puedes darte de baja cuando quieras.'
   }
 };
 
@@ -2989,6 +2993,7 @@ function setLang(lang) {
           <label for="msg" data-i18n="form.msg">Message</label>
           <textarea id="msg" name="message" placeholder="Tell Judith about your experience level and what you're hoping to work on…" data-i18n-ph="ph.msg"></textarea>
         </div>
+        <label class="nl-check"><input type="checkbox" name="newsletter" value="yes"> <span data-i18n="form.nl">Send me Cadance news by email (class dates, workshops, events). Unsubscribe any time.</span></label>
         <button type="submit" class="form-submit" data-i18n="form.submit">Send Message →</button>
         <p id="formError" class="form-error" data-i18n="form.err" hidden>Sorry, that didn't send. Please try again or message us on WhatsApp.</p>
         <p id="formSuccess" data-i18n="form.ok">Thanks! Judith will be in touch within 24–48 hours.</p>
@@ -3071,6 +3076,7 @@ async function handleSubmit(e) {
   const ok = document.getElementById('formSuccess'), err = document.getElementById('formError');
   ok.style.display = 'none'; err.hidden = true;
   const data = Object.fromEntries(new FormData(form).entries());
+  data.newsletter = !!(form.newsletter && form.newsletter.checked);
   data.lang = document.documentElement.lang === 'es' ? 'es' : 'en';
   const label = btn.innerHTML; btn.disabled = true; btn.innerHTML = '…';
   try {
