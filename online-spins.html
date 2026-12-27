@@ -2069,125 +2069,212 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 .video-showcase-sub { text-align: center !important; margin: 0 auto !important; color: rgba(251,248,243,.9) !important; font-size: clamp(1rem, 1.6vw, 1.2rem) !important; max-width: 600px; text-shadow: 0 1px 14px rgba(0,0,0,.4) !important; }
 .video-showcase-cta { margin: .6rem auto 0 !important; }
 @media (max-width: 700px) { .video-showcase { height: 82svh !important; min-height: 540px !important; } .hero-grid video { object-position: 45% 30%; } }
+.nl-check { display: flex; gap: .6rem; align-items: flex-start; font-size: .9rem; line-height: 1.45; color: rgba(251,248,243,.85); margin: .2rem 0 1rem; cursor: pointer; }
+.nl-check input { width: 18px; height: 18px; margin-top: 2px; accent-color: #EBD5DF; flex-shrink: 0; }
+/* ═══ Theme v5: black + burgundy, champagne/cream ═══ */
+:root{--t-bg:#1E191A;--t-card:#292322;--t-raise:#332B2D;--t-bur:#542B35;--t-bur-d:#41212A;--t-cream:#F6F0E7;--t-champ:#D4B99A;--t-muted:#C9BEB3;--t-line:rgba(212,185,154,.22);
+--bg:#1E191A;--bg-card:#292322;--bg-raise:#332B2D;--border:rgba(212,185,154,.22);--ink:#F6F0E7;--ink-muted:#C9BEB3;--ink-dim:#8F847B;--accent:#D4B99A;--accent-h:#E2CCB2;--gold:#D4B99A;--sand:#D4B99A;--olive:#542B35}
+html body{background:var(--t-bg)!important;color:var(--t-cream)}
+html body section,html body .bk{background:var(--t-bg)!important;color:var(--t-cream)}
+html body #schedule,html body #faq{background:#231D1F!important}
+html body .about-text,html body .ig-section,html body section.lt,html body footer{background:var(--t-bur)!important}
+html body footer{background:#161213!important}
+html body h1,html body h2,html body h3,html body .hdg,html body .hdg-rule,html body .bio-name{color:var(--t-cream)!important}
+html body .lbl,html body .eyebrow,html body .sec-lbl{color:var(--t-champ)!important}
+html body p,html body .sub,html body li{color:inherit}
+html body .sub,html body .sched-note,html body .faq-a,html body .bk p{color:var(--t-muted)!important}
+html body a{color:var(--t-champ)}
+html body .sched-note a{color:var(--t-champ)!important}
+/* nav */
+html body .nav,html body .nav.stuck{background:rgba(22,18,19,.94)!important;border-bottom-color:var(--t-line)!important}
+html body .nav .nav-links a{color:var(--t-cream)!important}
+html body .nav .nav-links a::after{background:var(--t-champ)!important}
+html body .nav-toggle span{background:var(--t-cream)!important}
+html body .nav-links.open{background:#161213!important}
+html body .nav-social a,html body .nav-social svg{color:var(--t-cream)!important;fill:currentColor}
+html body .lang-switch{border-color:var(--t-champ)!important}
+html body .lang-btn{color:var(--t-cream)!important}
+html body .lang-btn.active{background:var(--t-champ)!important;color:#1E191A!important}
+/* buttons */
+html body .nav-cta,html body .btn,html body .btn-primary,html body .video-showcase-cta,html body .bk-btn,html body .ig-btn,html body button[type=submit],html body .submit-btn{background:var(--t-champ)!important;color:#1E191A!important;border-color:var(--t-champ)!important}
+html body .nav-cta:hover,html body .btn:hover,html body .video-showcase-cta:hover,html body .bk-btn:hover,html body button[type=submit]:hover{background:#E2CCB2!important}
+/* hero */
+html body .video-showcase{background:#120E0F!important}
+html body .hero-grid::after{background:linear-gradient(180deg,rgba(18,14,15,.55) 0%,rgba(18,14,15,.45) 45%,rgba(18,14,15,.8) 100%)!important}
+html body .video-showcase-title{color:var(--t-cream)!important}
+/* class cards */
+html body .class-card::before,html body .card-jjt::before{background:linear-gradient(to top,rgba(20,15,16,.94) 0%,rgba(20,15,16,.8) 40%,rgba(20,15,16,.35) 58%,rgba(20,15,16,0) 72%)!important}
+html body .class-cta,html body .card-jjt .class-cta{background:rgba(84,43,53,.7)!important;border-color:var(--t-champ)!important;color:var(--t-cream)!important}
+html body .class-cta:hover{background:var(--t-bur)!important}
+html body .class-card .jj-classes span,html body .card-jjt .jj-classes span{color:var(--t-champ)!important}
+html body .class-tag{color:var(--t-champ)!important}
+html body .jj-flag{background:var(--t-bur)!important;color:var(--t-cream)!important}
+/* weekly schedule */
+html body .wk-day{background:var(--t-card)!important;border-color:var(--t-line)!important}
+html body .wk-day .wk-head,html body .wk-day .wk-loc,html body .wk-day:not(.wk-jj) .wk-head,html body .wk-day:not(.wk-jj) .wk-loc{background:var(--t-bur)!important;color:var(--t-cream)!important}
+html body .wk-jj .wk-head,html body .wk-jj .wk-loc{background:var(--t-bur-d)!important}
+html body .wk-class,html body .wk-jj .wk-class{background:var(--t-raise)!important;border-color:var(--t-line)!important;color:var(--t-cream)!important}
+html body .wk-name{color:var(--t-cream)!important}
+html body .wk-sub,html body .wk-level,html body .wk-teach{color:var(--t-muted)!important}
+html body .wk-time{color:var(--t-champ)!important}
+html body .wk-tag,html body .class-new{background:var(--t-champ)!important;color:#1E191A!important}
+/* calendar */
+html body .cal-tab{background:var(--t-card)!important;color:var(--t-cream)!important;border-color:var(--t-line)!important}
+html body .cal-tab[aria-selected="true"]{background:var(--t-champ)!important;color:#1E191A!important;border-color:var(--t-champ)!important}
+html body .cal-month,html body .month-dates,html body .month-dates .jj-md{background:var(--t-card)!important;border-color:var(--t-line)!important;color:var(--t-cream)!important}
+html body .cal-d{color:var(--t-muted)}
+html body .cal-d.on{background:var(--t-champ)!important;color:#1E191A!important}
+html body .cal-d.on.jj,html body .cal-dot.jj{background:var(--t-bur)!important;color:var(--t-cream)!important}
+html body .cal-dot{background:var(--t-champ)!important}
+/* bio */
+html body #about .about-text *{color:var(--t-cream)}
+/* booking */
+html body .bk-form{background:var(--t-card)!important;border-color:var(--t-line)!important}
+html body .bk-form input,html body .bk-form select,html body .bk-form textarea{background:#1E191A!important;color:var(--t-cream)!important;border-color:var(--t-line)!important}
+html body .bk-facts span{background:var(--t-raise)!important;color:var(--t-champ)!important}
+html body .bk-badge{background:rgba(30,25,26,.9)!important;color:var(--t-champ)!important}
+html body .bk-media{background:#120E0F!important}
+html body .bk-list b,html body .bk li b{color:var(--t-cream)!important}
+/* instagram */
+html body .ig-profile,html body .ig-card{background:var(--t-card)!important;color:var(--t-cream)!important;border-color:var(--t-line)!important}
+/* faq */
+html body .faq-item,html body details{border-color:var(--t-line)!important;background:transparent!important}
+html body .faq-q,html body summary{color:var(--t-cream)!important}
+/* contact form */
+html body section.lt input,html body section.lt select,html body section.lt textarea{background:rgba(30,25,26,.55)!important;color:var(--t-cream)!important;border-color:rgba(246,240,231,.25)!important}
+html body .nl-check input{accent-color:var(--t-champ)}
+
+html body .wk-class .wk-name,html body .wk-class.beg .wk-name,html body .wk-jj .wk-class .wk-name{color:var(--t-cream)!important}
+html body .wk-class .wk-time,html body .wk-jj .wk-class .wk-time{color:var(--t-champ)!important}
+html body .wk-key,html body .wk-key i{color:var(--t-muted)!important}
+html body .wk-key i{color:var(--t-champ)!important}
+html body .cal-mname{color:var(--t-cream)!important}
+html body .bk span,html body .bk-list span{color:var(--t-muted)!important}
+html body .bk a:not(.bk-btn),html body section.lt a,html body .cinfo a{color:var(--t-champ)!important}
+html body .ig-profile span,html body .ig-profile small{color:var(--t-muted)!important}
+html body .faq-plus,html body #faq .faq-plus{color:var(--t-champ)!important}
+html body footer .footer-logo img{opacity:.9}
+html body #faq a,html body .faq-a a{color:var(--t-champ)!important}
+html body .nav .nav-logo img,html body .nav-logo img{filter:none!important}
 
 /* ═══ Online pages ═══ */
-.ol-hero { background: #5A2441; color: #FBF8F3; padding: calc(var(--nav-h,96px) + 4.5rem) 1.5rem 4.5rem; text-align: center; }
+.ol-hero { background: #542B35; color: #F6F0E7; padding: calc(var(--nav-h,96px) + 4.5rem) 1.5rem 4.5rem; text-align: center; }
 .ol-hero .lbl { color: #EBD5DF; }
-.ol-hero h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.02; margin: .5rem 0 1rem; color: #FBF8F3; }
+.ol-hero h1 { font-size: clamp(2.4rem, 6vw, 4.4rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.02; margin: .5rem 0 1rem; color: #F6F0E7; }
 .ol-hero p.ol-sub { max-width: 620px; margin: 0 auto 1.8rem; color: rgba(251,248,243,.82); font-size: 1.08rem; line-height: 1.6; }
 .ol-btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; padding: .85rem 1.5rem; border-radius: 999px; font-weight: 700; font-size: .95rem; text-decoration: none; border: 0; cursor: pointer; font-family: inherit; transition: transform .15s, background .15s; }
 .ol-btn:hover { transform: translateY(-1px); }
-.ol-btn.light { background: #FBF8F3; color: #5A2441; }
-.ol-btn.plum { background: #743155; color: #FBF8F3; }
-.ol-btn.plum:hover { background: #5A2441; }
-.ol-btn.ghost { background: transparent; color: #FBF8F3; box-shadow: inset 0 0 0 1.5px rgba(251,248,243,.5); }
-.ol-sec { padding: 4.5rem 1.5rem; background: #FBF8F3; }
-.ol-sec.alt { background: #F3E6EC; }
+.ol-btn.light { background: #D4B99A; color: #1E191A; }
+.ol-btn.plum { background: #D4B99A; color: #1E191A; }
+.ol-btn.plum:hover { background: #E2CCB2; }
+.ol-btn.ghost { background: transparent; color: #F6F0E7; box-shadow: inset 0 0 0 1.5px rgba(251,248,243,.5); }
+.ol-sec { padding: 4.5rem 1.5rem; background: #1E191A; }
+.ol-sec.alt { background: #332B2D; }
 .ol-in { max-width: 1120px; margin: 0 auto; }
-.ol-sec .lbl { color: #743155; }
-.ol-h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.03em; color: #33212C; line-height: 1.08; margin: .4rem 0 .8rem; }
+.ol-sec .lbl { color: #D4B99A; }
+.ol-h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.03em; color: #F6F0E7; line-height: 1.08; margin: .4rem 0 .8rem; }
 .ol-center { text-align: center; }
-.ol-lead { color: #5E4B57; font-size: 1.05rem; line-height: 1.6; max-width: 620px; }
+.ol-lead { color: #C9BEB3; font-size: 1.05rem; line-height: 1.6; max-width: 620px; }
 .ol-center .ol-lead { margin: 0 auto; }
 
 /* course cards */
 .ol-courses { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.5rem; margin-top: 2.5rem; }
-.ol-card { background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 14px 40px rgba(51,33,44,.10); display: flex; flex-direction: column; }
-.ol-card-img { position: relative; display: block; aspect-ratio: 4/5; background: #5A2441; overflow: hidden; }
+.ol-card { background: #292322; border-radius: 22px; overflow: hidden; box-shadow: 0 14px 40px rgba(0,0,0,.35); display: flex; flex-direction: column; }
+.ol-card-img { position: relative; display: block; aspect-ratio: 4/5; background: #542B35; overflow: hidden; }
 .ol-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
 .ol-card.soon .ol-card-img::after { z-index: 1; }
 .ol-card.soon .ol-card-img::after { content: ""; position: absolute; inset: 0; background: rgba(72,28,52,.45); }
-.ol-badge { position: absolute; left: 1rem; top: 1rem; z-index: 2; background: #FBF8F3; color: #5A2441; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .4rem .75rem; border-radius: 999px; }
-.ol-card.soon .ol-badge { background: #33212C; color: #FBF8F3; }
+.ol-badge { position: absolute; left: 1rem; top: 1rem; z-index: 2; background: #D4B99A; color: #1E191A; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .4rem .75rem; border-radius: 999px; }
+.ol-card.soon .ol-badge { background: #120E0F; color: #F6F0E7; }
 .ol-card-b { padding: 1.4rem 1.4rem 1.6rem; display: flex; flex-direction: column; gap: .55rem; flex: 1; }
-.ol-card h3 { font-size: 1.45rem; font-weight: 800; letter-spacing: -.02em; color: #33212C; margin: 0; }
-.ol-meta { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #743155; }
-.ol-card p { color: #5E4B57; line-height: 1.55; margin: 0; font-size: .97rem; }
-.ol-price { color: #33212C !important; margin-top: auto !important; padding-top: .4rem; }
+.ol-card h3 { font-size: 1.45rem; font-weight: 800; letter-spacing: -.02em; color: #F6F0E7; margin: 0; }
+.ol-meta { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #D4B99A; }
+.ol-card p { color: #C9BEB3; line-height: 1.55; margin: 0; font-size: .97rem; }
+.ol-price { color: #F6F0E7 !important; margin-top: auto !important; padding-top: .4rem; }
 .ol-price b { font-size: 1.3rem; }
 .ol-card .ol-btn { margin-top: .6rem; width: 100%; }
 .ol-wait { display: flex; gap: .5rem; margin-top: auto; padding-top: .6rem; }
-.ol-wait input { flex: 1; min-width: 0; padding: .8rem 1rem; border: 1.5px solid #E3CFD9; border-radius: 999px; font: inherit; font-size: .92rem; background: #FBF8F3; color: #33212C; }
-.ol-wait input:focus { outline: none; border-color: #743155; }
+.ol-wait input { flex: 1; min-width: 0; padding: .8rem 1rem; border: 1.5px solid rgba(212,185,154,.22); border-radius: 999px; font: inherit; font-size: .92rem; background: #1E191A; color: #F6F0E7; }
+.ol-wait input:focus { outline: none; border-color: #D4B99A; }
 .ol-wait .ol-btn { width: auto; margin: 0; padding: .8rem 1.1rem; }
-.ol-msg { font-size: .85rem; color: #743155; font-weight: 600; }
+.ol-msg { font-size: .85rem; color: #D4B99A; font-weight: 600; }
 .ol-hp { position: absolute; left: -9999px; }
 
 /* steps */
 .ol-steps { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.5rem; margin-top: 2.2rem; text-align: left; }
-.ol-step { background: #fff; border-radius: 18px; padding: 1.5rem; }
-.ol-step i { font-style: normal; display: inline-grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: #743155; color: #FBF8F3; font-weight: 800; margin-bottom: .8rem; }
-.ol-step h3 { font-size: 1.1rem; font-weight: 800; color: #33212C; margin: 0 0 .35rem; }
-.ol-step p { color: #5E4B57; line-height: 1.55; margin: 0; font-size: .95rem; }
+.ol-step { background: #292322; border-radius: 18px; padding: 1.5rem; }
+.ol-step i { font-style: normal; display: inline-grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: #D4B99A; color: #1E191A; font-weight: 800; margin-bottom: .8rem; }
+.ol-step h3 { font-size: 1.1rem; font-weight: 800; color: #F6F0E7; margin: 0 0 .35rem; }
+.ol-step p { color: #C9BEB3; line-height: 1.55; margin: 0; font-size: .95rem; }
 
-.ol-live { background: #481C34; color: #FBF8F3; padding: 3rem 1.5rem; }
+.ol-live { background: #41212A; color: #F6F0E7; padding: 3rem 1.5rem; }
 .ol-live .ol-in { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
-.ol-live h3 { font-size: 1.6rem; font-weight: 800; margin: 0 0 .3rem; color: #FBF8F3; }
+.ol-live h3 { font-size: 1.6rem; font-weight: 800; margin: 0 0 .3rem; color: #F6F0E7; }
 .ol-live p { margin: 0; color: rgba(251,248,243,.78); }
 
 /* spin page */
-.sp-hero { background: #5A2441; color: #FBF8F3; padding: calc(var(--nav-h,96px) + 3rem) 1.5rem 4rem; }
+.sp-hero { background: #542B35; color: #F6F0E7; padding: calc(var(--nav-h,96px) + 3rem) 1.5rem 4rem; }
 .sp-hero .ol-in { display: grid; grid-template-columns: 1.05fr .95fr; gap: 3rem; align-items: center; }
 .sp-crumb { font-size: .85rem; margin-bottom: 1.2rem; }
 .sp-crumb a { color: #EBD5DF; text-decoration: none; font-weight: 600; }
 .sp-crumb a:hover { text-decoration: underline; }
 .sp-hero .lbl { color: #EBD5DF; text-align: left; }
-.sp-hero h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 800; letter-spacing: -.035em; line-height: 1; margin: .5rem 0 1rem; color: #FBF8F3; }
+.sp-hero h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 800; letter-spacing: -.035em; line-height: 1; margin: .5rem 0 1rem; color: #F6F0E7; }
 .sp-hero p.ol-sub { color: rgba(251,248,243,.84); font-size: 1.08rem; line-height: 1.6; margin: 0 0 1.8rem; max-width: 520px; }
 .sp-btns { display: flex; gap: .75rem; flex-wrap: wrap; }
-.sp-player { position: relative; aspect-ratio: 16/9; border-radius: 20px; overflow: hidden; background: #33212C center/cover no-repeat; box-shadow: 0 24px 60px rgba(0,0,0,.35); cursor: pointer; border: 0; padding: 0; width: 100%; }
+.sp-player { position: relative; aspect-ratio: 16/9; border-radius: 20px; overflow: hidden; background: #120E0F center/cover no-repeat; box-shadow: 0 24px 60px rgba(0,0,0,.35); cursor: pointer; border: 0; padding: 0; width: 100%; }
 .sp-play { position: absolute; inset: 0; display: grid; place-items: center; background: linear-gradient(180deg, rgba(51,33,44,0) 40%, rgba(51,33,44,.55)); }
 .sp-play span { width: 74px; height: 74px; border-radius: 50%; background: rgba(251,248,243,.95); display: grid; place-items: center; box-shadow: 0 8px 24px rgba(0,0,0,.3); transition: transform .15s; }
 .sp-player:hover .sp-play span { transform: scale(1.06); }
-.sp-play svg { width: 26px; height: 26px; margin-left: 4px; fill: #743155; }
+.sp-play svg { width: 26px; height: 26px; margin-left: 4px; fill: #542B35; }
 
 .sp-free { display: grid; grid-template-columns: 340px 1fr; gap: 2rem; margin-top: 2.2rem; align-items: start; }
-.sp-gate { background: #fff; border-radius: 20px; padding: 1.6rem; box-shadow: 0 14px 40px rgba(51,33,44,.10); position: sticky; top: calc(var(--nav-h,96px) + 1rem); }
-.sp-gate h3 { font-size: 1.3rem; font-weight: 800; color: #33212C; margin: 0 0 .4rem; }
-.sp-gate p { color: #5E4B57; font-size: .93rem; line-height: 1.5; margin: 0 0 1rem; }
-.sp-gate input { width: 100%; padding: .85rem 1rem; border: 1.5px solid #E3CFD9; border-radius: 12px; font: inherit; margin-bottom: .6rem; background: #FBF8F3; color: #33212C; }
-.sp-gate input:focus { outline: none; border-color: #743155; }
+.sp-gate { background: #292322; border-radius: 20px; padding: 1.6rem; box-shadow: 0 14px 40px rgba(0,0,0,.35); position: sticky; top: calc(var(--nav-h,96px) + 1rem); }
+.sp-gate h3 { font-size: 1.3rem; font-weight: 800; color: #F6F0E7; margin: 0 0 .4rem; }
+.sp-gate p { color: #C9BEB3; font-size: .93rem; line-height: 1.5; margin: 0 0 1rem; }
+.sp-gate input { width: 100%; padding: .85rem 1rem; border: 1.5px solid rgba(212,185,154,.22); border-radius: 12px; font: inherit; margin-bottom: .6rem; background: #1E191A; color: #F6F0E7; }
+.sp-gate input:focus { outline: none; border-color: #D4B99A; }
 .sp-gate .ol-btn { width: 100%; }
-.sp-gate small { display: block; text-align: center; color: #8A7681; margin-top: .7rem; font-size: .8rem; }
+.sp-gate small { display: block; text-align: center; color: #9A8E85; margin-top: .7rem; font-size: .8rem; }
 .sp-gate.done form { display: none; }
 .sp-lessons { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; }
-.sp-lesson { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(51,33,44,.08); }
+.sp-lesson { background: #292322; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,.3); }
 .sp-lesson .sp-player { border-radius: 0; box-shadow: none; }
 .sp-lesson .sp-play span { width: 50px; height: 50px; }
 .sp-lesson .sp-play svg { width: 18px; height: 18px; }
 .sp-lesson-b { padding: .85rem 1rem 1rem; }
-.sp-lesson-b small { font-size: .7rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #743155; }
-.sp-lesson-b h4 { font-size: 1rem; font-weight: 700; color: #33212C; margin: .2rem 0 .15rem; line-height: 1.3; }
-.sp-lesson-b span { font-size: .82rem; color: #8A7681; }
-.sp-tag { position: absolute; top: .7rem; left: .7rem; z-index: 2; background: #FBF8F3; color: #5A2441; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .3rem .6rem; border-radius: 999px; }
+.sp-lesson-b small { font-size: .7rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #D4B99A; }
+.sp-lesson-b h4 { font-size: 1rem; font-weight: 700; color: #F6F0E7; margin: .2rem 0 .15rem; line-height: 1.3; }
+.sp-lesson-b span { font-size: .82rem; color: #9A8E85; }
+.sp-tag { position: absolute; top: .7rem; left: .7rem; z-index: 2; background: #D4B99A; color: #1E191A; font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: .3rem .6rem; border-radius: 999px; }
 .sp-lessons.locked .sp-player { filter: grayscale(.4) brightness(.8); }
 
 .sp-weeks { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2.2rem; }
-.sp-week { background: #fff; border-radius: 20px; padding: 1.6rem; }
-.sp-week small { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #743155; }
-.sp-week h3 { font-size: 1.35rem; font-weight: 800; color: #33212C; margin: .3rem 0 .3rem; }
-.sp-week > p { color: #5E4B57; margin: 0 0 1rem; line-height: 1.5; }
+.sp-week { background: #292322; border-radius: 20px; padding: 1.6rem; }
+.sp-week small { font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #D4B99A; }
+.sp-week h3 { font-size: 1.35rem; font-weight: 800; color: #F6F0E7; margin: .3rem 0 .3rem; }
+.sp-week > p { color: #C9BEB3; margin: 0 0 1rem; line-height: 1.5; }
 .sp-week ol { list-style: none; padding: 0; margin: 0; }
-.sp-week li { display: flex; align-items: center; gap: .8rem; padding: .7rem 0; border-top: 1px solid #F0E3EA; color: #33212C; font-weight: 600; font-size: .95rem; }
-.sp-week li b { color: #743155; font-size: .85rem; width: 1.6rem; }
-.sp-week li em { margin-left: auto; font-style: normal; font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: .25rem .55rem; border-radius: 999px; background: #F3E6EC; color: #743155; white-space: nowrap; }
-.sp-week li em.lk { background: #33212C; color: #FBF8F3; }
+.sp-week li { display: flex; align-items: center; gap: .8rem; padding: .7rem 0; border-top: 1px solid rgba(212,185,154,.22); color: #F6F0E7; font-weight: 600; font-size: .95rem; }
+.sp-week li b { color: #D4B99A; font-size: .85rem; width: 1.6rem; }
+.sp-week li em { margin-left: auto; font-style: normal; font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: .25rem .55rem; border-radius: 999px; background: #332B2D; color: #D4B99A; white-space: nowrap; }
+.sp-week li em.lk { background: #120E0F; color: #F6F0E7; }
 
-.sp-price { max-width: 520px; margin: 2.2rem auto 0; background: #fff; border-radius: 24px; padding: 2.2rem; box-shadow: 0 20px 50px rgba(51,33,44,.14); text-align: left; }
-.sp-price h3 { font-size: 1.5rem; font-weight: 800; color: #33212C; margin: .3rem 0 .8rem; }
-.sp-amt { font-size: 3rem; font-weight: 800; color: #743155; letter-spacing: -.03em; line-height: 1; }
-.sp-amt small { display: block; font-size: .88rem; font-weight: 600; color: #8A7681; letter-spacing: 0; margin-top: .4rem; }
+.sp-price { max-width: 520px; margin: 2.2rem auto 0; background: #292322; border-radius: 24px; padding: 2.2rem; box-shadow: 0 20px 50px rgba(0,0,0,.4); text-align: left; }
+.sp-price h3 { font-size: 1.5rem; font-weight: 800; color: #F6F0E7; margin: .3rem 0 .8rem; }
+.sp-amt { font-size: 3rem; font-weight: 800; color: #D4B99A; letter-spacing: -.03em; line-height: 1; }
+.sp-amt small { display: block; font-size: .88rem; font-weight: 600; color: #9A8E85; letter-spacing: 0; margin-top: .4rem; }
 .sp-price ul { list-style: none; padding: 0; margin: 1.4rem 0 1.6rem; display: grid; gap: .65rem; }
-.sp-price li { padding-left: 1.7rem; position: relative; color: #33212C; line-height: 1.45; }
-.sp-price li::before { content: "✓"; position: absolute; left: 0; top: 0; color: #743155; font-weight: 800; }
+.sp-price li { padding-left: 1.7rem; position: relative; color: #F6F0E7; line-height: 1.45; }
+.sp-price li::before { content: "✓"; position: absolute; left: 0; top: 0; color: #D4B99A; font-weight: 800; }
 .sp-price .ol-btn { width: 100%; padding: 1rem; font-size: 1rem; }
-.sp-price p.safe { text-align: center; font-size: .8rem; color: #8A7681; margin: .8rem 0 0; }
+.sp-price p.safe { text-align: center; font-size: .8rem; color: #9A8E85; margin: .8rem 0 0; }
 
 .sp-bio { display: grid; grid-template-columns: 300px 1fr; gap: 2.5rem; align-items: center; }
 .sp-bio img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 22px; }
 .sp-bio .lbl { text-align: left; }
-.sp-bio p { color: #5E4B57; line-height: 1.65; font-size: 1.02rem; }
-.sp-bio a { color: #743155; font-weight: 700; text-decoration: none; }
+.sp-bio p { color: #C9BEB3; line-height: 1.65; font-size: 1.02rem; }
+.sp-bio a { color: #D4B99A; font-weight: 700; text-decoration: none; }
 
 .sp-faq { max-width: 760px; margin: 2rem auto 0; }
 
@@ -2195,38 +2282,38 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 .sp-modal.open { display: flex; }
 .sp-modal-in { width: min(960px, 100%); aspect-ratio: 16/9; background: #000; border-radius: 16px; overflow: hidden; position: relative; }
 .sp-modal iframe { width: 100%; height: 100%; border: 0; display: block; }
-.sp-modal-x { position: absolute; top: 1rem; right: 1rem; background: #FBF8F3; color: #33212C; border: 0; border-radius: 999px; padding: .55rem 1rem; font: inherit; font-weight: 700; cursor: pointer; }
+.sp-modal-x { position: absolute; top: 1rem; right: 1rem; background: #D4B99A; color: #1E191A; border: 0; border-radius: 999px; padding: .55rem 1rem; font: inherit; font-weight: 700; cursor: pointer; }
 
-.ol-wide { display: grid; grid-template-columns: 340px 1fr; background: #fff; border-radius: 24px; overflow: hidden; box-shadow: 0 16px 44px rgba(51,33,44,.12); margin-top: 2.2rem; text-align: left; }
+.ol-wide { display: grid; grid-template-columns: 340px 1fr; background: #292322; border-radius: 24px; overflow: hidden; box-shadow: 0 16px 44px rgba(0,0,0,.35); margin-top: 2.2rem; text-align: left; }
 .ol-wide .ol-card-img { aspect-ratio: auto; min-height: 420px; }
 .ol-wide-b { padding: 2.2rem 2.4rem; display: flex; flex-direction: column; justify-content: center; gap: .8rem; }
-.ol-wide h3 { font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; color: #33212C; margin: 0; }
-.ol-wide-b > p { color: #5E4B57; line-height: 1.6; margin: 0; font-size: 1.02rem; max-width: 560px; }
-.ol-facts { list-style: none; padding: 0; margin: .6rem 0 .4rem; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); border-top: 1px solid #F0E3EA; border-bottom: 1px solid #F0E3EA; }
+.ol-wide h3 { font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 800; letter-spacing: -.03em; color: #F6F0E7; margin: 0; }
+.ol-wide-b > p { color: #C9BEB3; line-height: 1.6; margin: 0; font-size: 1.02rem; max-width: 560px; }
+.ol-facts { list-style: none; padding: 0; margin: .6rem 0 .4rem; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); border-top: 1px solid rgba(212,185,154,.22); border-bottom: 1px solid rgba(212,185,154,.22); }
 .ol-facts li { padding: .9rem .9rem .9rem 0; display: flex; flex-direction: column; gap: .2rem; }
-.ol-facts li + li { padding-left: .9rem; border-left: 1px solid #F0E3EA; }
-.ol-facts small { font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #8A7681; }
-.ol-facts b { font-size: 1rem; color: #33212C; }
+.ol-facts li + li { padding-left: .9rem; border-left: 1px solid rgba(212,185,154,.22); }
+.ol-facts small { font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #9A8E85; }
+.ol-facts b { font-size: 1rem; color: #F6F0E7; }
 .ol-wide-cta { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: .4rem; }
 .ol-wide-cta .ol-btn { padding: .9rem 1.8rem; }
-.ol-note { font-size: .9rem; color: #743155; font-weight: 600; }
-.ol-soon { margin-top: 1.5rem; background: #5A2441; color: #FBF8F3; border-radius: 20px; padding: 1.6rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; text-align: left; }
-.ol-soon h3 { font-size: 1.3rem; font-weight: 800; margin: .5rem 0 .25rem; color: #FBF8F3; }
+.ol-note { font-size: .9rem; color: #D4B99A; font-weight: 600; }
+.ol-soon { margin-top: 1.5rem; background: #542B35; color: #F6F0E7; border-radius: 20px; padding: 1.6rem 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; text-align: left; }
+.ol-soon h3 { font-size: 1.3rem; font-weight: 800; margin: .5rem 0 .25rem; color: #F6F0E7; }
 .ol-soon p { margin: 0; color: rgba(251,248,243,.78); font-size: .95rem; }
-.ol-soon-tag { display: inline-block; background: #FBF8F3; color: #5A2441; font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: .3rem .65rem; border-radius: 999px; }
+.ol-soon-tag { display: inline-block; background: #D4B99A; color: #1E191A; font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: .3rem .65rem; border-radius: 999px; }
 .ol-soon-f { flex: 1 1 280px; max-width: 420px; min-width: 0; }
 .ol-soon .ol-wait .ol-btn { flex: none; }
 .ol-soon .ol-wait { padding-top: 0; }
-.ol-soon .ol-wait input { background: #FBF8F3; border-color: transparent; }
-.ol-soon .ol-wait .ol-btn { background: #FBF8F3; color: #5A2441; }
-.ol-soon .ol-msg { color: #FBF8F3; }
+.ol-soon .ol-wait input { background: #1E191A; border-color: transparent; }
+.ol-soon .ol-wait .ol-btn { background: #D4B99A; color: #1E191A; }
+.ol-soon .ol-msg { color: #F6F0E7; }
 @media (max-width: 900px) {
   .ol-wide { grid-template-columns: 1fr; }
   .ol-wide .ol-card-img { min-height: 0; aspect-ratio: 4/5; max-height: 520px; }
   .ol-wide-b { padding: 1.6rem 1.4rem; }
   .ol-facts { grid-template-columns: 1fr 1fr; }
   .ol-facts li:nth-child(3) { padding-left: 0; border-left: 0; }
-  .ol-facts li:nth-child(n+3) { border-top: 1px solid #F0E3EA; }
+  .ol-facts li:nth-child(n+3) { border-top: 1px solid rgba(212,185,154,.22); }
 }
 @media (max-width: 900px) {
   .ol-courses, .ol-steps { grid-template-columns: 1fr; }
@@ -2241,7 +2328,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 <body>
 <nav class="nav" id="nav">
   <a href="index.html" class="nav-logo">
-    <img src="images/logo-plum.png" alt="Cadance Company">
+    <img src="images/logo-light.png" alt="Cadance Company">
   </a>
   <ul class="nav-links" id="navLinks">
     <li><a href="about.html" data-i18n="nav.about">About</a></li>
@@ -2342,7 +2429,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 
 <section class="ol-sec alt">
   <div class="ol-in sp-bio">
-    <img src="images/judith-bio.jpg" alt="Judith Marie Petri" loading="lazy">
+    <img src="images/judith-portrait.jpg" alt="Judith Marie Petri" loading="lazy">
     <div>
       <p class="lbl" data-i18n="sp.blbl">Your teacher</p>
       <h2 class="ol-h2" data-i18n="sp.bhdg">Judith Marie Petri</h2>
@@ -2435,6 +2522,7 @@ async function handleSubmit(e) {
   const ok = document.getElementById('formSuccess'), err = document.getElementById('formError');
   ok.style.display = 'none'; err.hidden = true;
   const data = Object.fromEntries(new FormData(form).entries());
+  data.newsletter = !!(form.newsletter && form.newsletter.checked);
   data.lang = document.documentElement.lang === 'es' ? 'es' : 'en';
   const label = btn.innerHTML; btn.disabled = true; btn.innerHTML = '…';
   try {
@@ -2578,7 +2666,7 @@ const LANG_T = {
     'cls3.desc':'The foundations of Salsa On2 — steps, coordination, turns, arm styling and body movement. The perfect start for beginners and for dancers moving from On1 to On2.',
     'cls5.name':'Shines &amp; Partnerwork',
     'cls5.tag':'With Judith &amp; Jorge · Tuesdays',
-    'cls5.desc':'Level 2 at 20:30 to consolidate your foundations, and Level 3 at 21:30 for more technique and speed.',
+    'cls5.desc':'Shines Level 2 at 20:30 and Partnerwork Level 2 at 21:30.',
     'cls6.name':'Partnerwork &amp; Shines',
     'cls6.tag':'Salsa On2 · Wednesdays',
     'cls.new':'New 2027',
@@ -2592,10 +2680,10 @@ const LANG_T = {
     'cl.tbc':'Time TBC',
     'cl.bm.desc':'Salsa On2 · All levels · Torrent de l\'Olla 55, Gràcia',
     'cl.pe.desc':'Salsa On2 · Intermediate · Torrent de l\'Olla 55, Gràcia',
-    'cl.jj2':'Level 2 · Shines &amp; Partnerwork',
-    'cl.jj2.desc':'With Judith &amp; Jorge · Intermediate · Torrent de l\'Olla 55, Gràcia',
-    'cl.jj3':'Level 3 · Shines &amp; Partnerwork',
-    'cl.jj3.desc':'With Judith &amp; Jorge · Advanced · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj2':'Shines · Level 2',
+    'cl.jj2.desc':'With Judith &amp; Jorge · Level 2 · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj3':'Partnerwork · Level 2',
+    'cl.jj3.desc':'With Judith &amp; Jorge · Level 2 · Torrent de l\'Olla 55, Gràcia',
     'cl.team':'JJ Performance Team',
     'cl.team.desc':'Choreographies for shows &amp; festivals · Torrent de l\'Olla 55, Gràcia',
     'cl.wed.name':'Partnerwork &amp; Shines',
@@ -2622,8 +2710,8 @@ const LANG_T = {
     'faq.a5':'Message us on WhatsApp at <a href="https://wa.me/18013884572" style="color:var(--accent);text-decoration:none">+1 801 388 4572</a> and tell us which class you’re interested in. Judith confirms your spot and adds you to the class WhatsApp group.',
     'faq.a6':'Yes. Every class is designed so you can join at any point — Judith structures each session to be accessible whether it\'s your first class or your twentieth. Just message to reserve, or come to a single drop-in class first.',
     'cont.loc':'Gràcia, Barcelona<br><span style="font-size:var(--sz-sm);font-weight:300;color:var(--ink-muted)">Mon – Wed: Torrent de l\'Olla 55<br>Thu: Ferran Puig 28</span>',
-    'opt.jj2':'Level 2 · Judith &amp; Jorge (Tue 20:30)',
-    'opt.jj3':'Level 3 · Judith &amp; Jorge (Tue 21:30)',
+    'opt.jj2':'Shines Level 2 · Judith &amp; Jorge (Tue 20:30)',
+    'opt.jj3':'Partnerwork Level 2 · Judith &amp; Jorge (Tue 21:30)',
     'opt.team':'JJ Performance Team (Tue 22:30)',
     'opt.wedc':'Partnerwork &amp; Shines (Wed, new)',
     'opt.fund':'Fundamentals (Thu 19:30)',
@@ -2631,8 +2719,8 @@ const LANG_T = {
     'wk.tue':'Tuesday',
     'wk.wed':'Wednesday',
     'wk.thu':'Thursday',
-    'wk.jj2':'Level 2',
-    'wk.jj3':'Level 3',
+    'wk.jj2':'Shines',
+    'wk.jj3':'Partnerwork',
     'wk.jj':'Shines &amp; Partnerwork · Judith &amp; Jorge',
     'lv.all':'All levels · beginners welcome',
     'lv.int':'Intermediate',
@@ -2665,7 +2753,7 @@ const LANG_T = {
     'jj.sub':'JJ is Jorge and Judith\'s own Salsa On2 program, run together on Tuesdays. It\'s separate from Cadance classes.',
     'jj.cta':'Ask about JJ on WhatsApp →',
     'sched.sub':'Monday to Thursday — in person in Gràcia, Barcelona.',
-    'wk.key':'All classes last 1 hour · <i>Navy</i> = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp',
+    'wk.key':'All classes last 1 hour · <i>Burgundy</i> = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp',
     'wk.jjwith':'Judith &amp; Jorge',
     'md.note2':'Classes are paid by the month, and each month covers four classes of each day. Pick a month to see its class dates:',
     'cal.cad':'Cadance class',
@@ -2699,9 +2787,9 @@ const LANG_T = {
     'bk.btn':'Request a booking →','bk.ok':'Thank you! Judith will get back to you within 48 hours.','bk.err':'That didn\'t send. Please email cadancedanceco@gmail.com.','bk.mail':'Or email',
     'cljj.name':'Shines &amp; Partnerwork',
     'cljj.tag':'JJ · Tuesdays · Judith &amp; Jorge',
-    'cljj.desc':'Judith &amp; Jorge\'s own program, separate from Cadance. Level 2 (intermediate) at 20:30 and Level 3 (advanced) at 21:30.',
-    'cljj.l2':'Level 2 · Intermediate',
-    'cljj.l3':'Level 3 · Advanced',
+    'cljj.desc':'Judith &amp; Jorge\'s own program, separate from Cadance. Shines Level 2 at 20:30 and Partnerwork Level 2 at 21:30.',
+    'cljj.l2':'Shines · Level 2',
+    'cljj.l3':'Partnerwork · Level 2',
     'tl.bm.tag':'Mondays · Judith',
     'tl.all':'All levels',
     'tl.pe.tag':'Mondays · Judith',
@@ -2715,7 +2803,9 @@ const LANG_T = {
     'tl.appt':'By appointment',
     'ft.rights':'All rights reserved. Design, photos and videos may not be copied or reused without permission.',
     'nav.online':'Online',
-    'cont.walink':'↗ Open WhatsApp to book'
+    'cont.walink':'↗ Open WhatsApp to book',
+    'form.nl':'Send me Cadance news by email (class dates, workshops, events). Unsubscribe any time.',
+    'wk.jjlv':'Level 2'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2817,7 +2907,7 @@ const LANG_T = {
     'cls3.desc':'Las bases de la Salsa On2 — pasos, coordinación, giros, estilo de brazos y movimiento corporal. El comienzo perfecto para principiantes y para quien viene de On1 y quiere pasar a On2.',
     'cls5.name':'Shines &amp; Partnerwork',
     'cls5.tag':'Con Judith &amp; Jorge · Martes',
-    'cls5.desc':'Nivel 2 a las 20:30 para consolidar bases y Nivel 3 a las 21:30 con más técnica y rapidez.',
+    'cls5.desc':'Shines Nivel 2 a las 20:30 y Pareja Nivel 2 a las 21:30.',
     'cls6.name':'Pareja y Shines',
     'cls6.tag':'Salsa On2 · Miércoles',
     'cls.new':'Nueva 2027',
@@ -2832,10 +2922,10 @@ const LANG_T = {
     'cal.bm':'Body Movement',
     'cl.bm.desc':'Salsa On2 · Todos los niveles · Torrent de l\'Olla 55, Gràcia',
     'cl.pe.desc':'Salsa On2 · Intermedio · Torrent de l\'Olla 55, Gràcia',
-    'cl.jj2':'Nivel 2 · Shines &amp; Partnerwork',
-    'cl.jj2.desc':'Con Judith &amp; Jorge · Intermedio · Torrent de l\'Olla 55, Gràcia',
-    'cl.jj3':'Nivel 3 · Shines &amp; Partnerwork',
-    'cl.jj3.desc':'Con Judith &amp; Jorge · Avanzado · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj2':'Shines · Nivel 2',
+    'cl.jj2.desc':'Con Judith &amp; Jorge · Nivel 2 · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj3':'Pareja · Nivel 2',
+    'cl.jj3.desc':'Con Judith &amp; Jorge · Nivel 2 · Torrent de l\'Olla 55, Gràcia',
     'cl.team':'JJ Performance Team',
     'cl.team.desc':'Coreografías para shows y festivales · Torrent de l\'Olla 55, Gràcia',
     'cl.wed.name':'Pareja y Shines',
@@ -2863,8 +2953,8 @@ const LANG_T = {
     'faq.a5':'Escríbenos por WhatsApp al <a href="https://wa.me/18013884572" style="color:var(--accent);text-decoration:none">+1 801 388 4572</a> y dinos qué clase te interesa. Judith confirma tu plaza y te añade al grupo de WhatsApp de la clase.',
     'faq.a6':'Sí. Todas las clases están pensadas para que puedas unirte en cualquier momento — Judith estructura cada sesión para que sea accesible, sea tu primera clase o la número veinte. Escríbenos para reservar, o ven primero a una clase suelta.',
     'cont.loc':'Gràcia, Barcelona<br><span style="font-size:var(--sz-sm);font-weight:300;color:var(--ink-muted)">Lun – Mié: Torrent de l\'Olla 55<br>Jue: Ferran Puig 28</span>',
-    'opt.jj2':'Nivel 2 · Judith &amp; Jorge (Mar 20:30)',
-    'opt.jj3':'Nivel 3 · Judith &amp; Jorge (Mar 21:30)',
+    'opt.jj2':'Shines Nivel 2 · Judith &amp; Jorge (Mar 20:30)',
+    'opt.jj3':'Pareja Nivel 2 · Judith &amp; Jorge (Mar 21:30)',
     'opt.team':'JJ Performance Team (Mar 22:30)',
     'opt.wedc':'Pareja y Shines (Mié, nueva)',
     'opt.fund':'Fundamentals (Jue 19:30)',
@@ -2873,8 +2963,8 @@ const LANG_T = {
     'wk.tue':'Martes',
     'wk.wed':'Miércoles',
     'wk.thu':'Jueves',
-    'wk.jj2':'Nivel 2',
-    'wk.jj3':'Nivel 3',
+    'wk.jj2':'Shines',
+    'wk.jj3':'Pareja',
     'wk.jj':'Shines &amp; Partnerwork · Judith &amp; Jorge',
     'lv.all':'Todos los niveles · apta para principiantes',
     'lv.int':'Intermedio',
@@ -2907,7 +2997,7 @@ const LANG_T = {
     'jj.sub':'JJ es el programa de Salsa On2 de Judith y Jorge, juntos los martes. Va aparte de las clases de Cadance.',
     'jj.cta':'Pregunta por JJ en WhatsApp →',
     'sched.sub':'De lunes a jueves — presencial en Gràcia, Barcelona.',
-    'wk.key':'Todas las clases duran 1 hora · <i>Azul marino</i> = JJ con Judith y Jorge · Toca una clase para reservar por WhatsApp',
+    'wk.key':'Todas las clases duran 1 hora · <i>Burdeos</i> = JJ con Judith y Jorge · Toca una clase para reservar por WhatsApp',
     'wk.jjwith':'Judith y Jorge',
     'md.note2':'Las clases se pagan por mes, y cada mes incluye cuatro clases de cada día. Elige un mes para ver sus fechas:',
     'cal.cad':'Clase de Cadance',
@@ -2941,9 +3031,9 @@ const LANG_T = {
     'bk.btn':'Solicitar contratación →','bk.ok':'Gracias! Judith te responderá en 48 horas.','bk.err':'No se ha enviado. Escríbenos a cadancedanceco@gmail.com.','bk.mail':'O escribe a',
     'cljj.name':'Shines &amp; Partnerwork',
     'cljj.tag':'JJ · Martes · Judith y Jorge',
-    'cljj.desc':'El programa de Judith y Jorge, aparte de Cadance. Nivel 2 (intermedio) a las 20:30 y Nivel 3 (avanzado) a las 21:30.',
-    'cljj.l2':'Nivel 2 · Intermedio',
-    'cljj.l3':'Nivel 3 · Avanzado',
+    'cljj.desc':'El programa de Judith y Jorge, aparte de Cadance. Shines Nivel 2 a las 20:30 y Pareja Nivel 2 a las 21:30.',
+    'cljj.l2':'Shines · Nivel 2',
+    'cljj.l3':'Pareja · Nivel 2',
     'tl.bm.tag':'Lunes · Judith',
     'tl.all':'Todos los niveles',
     'tl.pe.tag':'Lunes · Judith',
@@ -2957,7 +3047,9 @@ const LANG_T = {
     'tl.appt':'Con cita',
     'ft.rights':'Todos los derechos reservados. Prohibida la copia o reutilización del diseño, fotos y vídeos sin permiso.',
     'nav.online':'Online',
-    'cont.walink':'↗ Abrir WhatsApp para reservar'
+    'cont.walink':'↗ Abrir WhatsApp para reservar',
+    'form.nl':'Quiero recibir novedades de Cadance por email (fechas, talleres, eventos). Puedes darte de baja cuando quieras.',
+    'wk.jjlv':'Nivel 2'
   }
 };
 

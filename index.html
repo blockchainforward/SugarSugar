@@ -2071,12 +2071,97 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 @media (max-width: 700px) { .video-showcase { height: 82svh !important; min-height: 540px !important; } .hero-grid video { object-position: 45% 30%; } }
 .nl-check { display: flex; gap: .6rem; align-items: flex-start; font-size: .9rem; line-height: 1.45; color: rgba(251,248,243,.85); margin: .2rem 0 1rem; cursor: pointer; }
 .nl-check input { width: 18px; height: 18px; margin-top: 2px; accent-color: #EBD5DF; flex-shrink: 0; }
+/* ═══ Theme v5: black + burgundy, champagne/cream ═══ */
+:root{--t-bg:#1E191A;--t-card:#292322;--t-raise:#332B2D;--t-bur:#542B35;--t-bur-d:#41212A;--t-cream:#F6F0E7;--t-champ:#D4B99A;--t-muted:#C9BEB3;--t-line:rgba(212,185,154,.22);
+--bg:#1E191A;--bg-card:#292322;--bg-raise:#332B2D;--border:rgba(212,185,154,.22);--ink:#F6F0E7;--ink-muted:#C9BEB3;--ink-dim:#8F847B;--accent:#D4B99A;--accent-h:#E2CCB2;--gold:#D4B99A;--sand:#D4B99A;--olive:#542B35}
+html body{background:var(--t-bg)!important;color:var(--t-cream)}
+html body section,html body .bk{background:var(--t-bg)!important;color:var(--t-cream)}
+html body #schedule,html body #faq{background:#231D1F!important}
+html body .about-text,html body .ig-section,html body section.lt,html body footer{background:var(--t-bur)!important}
+html body footer{background:#161213!important}
+html body h1,html body h2,html body h3,html body .hdg,html body .hdg-rule,html body .bio-name{color:var(--t-cream)!important}
+html body .lbl,html body .eyebrow,html body .sec-lbl{color:var(--t-champ)!important}
+html body p,html body .sub,html body li{color:inherit}
+html body .sub,html body .sched-note,html body .faq-a,html body .bk p{color:var(--t-muted)!important}
+html body a{color:var(--t-champ)}
+html body .sched-note a{color:var(--t-champ)!important}
+/* nav */
+html body .nav,html body .nav.stuck{background:rgba(22,18,19,.94)!important;border-bottom-color:var(--t-line)!important}
+html body .nav .nav-links a{color:var(--t-cream)!important}
+html body .nav .nav-links a::after{background:var(--t-champ)!important}
+html body .nav-toggle span{background:var(--t-cream)!important}
+html body .nav-links.open{background:#161213!important}
+html body .nav-social a,html body .nav-social svg{color:var(--t-cream)!important;fill:currentColor}
+html body .lang-switch{border-color:var(--t-champ)!important}
+html body .lang-btn{color:var(--t-cream)!important}
+html body .lang-btn.active{background:var(--t-champ)!important;color:#1E191A!important}
+/* buttons */
+html body .nav-cta,html body .btn,html body .btn-primary,html body .video-showcase-cta,html body .bk-btn,html body .ig-btn,html body button[type=submit],html body .submit-btn{background:var(--t-champ)!important;color:#1E191A!important;border-color:var(--t-champ)!important}
+html body .nav-cta:hover,html body .btn:hover,html body .video-showcase-cta:hover,html body .bk-btn:hover,html body button[type=submit]:hover{background:#E2CCB2!important}
+/* hero */
+html body .video-showcase{background:#120E0F!important}
+html body .hero-grid::after{background:linear-gradient(180deg,rgba(18,14,15,.55) 0%,rgba(18,14,15,.45) 45%,rgba(18,14,15,.8) 100%)!important}
+html body .video-showcase-title{color:var(--t-cream)!important}
+/* class cards */
+html body .class-card::before,html body .card-jjt::before{background:linear-gradient(to top,rgba(20,15,16,.94) 0%,rgba(20,15,16,.8) 40%,rgba(20,15,16,.35) 58%,rgba(20,15,16,0) 72%)!important}
+html body .class-cta,html body .card-jjt .class-cta{background:rgba(84,43,53,.7)!important;border-color:var(--t-champ)!important;color:var(--t-cream)!important}
+html body .class-cta:hover{background:var(--t-bur)!important}
+html body .class-card .jj-classes span,html body .card-jjt .jj-classes span{color:var(--t-champ)!important}
+html body .class-tag{color:var(--t-champ)!important}
+html body .jj-flag{background:var(--t-bur)!important;color:var(--t-cream)!important}
+/* weekly schedule */
+html body .wk-day{background:var(--t-card)!important;border-color:var(--t-line)!important}
+html body .wk-day .wk-head,html body .wk-day .wk-loc,html body .wk-day:not(.wk-jj) .wk-head,html body .wk-day:not(.wk-jj) .wk-loc{background:var(--t-bur)!important;color:var(--t-cream)!important}
+html body .wk-jj .wk-head,html body .wk-jj .wk-loc{background:var(--t-bur-d)!important}
+html body .wk-class,html body .wk-jj .wk-class{background:var(--t-raise)!important;border-color:var(--t-line)!important;color:var(--t-cream)!important}
+html body .wk-name{color:var(--t-cream)!important}
+html body .wk-sub,html body .wk-level,html body .wk-teach{color:var(--t-muted)!important}
+html body .wk-time{color:var(--t-champ)!important}
+html body .wk-tag,html body .class-new{background:var(--t-champ)!important;color:#1E191A!important}
+/* calendar */
+html body .cal-tab{background:var(--t-card)!important;color:var(--t-cream)!important;border-color:var(--t-line)!important}
+html body .cal-tab[aria-selected="true"]{background:var(--t-champ)!important;color:#1E191A!important;border-color:var(--t-champ)!important}
+html body .cal-month,html body .month-dates,html body .month-dates .jj-md{background:var(--t-card)!important;border-color:var(--t-line)!important;color:var(--t-cream)!important}
+html body .cal-d{color:var(--t-muted)}
+html body .cal-d.on{background:var(--t-champ)!important;color:#1E191A!important}
+html body .cal-d.on.jj,html body .cal-dot.jj{background:var(--t-bur)!important;color:var(--t-cream)!important}
+html body .cal-dot{background:var(--t-champ)!important}
+/* bio */
+html body #about .about-text *{color:var(--t-cream)}
+/* booking */
+html body .bk-form{background:var(--t-card)!important;border-color:var(--t-line)!important}
+html body .bk-form input,html body .bk-form select,html body .bk-form textarea{background:#1E191A!important;color:var(--t-cream)!important;border-color:var(--t-line)!important}
+html body .bk-facts span{background:var(--t-raise)!important;color:var(--t-champ)!important}
+html body .bk-badge{background:rgba(30,25,26,.9)!important;color:var(--t-champ)!important}
+html body .bk-media{background:#120E0F!important}
+html body .bk-list b,html body .bk li b{color:var(--t-cream)!important}
+/* instagram */
+html body .ig-profile,html body .ig-card{background:var(--t-card)!important;color:var(--t-cream)!important;border-color:var(--t-line)!important}
+/* faq */
+html body .faq-item,html body details{border-color:var(--t-line)!important;background:transparent!important}
+html body .faq-q,html body summary{color:var(--t-cream)!important}
+/* contact form */
+html body section.lt input,html body section.lt select,html body section.lt textarea{background:rgba(30,25,26,.55)!important;color:var(--t-cream)!important;border-color:rgba(246,240,231,.25)!important}
+html body .nl-check input{accent-color:var(--t-champ)}
+
+html body .wk-class .wk-name,html body .wk-class.beg .wk-name,html body .wk-jj .wk-class .wk-name{color:var(--t-cream)!important}
+html body .wk-class .wk-time,html body .wk-jj .wk-class .wk-time{color:var(--t-champ)!important}
+html body .wk-key,html body .wk-key i{color:var(--t-muted)!important}
+html body .wk-key i{color:var(--t-champ)!important}
+html body .cal-mname{color:var(--t-cream)!important}
+html body .bk span,html body .bk-list span{color:var(--t-muted)!important}
+html body .bk a:not(.bk-btn),html body section.lt a,html body .cinfo a{color:var(--t-champ)!important}
+html body .ig-profile span,html body .ig-profile small{color:var(--t-muted)!important}
+html body .faq-plus,html body #faq .faq-plus{color:var(--t-champ)!important}
+html body footer .footer-logo img{opacity:.9}
+html body #faq a,html body .faq-a a{color:var(--t-champ)!important}
+html body .nav .nav-logo img,html body .nav-logo img{filter:none!important}
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
 <nav class="nav" id="nav">
   <a href="#top" class="nav-logo">
-    <img src="images/logo-plum.png" alt="Cadance Company">
+    <img src="images/logo-light.png" alt="Cadance Company">
   </a>
   <ul class="nav-links" id="navLinks">
     <li><a href="about.html" data-i18n="nav.about">About</a></li>
@@ -2111,7 +2196,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 <!-- ═══ VIDEO SHOWCASE / HERO ═══ -->
 <div class="video-showcase" id="top">
   <div class="hero-grid" aria-hidden="true">
-    <video autoplay muted loop playsinline preload="auto" poster="images/hero-class.jpg"><source src="videos/hero-class-sm.mp4" type="video/mp4" media="(max-width: 700px)"><source src="videos/hero-class.mp4" type="video/mp4"></video>
+    <video autoplay muted loop playsinline preload="auto" poster="images/hero-class-v4.jpg"><source src="videos/hero-class-sm-v4.mp4" type="video/mp4" media="(max-width: 700px)"><source src="videos/hero-class-v4.mp4" type="video/mp4"></video>
   </div>
   <div class="video-showcase-overlay">
     <h2 class="video-showcase-title" data-i18n="hero.title">Salsa Classes in Barcelona<br>with Judith Marie.</h2>
@@ -2128,7 +2213,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
     <p class="sub"><span data-i18n="cls.sub">Salsa On2 classes Monday to Thursday — in person in Gràcia, Barcelona. Start with one, add more as you grow.</span></p>
     <div class="classes-grid">
       <div class="class-card card-body-mv">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-body-movement.jpg" aria-hidden="true"><source src="videos/class-body-movement-v3.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-body-movement-v4.jpg" aria-hidden="true"><source src="videos/class-body-movement-v4.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls1.name">Body Movement</div>
           <span class="class-tag" data-i18n="tl.bm.tag">Mondays · Judith</span>
@@ -2139,7 +2224,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
         </div>
       </div>
       <div class="class-card card-pasos">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-fundamentals.jpg" aria-hidden="true"><source src="videos/class-fundamentals-v3.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-fundamentals-v4.jpg" aria-hidden="true"><source src="videos/class-fundamentals-v4.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls2.name">Pasos &amp; Estilo</div>
           <span class="class-tag" data-i18n="tl.pe.tag">Mondays · Judith</span>
@@ -2150,19 +2235,19 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
         </div>
       </div>
       <div class="class-card card-jjt">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-jj.jpg" aria-hidden="true"><source src="videos/class-jj-v3.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-jj-v4.jpg" aria-hidden="true"><source src="videos/class-jj-v4.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cljj.name">Shines &amp; Partnerwork</div>
           <span class="class-tag" data-i18n="cljj.tag">JJ · Tuesdays · Judith &amp; Jorge</span>
           <ul class="jj-classes">
-            <li><b data-i18n="cljj.l2">Level 2 · Intermediate</b><span>20:30 – 21:30</span></li>
-            <li><b data-i18n="cljj.l3">Level 3 · Advanced</b><span>21:30 – 22:30</span></li>
+            <li><b data-i18n="cljj.l2">Shines · Level 2</b><span>20:30 – 21:30</span></li>
+            <li><b data-i18n="cljj.l3">Partnerwork · Level 2</b><span>21:30 – 22:30</span></li>
           </ul>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
       </div>
       <div class="class-card card-wed">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-beginners.jpg" aria-hidden="true"><source src="videos/class-beginners-v3.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-beginners-v4.jpg" aria-hidden="true"><source src="videos/class-beginners-v4.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls6.name">Salsa On2 Beginners</div>
           <span class="class-tag" data-i18n="tl.wed.tag">Wednesdays · Judith &amp; Brian</span>
@@ -2173,7 +2258,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
         </div>
       </div>
       <div class="class-card card-fund">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-pasos-estilo.jpg" aria-hidden="true"><source src="videos/class-pasos-estilo-v3.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-pasos-estilo-v4.jpg" aria-hidden="true"><source src="videos/class-pasos-estilo-v4.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls3.name">Fundamentals</div>
           <span class="class-tag" data-i18n="tl.fund.tag">Thursdays · Judith</span>
@@ -2184,7 +2269,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
         </div>
       </div>
       <div class="class-card card-private">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-private.jpg" aria-hidden="true"><source src="videos/class-private-v3.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-private-v4.jpg" aria-hidden="true"><source src="videos/class-private-v4.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls4.name">Private Lessons</div>
           <span class="class-tag" data-i18n="tl.priv.tag">One-on-one · Judith</span>
@@ -2230,14 +2315,14 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
         <div class="wk-loc"><span class="wk-teach" data-i18n="wk.withjj">Judith &amp; Jorge</span>Torrent de l'Olla 55</div>
         <div class="wk-body">
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class">
-            <span class="wk-name" data-i18n="wk.jj2">Level 2</span><span class="wk-sub" data-i18n="cls5.name">Shines &amp; Partnerwork</span>
+            <span class="wk-name" data-i18n="wk.jj2">Shines</span><span class="wk-sub" data-i18n="wk.jjlv">Level 2</span>
             <span class="wk-time">20:30 – 21:30</span>
             <span class="wk-level" data-i18n="lv.int2">Intermediate</span>
           </a>
           <a href="https://wa.me/18013884572" target="_blank" rel="noopener" class="wk-class">
-            <span class="wk-name" data-i18n="wk.jj3">Level 3</span><span class="wk-sub" data-i18n="cls5.name">Shines &amp; Partnerwork</span>
+            <span class="wk-name" data-i18n="wk.jj3">Partnerwork</span><span class="wk-sub" data-i18n="wk.jjlv">Level 2</span>
             <span class="wk-time">21:30 – 22:30</span>
-            <span class="wk-level" data-i18n="lv.adv">Advanced</span>
+            <span class="wk-level" data-i18n="lv.int2">Intermediate</span>
           </a>
         </div>
       </div>
@@ -2264,7 +2349,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
         </div>
       </div>
     </div>
-    <p class="wk-key" data-i18n="wk.key">All classes last 1 hour · <i>Navy</i> = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp</p>
+    <p class="wk-key" data-i18n="wk.key">All classes last 1 hour · <i>Burgundy</i> = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp</p>
     <div class="month-dates">
       <p class="lbl" data-i18n="md.lbl">Monthly dates · Jan – Mar 2027</p>
       <p class="md-note" data-i18n="md.note2">Classes are paid by the month, and each month covers four classes of each day. Pick a month to see its class dates:</p>
@@ -2282,7 +2367,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 <section id="about" style="padding:1rem 0 4rem 0;">
   <div class="about-grid">
     <div class="about-photo">
-        <img src="images/judith-bio.jpg" alt="Judith Marie — Cadance Company dance instructor">
+        <img src="images/judith-portrait.jpg" alt="Judith Marie — Cadance Company dance instructor">
       </div>
       <div>
     <div class="about-text">
@@ -2313,7 +2398,7 @@ img, video { -webkit-user-drag: none; user-select: none; -webkit-touch-callout: 
 <section id="booking" class="bk">
   <div class="bk-wrap">
     <div class="bk-media">
-      <video class="card-vid" muted loop playsinline preload="none" poster="images/booking-show.jpg" aria-hidden="true"><source src="videos/booking-show.mp4" type="video/mp4"></video>
+      <video class="card-vid" muted loop playsinline preload="none" poster="images/booking-show-v4.jpg" aria-hidden="true"><source src="videos/booking-show-v4.mp4" type="video/mp4"></video>
       <span class="bk-badge" data-i18n="bk.badge">World Vice Champion · Salsa On2 2024</span>
     </div>
     <div class="bk-body">
@@ -2458,7 +2543,7 @@ const LANG_T = {
     'cls3.desc':'The foundations of Salsa On2 — steps, coordination, turns, arm styling and body movement. The perfect start for beginners and for dancers moving from On1 to On2.',
     'cls5.name':'Shines &amp; Partnerwork',
     'cls5.tag':'With Judith &amp; Jorge · Tuesdays',
-    'cls5.desc':'Level 2 at 20:30 to consolidate your foundations, and Level 3 at 21:30 for more technique and speed.',
+    'cls5.desc':'Shines Level 2 at 20:30 and Partnerwork Level 2 at 21:30.',
     'cls6.name':'Partnerwork &amp; Shines',
     'cls6.tag':'Salsa On2 · Wednesdays',
     'cls.new':'New 2027',
@@ -2472,10 +2557,10 @@ const LANG_T = {
     'cl.tbc':'Time TBC',
     'cl.bm.desc':'Salsa On2 · All levels · Torrent de l\'Olla 55, Gràcia',
     'cl.pe.desc':'Salsa On2 · Intermediate · Torrent de l\'Olla 55, Gràcia',
-    'cl.jj2':'Level 2 · Shines &amp; Partnerwork',
-    'cl.jj2.desc':'With Judith &amp; Jorge · Intermediate · Torrent de l\'Olla 55, Gràcia',
-    'cl.jj3':'Level 3 · Shines &amp; Partnerwork',
-    'cl.jj3.desc':'With Judith &amp; Jorge · Advanced · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj2':'Shines · Level 2',
+    'cl.jj2.desc':'With Judith &amp; Jorge · Level 2 · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj3':'Partnerwork · Level 2',
+    'cl.jj3.desc':'With Judith &amp; Jorge · Level 2 · Torrent de l\'Olla 55, Gràcia',
     'cl.team':'JJ Performance Team',
     'cl.team.desc':'Choreographies for shows &amp; festivals · Torrent de l\'Olla 55, Gràcia',
     'cl.wed.name':'Partnerwork &amp; Shines',
@@ -2502,8 +2587,8 @@ const LANG_T = {
     'faq.a5':'Message us on WhatsApp at <a href="https://wa.me/18013884572" style="color:var(--accent);text-decoration:none">+1 801 388 4572</a> and tell us which class you’re interested in. Judith confirms your spot and adds you to the class WhatsApp group.',
     'faq.a6':'Yes. Every class is designed so you can join at any point — Judith structures each session to be accessible whether it\'s your first class or your twentieth. Just message to reserve, or come to a single drop-in class first.',
     'cont.loc':'Gràcia, Barcelona<br><span style="font-size:var(--sz-sm);font-weight:300;color:var(--ink-muted)">Mon – Wed: Torrent de l\'Olla 55<br>Thu: Ferran Puig 28</span>',
-    'opt.jj2':'Level 2 · Judith &amp; Jorge (Tue 20:30)',
-    'opt.jj3':'Level 3 · Judith &amp; Jorge (Tue 21:30)',
+    'opt.jj2':'Shines Level 2 · Judith &amp; Jorge (Tue 20:30)',
+    'opt.jj3':'Partnerwork Level 2 · Judith &amp; Jorge (Tue 21:30)',
     'opt.team':'JJ Performance Team (Tue 22:30)',
     'opt.wedc':'Partnerwork &amp; Shines (Wed, new)',
     'opt.fund':'Fundamentals (Thu 19:30)',
@@ -2511,8 +2596,8 @@ const LANG_T = {
     'wk.tue':'Tuesday',
     'wk.wed':'Wednesday',
     'wk.thu':'Thursday',
-    'wk.jj2':'Level 2',
-    'wk.jj3':'Level 3',
+    'wk.jj2':'Shines',
+    'wk.jj3':'Partnerwork',
     'wk.jj':'Shines &amp; Partnerwork · Judith &amp; Jorge',
     'lv.all':'All levels · beginners welcome',
     'lv.int':'Intermediate',
@@ -2545,7 +2630,7 @@ const LANG_T = {
     'jj.sub':'JJ is Jorge and Judith\'s own Salsa On2 program, run together on Tuesdays. It\'s separate from Cadance classes.',
     'jj.cta':'Ask about JJ on WhatsApp →',
     'sched.sub':'Monday to Thursday — in person in Gràcia, Barcelona.',
-    'wk.key':'All classes last 1 hour · <i>Navy</i> = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp',
+    'wk.key':'All classes last 1 hour · <i>Burgundy</i> = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp',
     'wk.jjwith':'Judith &amp; Jorge',
     'md.note2':'Classes are paid by the month, and each month covers four classes of each day. Pick a month to see its class dates:',
     'cal.cad':'Cadance class',
@@ -2579,9 +2664,9 @@ const LANG_T = {
     'bk.btn':'Request a booking →','bk.ok':'Thank you! Judith will get back to you within 48 hours.','bk.err':'That didn\'t send. Please email cadancedanceco@gmail.com.','bk.mail':'Or email',
     'cljj.name':'Shines &amp; Partnerwork',
     'cljj.tag':'JJ · Tuesdays · Judith &amp; Jorge',
-    'cljj.desc':'Judith &amp; Jorge\'s own program, separate from Cadance. Level 2 (intermediate) at 20:30 and Level 3 (advanced) at 21:30.',
-    'cljj.l2':'Level 2 · Intermediate',
-    'cljj.l3':'Level 3 · Advanced',
+    'cljj.desc':'Judith &amp; Jorge\'s own program, separate from Cadance. Shines Level 2 at 20:30 and Partnerwork Level 2 at 21:30.',
+    'cljj.l2':'Shines · Level 2',
+    'cljj.l3':'Partnerwork · Level 2',
     'tl.bm.tag':'Mondays · Judith',
     'tl.all':'All levels',
     'tl.pe.tag':'Mondays · Judith',
@@ -2596,7 +2681,8 @@ const LANG_T = {
     'ft.rights':'All rights reserved. Design, photos and videos may not be copied or reused without permission.',
     'nav.online':'Online',
     'cont.walink':'↗ Open WhatsApp to book',
-    'form.nl':'Send me Cadance news by email (class dates, workshops, events). Unsubscribe any time.'
+    'form.nl':'Send me Cadance news by email (class dates, workshops, events). Unsubscribe any time.',
+    'wk.jjlv':'Level 2'
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2698,7 +2784,7 @@ const LANG_T = {
     'cls3.desc':'Las bases de la Salsa On2 — pasos, coordinación, giros, estilo de brazos y movimiento corporal. El comienzo perfecto para principiantes y para quien viene de On1 y quiere pasar a On2.',
     'cls5.name':'Shines &amp; Partnerwork',
     'cls5.tag':'Con Judith &amp; Jorge · Martes',
-    'cls5.desc':'Nivel 2 a las 20:30 para consolidar bases y Nivel 3 a las 21:30 con más técnica y rapidez.',
+    'cls5.desc':'Shines Nivel 2 a las 20:30 y Pareja Nivel 2 a las 21:30.',
     'cls6.name':'Pareja y Shines',
     'cls6.tag':'Salsa On2 · Miércoles',
     'cls.new':'Nueva 2027',
@@ -2713,10 +2799,10 @@ const LANG_T = {
     'cal.bm':'Body Movement',
     'cl.bm.desc':'Salsa On2 · Todos los niveles · Torrent de l\'Olla 55, Gràcia',
     'cl.pe.desc':'Salsa On2 · Intermedio · Torrent de l\'Olla 55, Gràcia',
-    'cl.jj2':'Nivel 2 · Shines &amp; Partnerwork',
-    'cl.jj2.desc':'Con Judith &amp; Jorge · Intermedio · Torrent de l\'Olla 55, Gràcia',
-    'cl.jj3':'Nivel 3 · Shines &amp; Partnerwork',
-    'cl.jj3.desc':'Con Judith &amp; Jorge · Avanzado · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj2':'Shines · Nivel 2',
+    'cl.jj2.desc':'Con Judith &amp; Jorge · Nivel 2 · Torrent de l\'Olla 55, Gràcia',
+    'cl.jj3':'Pareja · Nivel 2',
+    'cl.jj3.desc':'Con Judith &amp; Jorge · Nivel 2 · Torrent de l\'Olla 55, Gràcia',
     'cl.team':'JJ Performance Team',
     'cl.team.desc':'Coreografías para shows y festivales · Torrent de l\'Olla 55, Gràcia',
     'cl.wed.name':'Pareja y Shines',
@@ -2744,8 +2830,8 @@ const LANG_T = {
     'faq.a5':'Escríbenos por WhatsApp al <a href="https://wa.me/18013884572" style="color:var(--accent);text-decoration:none">+1 801 388 4572</a> y dinos qué clase te interesa. Judith confirma tu plaza y te añade al grupo de WhatsApp de la clase.',
     'faq.a6':'Sí. Todas las clases están pensadas para que puedas unirte en cualquier momento — Judith estructura cada sesión para que sea accesible, sea tu primera clase o la número veinte. Escríbenos para reservar, o ven primero a una clase suelta.',
     'cont.loc':'Gràcia, Barcelona<br><span style="font-size:var(--sz-sm);font-weight:300;color:var(--ink-muted)">Lun – Mié: Torrent de l\'Olla 55<br>Jue: Ferran Puig 28</span>',
-    'opt.jj2':'Nivel 2 · Judith &amp; Jorge (Mar 20:30)',
-    'opt.jj3':'Nivel 3 · Judith &amp; Jorge (Mar 21:30)',
+    'opt.jj2':'Shines Nivel 2 · Judith &amp; Jorge (Mar 20:30)',
+    'opt.jj3':'Pareja Nivel 2 · Judith &amp; Jorge (Mar 21:30)',
     'opt.team':'JJ Performance Team (Mar 22:30)',
     'opt.wedc':'Pareja y Shines (Mié, nueva)',
     'opt.fund':'Fundamentals (Jue 19:30)',
@@ -2754,8 +2840,8 @@ const LANG_T = {
     'wk.tue':'Martes',
     'wk.wed':'Miércoles',
     'wk.thu':'Jueves',
-    'wk.jj2':'Nivel 2',
-    'wk.jj3':'Nivel 3',
+    'wk.jj2':'Shines',
+    'wk.jj3':'Pareja',
     'wk.jj':'Shines &amp; Partnerwork · Judith &amp; Jorge',
     'lv.all':'Todos los niveles · apta para principiantes',
     'lv.int':'Intermedio',
@@ -2788,7 +2874,7 @@ const LANG_T = {
     'jj.sub':'JJ es el programa de Salsa On2 de Judith y Jorge, juntos los martes. Va aparte de las clases de Cadance.',
     'jj.cta':'Pregunta por JJ en WhatsApp →',
     'sched.sub':'De lunes a jueves — presencial en Gràcia, Barcelona.',
-    'wk.key':'Todas las clases duran 1 hora · <i>Azul marino</i> = JJ con Judith y Jorge · Toca una clase para reservar por WhatsApp',
+    'wk.key':'Todas las clases duran 1 hora · <i>Burdeos</i> = JJ con Judith y Jorge · Toca una clase para reservar por WhatsApp',
     'wk.jjwith':'Judith y Jorge',
     'md.note2':'Las clases se pagan por mes, y cada mes incluye cuatro clases de cada día. Elige un mes para ver sus fechas:',
     'cal.cad':'Clase de Cadance',
@@ -2822,9 +2908,9 @@ const LANG_T = {
     'bk.btn':'Solicitar contratación →','bk.ok':'Gracias! Judith te responderá en 48 horas.','bk.err':'No se ha enviado. Escríbenos a cadancedanceco@gmail.com.','bk.mail':'O escribe a',
     'cljj.name':'Shines &amp; Partnerwork',
     'cljj.tag':'JJ · Martes · Judith y Jorge',
-    'cljj.desc':'El programa de Judith y Jorge, aparte de Cadance. Nivel 2 (intermedio) a las 20:30 y Nivel 3 (avanzado) a las 21:30.',
-    'cljj.l2':'Nivel 2 · Intermedio',
-    'cljj.l3':'Nivel 3 · Avanzado',
+    'cljj.desc':'El programa de Judith y Jorge, aparte de Cadance. Shines Nivel 2 a las 20:30 y Pareja Nivel 2 a las 21:30.',
+    'cljj.l2':'Shines · Nivel 2',
+    'cljj.l3':'Pareja · Nivel 2',
     'tl.bm.tag':'Lunes · Judith',
     'tl.all':'Todos los niveles',
     'tl.pe.tag':'Lunes · Judith',
@@ -2839,7 +2925,8 @@ const LANG_T = {
     'ft.rights':'Todos los derechos reservados. Prohibida la copia o reutilización del diseño, fotos y vídeos sin permiso.',
     'nav.online':'Online',
     'cont.walink':'↗ Abrir WhatsApp para reservar',
-    'form.nl':'Quiero recibir novedades de Cadance por email (fechas, talleres, eventos). Puedes darte de baja cuando quieras.'
+    'form.nl':'Quiero recibir novedades de Cadance por email (fechas, talleres, eventos). Puedes darte de baja cuando quieras.',
+    'wk.jjlv':'Nivel 2'
   }
 };
 
@@ -2979,8 +3066,8 @@ function setLang(lang) {
             <option data-i18n="opt.fund">Fundamentals (Thu 19:30)</option>
             <option data-i18n="opt.all">All Cadance classes</option>
             <optgroup label="JJ · Judith &amp; Jorge">
-              <option data-i18n="opt.jj2">Level 2 · Judith &amp; Jorge (Tue 20:30)</option>
-              <option data-i18n="opt.jj3">Level 3 · Judith &amp; Jorge (Tue 21:30)</option>
+              <option data-i18n="opt.jj2">Shines Level 2 · Judith &amp; Jorge (Tue 20:30)</option>
+              <option data-i18n="opt.jj3">Partnerwork Level 2 · Judith &amp; Jorge (Tue 21:30)</option>
             </optgroup>
             <option data-i18n="opt.priv">Private Lessons</option>
             <option data-i18n="opt.book">Workshop / festival booking</option>
