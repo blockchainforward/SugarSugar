@@ -2158,6 +2158,11 @@ html body .ol-hero .lbl,html body .sp-hero .lbl,html body .ol-live .lbl,html bod
 html body .ol-live p,html body .ol-hero p,html body .sp-hero p{color:rgba(246,240,231,.88)}
 html body section.ol-live{background:var(--t-bur-h)!important}html body section.ol-hero,html body section.sp-hero{background:var(--t-bur)!important}
 html body footer .footer-logo img{filter:brightness(0) invert(1)!important;opacity:.85}
+/* Bio photo: show the whole picture */
+html body .about-photo{min-height:0!important;background:var(--t-bur);display:flex;align-items:center}
+html body .about-grid>div:not(.about-photo){background:var(--t-bur);display:flex}html body .about-grid>div:not(.about-photo)>.about-text{flex:1}
+html body .about-photo img{position:static!important;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:2/3;object-fit:cover;object-position:center top}
+html body .about-grid{align-items:stretch;min-height:0!important}
 
 /* ═══ Online pages ═══ */
 .ol-hero { background: #542B35; color: #F6F0E7; padding: calc(var(--nav-h,96px) + 4.5rem) 1.5rem 4.5rem; text-align: center; }
@@ -2431,7 +2436,7 @@ html body footer .footer-logo img{filter:brightness(0) invert(1)!important;opaci
 
 <section class="ol-sec alt">
   <div class="ol-in sp-bio">
-    <img src="images/judith-portrait.jpg" alt="Judith Marie Petri" loading="lazy">
+    <img src="images/judith-portrait-full.jpg" alt="Judith Marie Petri" loading="lazy">
     <div>
       <p class="lbl" data-i18n="sp.blbl">Your teacher</p>
       <h2 class="ol-h2" data-i18n="sp.bhdg">Judith Marie Petri</h2>

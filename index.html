@@ -2158,6 +2158,11 @@ html body .ol-hero .lbl,html body .sp-hero .lbl,html body .ol-live .lbl,html bod
 html body .ol-live p,html body .ol-hero p,html body .sp-hero p{color:rgba(246,240,231,.88)}
 html body section.ol-live{background:var(--t-bur-h)!important}html body section.ol-hero,html body section.sp-hero{background:var(--t-bur)!important}
 html body footer .footer-logo img{filter:brightness(0) invert(1)!important;opacity:.85}
+/* Bio photo: show the whole picture */
+html body .about-photo{min-height:0!important;background:var(--t-bur);display:flex;align-items:center}
+html body .about-grid>div:not(.about-photo){background:var(--t-bur);display:flex}html body .about-grid>div:not(.about-photo)>.about-text{flex:1}
+html body .about-photo img{position:static!important;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:2/3;object-fit:cover;object-position:center top}
+html body .about-grid{align-items:stretch;min-height:0!important}
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2369,7 +2374,7 @@ html body footer .footer-logo img{filter:brightness(0) invert(1)!important;opaci
 <section id="about" style="padding:1rem 0 4rem 0;">
   <div class="about-grid">
     <div class="about-photo">
-        <img src="images/judith-portrait.jpg" alt="Judith Marie — Cadance Company dance instructor">
+        <img src="images/judith-portrait-full.jpg" alt="Judith Marie — Cadance Company dance instructor">
       </div>
       <div>
     <div class="about-text">
