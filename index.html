@@ -2163,6 +2163,19 @@ html body .about-photo{min-height:0!important;background:var(--t-bur);display:fl
 html body .about-grid>div:not(.about-photo){background:var(--t-bur);display:flex}html body .about-grid>div:not(.about-photo)>.about-text{flex:1}
 html body .about-photo img{position:static!important;inset:auto!important;width:100%!important;height:auto!important;aspect-ratio:2/3;object-fit:cover;object-position:center top}
 html body .about-grid{align-items:stretch;min-height:0!important}
+
+/* Levels guide */
+html body .lvg{margin-top:40px;padding:28px 28px 24px;background:var(--t-card);border:1px solid var(--t-line);border-radius:18px}
+html body .lvg-top{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+html body .lvg-lbl{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--t-champ-d);font-weight:700}
+html body .lvg-h{margin:0;font-size:22px;color:var(--t-ink)}
+html body .lvg-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+html body .lvg-list li{display:grid;grid-template-columns:36px 1fr;column-gap:12px;align-items:center;padding:12px 14px;background:var(--t-bg);border-radius:12px}
+html body .lvg-n{grid-row:span 2;width:36px;height:36px;border-radius:50%;background:var(--t-bur);color:var(--t-cream);display:flex;align-items:center;justify-content:center;font-weight:700}
+html body .lvg-list b{color:var(--t-ink);font-size:15px}
+html body .lvg-list li span:last-child{color:var(--t-muted);font-size:13px;line-height:1.35}
+@media(max-width:900px){html body .lvg-list{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){html body .lvg{padding:22px 16px}html body .lvg-list{grid-template-columns:1fr}}
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2225,7 +2238,7 @@ html body .about-grid{align-items:stretch;min-height:0!important}
           <div class="class-name" data-i18n="cls1.name">Body Movement</div>
           <span class="class-tag" data-i18n="tl.bm.tag">Mondays · Judith</span>
           <ul class="jj-classes">
-            <li><b data-i18n="tl.all">All levels</b><span>20:30 – 21:30</span></li>
+            <li><b data-i18n="tl.all">Level 2 · Intermediate</b><span>20:30 – 21:30</span></li>
           </ul>
           <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
@@ -2236,7 +2249,7 @@ html body .about-grid{align-items:stretch;min-height:0!important}
           <div class="class-name" data-i18n="cls2.name">Pasos &amp; Estilo</div>
           <span class="class-tag" data-i18n="tl.pe.tag">Mondays · Judith</span>
           <ul class="jj-classes">
-            <li><b data-i18n="tl.int">Intermediate</b><span>21:30 – 22:30</span></li>
+            <li><b data-i18n="tl.int">Level 2 · Intermediate</b><span>21:30 – 22:30</span></li>
           </ul>
           <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
@@ -2248,7 +2261,7 @@ html body .about-grid{align-items:stretch;min-height:0!important}
           <span class="class-tag" data-i18n="cljj.tag">JJ · Tuesdays · Judith &amp; Jorge</span>
           <ul class="jj-classes">
             <li><b data-i18n="cljj.l2">Shines · Level 2</b><span>20:30 – 21:30</span></li>
-            <li><b data-i18n="cljj.l3">Partnerwork · Level 3</b><span>21:30 – 22:30</span></li>
+            <li><b data-i18n="cljj.l3">Partnerwork · Level 2–3</b><span>21:30 – 22:30</span></li>
           </ul>
           <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
@@ -2259,7 +2272,7 @@ html body .about-grid{align-items:stretch;min-height:0!important}
           <div class="class-name" data-i18n="cls6.name">Salsa On2 Iniciación</div>
           <span class="class-tag" data-i18n="tl.wed.tag">Wednesdays · Braian &amp; Judith · 20 Jan – 24 Mar</span>
           <ul class="jj-classes">
-            <li><b data-i18n="tl.beg">10-week course</b><span>20:30 – 21:30</span></li>
+            <li><b data-i18n="tl.beg">Level 0 · 10-week course</b><span>20:30 – 21:30</span></li>
           </ul>
           <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
@@ -2270,7 +2283,7 @@ html body .about-grid{align-items:stretch;min-height:0!important}
           <div class="class-name" data-i18n="cls3.name">Fundamentals</div>
           <span class="class-tag" data-i18n="tl.fund.tag">Thursdays · Judith</span>
           <ul class="jj-classes">
-            <li><b data-i18n="tl.fundl">Beginners On2</b><span>19:30 – 20:30</span></li>
+            <li><b data-i18n="tl.fundl">Level 1 · Basic</b><span>19:30 – 20:30</span></li>
           </ul>
           <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="class-cta" data-i18n="cls.cta">Reserve →</a>
         </div>
@@ -2287,6 +2300,18 @@ html body .about-grid{align-items:stretch;min-height:0!important}
         </div>
       </div>
     </div>
+
+    <div class="lvg">
+      <div class="lvg-top"><span class="lvg-lbl" data-i18n="lvg.lbl">Levels</span><h3 class="lvg-h" data-i18n="lvg.h">Find your level</h3></div>
+      <ol class="lvg-list">
+        <li><span class="lvg-n">0</span><b data-i18n="lvg.0">Iniciación</b><span data-i18n="lvg.0c">From zero · Wed course</span></li>
+        <li><span class="lvg-n">1</span><b data-i18n="lvg.1">Basic</b><span data-i18n="lvg.1c">Fundamentals · Thu</span></li>
+        <li><span class="lvg-n">2</span><b data-i18n="lvg.2">Intermediate</b><span data-i18n="lvg.2c">Body Movement, Pasos &amp; Estilo, Shines</span></li>
+        <li><span class="lvg-n">3</span><b data-i18n="lvg.3">Intermediate-Advanced</b><span data-i18n="lvg.3c">Partnerwork (Level 2–3)</span></li>
+        <li><span class="lvg-n">4</span><b data-i18n="lvg.4">Advanced</b><span data-i18n="lvg.4c">Ask us</span></li>
+        <li><span class="lvg-n">5</span><b data-i18n="lvg.5">Professional</b><span data-i18n="lvg.5c">JJ Performance Team</span></li>
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -2297,7 +2322,7 @@ html body .about-grid{align-items:stretch;min-height:0!important}
       <div>
         <p class="lbl" data-i18n="sched.lbl">Weekly Schedule</p>
         <h2 class="hdg" data-i18n="sched.hdg">Every week, on repeat.</h2>
-        <p class="sub" data-i18n="sched.sub">Monday to Thursday — in person in Gràcia, Barcelona.</p>
+        <p class="sub" data-i18n="sched.sub">Monday to Thursday, in person in Gràcia and Sarrià, Barcelona.</p>
       </div>
     </div>
     <div class="week-grid">
@@ -2308,12 +2333,12 @@ html body .about-grid{align-items:stretch;min-height:0!important}
           <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="wk-class beg">
             <span class="wk-name" data-i18n="cal.bm">Body Movement</span>
             <span class="wk-time">20:30 – 21:30</span>
-            <span class="wk-level" data-i18n="lv.all">All levels · beginners welcome</span>
+            <span class="wk-level" data-i18n="lv.all">Level 2 · Intermediate</span>
           </a>
           <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="wk-class ">
             <span class="wk-name" data-i18n="cl.pe">Pasos &amp; Estilo</span>
             <span class="wk-time">21:30 – 22:30</span>
-            <span class="wk-level" data-i18n="lv.int">Intermediate</span>
+            <span class="wk-level" data-i18n="lv.int">Level 2 · Intermediate</span>
           </a>
         </div>
       </div>
@@ -2327,9 +2352,9 @@ html body .about-grid{align-items:stretch;min-height:0!important}
             <span class="wk-level" data-i18n="lv.int2">Intermediate</span>
           </a>
           <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="wk-class">
-            <span class="wk-name" data-i18n="wk.jj3">Partnerwork</span><span class="wk-sub" data-i18n="wk.jjlv3">Level 3</span>
+            <span class="wk-name" data-i18n="wk.jj3">Partnerwork</span><span class="wk-sub" data-i18n="wk.jjlv3">Level 2–3</span>
             <span class="wk-time">21:30 – 22:30</span>
-            <span class="wk-level" data-i18n="lv.adv">Advanced</span>
+            <span class="wk-level" data-i18n="lv.adv">Intermediate / Intermediate-Advanced</span>
           </a>
         </div>
       </div>
@@ -2340,7 +2365,7 @@ html body .about-grid{align-items:stretch;min-height:0!important}
           <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="wk-class beg">
             <span class="wk-name" data-i18n="cl.wed.name">Salsa On2 Iniciación</span>
             <span class="wk-time">20:30 – 21:30</span>
-            <span class="wk-level" data-i18n="lv.wed">From zero · 10-week course</span>
+            <span class="wk-level" data-i18n="lv.wed">Level 0 · from zero</span>
           </a>
         </div>
       </div>
@@ -2351,7 +2376,7 @@ html body .about-grid{align-items:stretch;min-height:0!important}
           <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="wk-class beg">
             <span class="wk-name" data-i18n="cal.fund">Fundamentals</span>
             <span class="wk-time">19:30 – 20:30</span>
-            <span class="wk-level" data-i18n="lv.beg">Beginners On2</span>
+            <span class="wk-level" data-i18n="lv.beg">Level 1 · Basic</span>
           </a>
         </div>
       </div>
@@ -2713,7 +2738,53 @@ const LANG_T = {
     'cls5.desc':'Shines Level 2 at 20:30 and Partnerwork Level 3 at 21:30.',
     'cljj.desc':'Judith &amp; Jorge\'s own program, separate from Cadance. Shines Level 2 at 20:30 and Partnerwork Level 3 at 21:30.',
     'hero.sub': 'Salsa On2 classes in Barcelona, in person and online.',
-    'cls.sub': 'Salsa On2 classes Monday to Thursday, in person in Gràcia and Sarrià. Also available online.'
+    'cls.sub': 'Salsa On2 classes Monday to Thursday, in person in Gràcia and Sarrià. Also available online.',
+    "tl.all": "Level 2 · Intermediate",
+    "tl.int": "Level 2 · Intermediate",
+    "cljj.l3": "Partnerwork · Level 2–3",
+    "tl.beg": "Level 0 · 10-week course",
+    "tl.fundl": "Level 1 · Basic",
+    "lv.all": "Level 2 · Intermediate",
+    "lv.int": "Level 2 · Intermediate",
+    "lv.int2": "Level 2 · Intermediate",
+    "wk.jjlv3": "Level 2–3",
+    "lv.adv": "Intermediate / Intermediate-Advanced",
+    "lv.wed": "Level 0 · from zero · 10-week course",
+    "lv.beg": "Level 1 · Basic",
+    "cl.bm.desc": "Salsa On2 · Level 2 · Intermediate · Torrent de l'Olla 55, Gràcia",
+    "cl.pe.desc": "Salsa On2 · Level 2 · Intermediate · Torrent de l'Olla 55, Gràcia",
+    "cl.fund.desc": "Salsa On2 · Level 1 · Basic · Ferran Puig 28",
+    "cl.jj3": "Partnerwork · Level 2–3",
+    "cl.jj3.desc": "With Judith &amp; Jorge · Level 2–3 · Torrent de l'Olla 55, Gràcia",
+    "cl.wed.desc": "Level 0 · 10-week course from zero · Grow Yoga Studio, Gràcia",
+    "cl.team.desc": "Level 5 · Professional / training · Choreographies for shows &amp; festivals · Torrent de l'Olla 55, Gràcia",
+    "opt.jj3": "Partnerwork Level 2–3 · Judith &amp; Jorge (Tue 21:30)",
+    "opt.fund": "Fundamentals · Level 1 (Thu 19:30)",
+    "cls1.desc": "Isolations, ribcage control, and the full-body expression that makes Salsa On2 feel alive. Level 2, intermediate.",
+    "cls2.desc": "Footwork, turn patterns, and individual styling (arms, timing, presence) that define your voice on the dance floor. Level 2, intermediate.",
+    "cls3.desc": "The foundations of Salsa On2: steps, coordination, turns, arm styling and body movement. Level 1, basic. Good after the Iniciación course, or if you are moving from On1 to On2.",
+    "cls5.desc": "Shines Level 2 at 20:30 and Partnerwork Level 2–3 at 21:30.",
+    "cljj.desc": "Judith &amp; Jorge's own program, separate from Cadance. Shines Level 2 at 20:30 and Partnerwork Level 2–3 at 21:30.",
+    "faq.a1": "No. Start with the Wednesday Iniciación course (Level 0, from zero) or Fundamentals on Thursday (Level 1, basic). Body Movement, Pasos &amp; Estilo and Tuesday Shines are Level 2. Tuesday Partnerwork is Level 2–3. Not sure? Message us and we'll help you choose.",
+    "faq.q0": "What do the levels mean?",
+    "faq.a0": "Level 0: Iniciación, from zero. Level 1: Basic. Level 2: Intermediate. Level 3: Intermediate-Advanced. Level 4: Advanced. Level 5: Professional. Each class shows its level, so you can pick the one that fits you.",
+    "lvg.lbl": "Levels",
+    "lvg.h": "Find your level",
+    "lvg.0": "Iniciación",
+    "lvg.0c": "From zero · Wed course",
+    "lvg.1": "Basic",
+    "lvg.1c": "Fundamentals · Thu",
+    "lvg.2": "Intermediate",
+    "lvg.2c": "Body Movement, Pasos &amp; Estilo, Shines",
+    "lvg.3": "Intermediate-Advanced",
+    "lvg.3c": "Partnerwork (Level 2–3)",
+    "lvg.4": "Advanced",
+    "lvg.4c": "Ask us",
+    "lvg.5": "Professional",
+    "lvg.5c": "JJ Performance Team",
+    "lv.int2": "Intermediate",
+    "lv.wed": "Level 0 · from zero",
+    "sched.sub": "Monday to Thursday, in person in Gràcia and Sarrià, Barcelona."
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -2981,7 +3052,54 @@ const LANG_T = {
     'cls5.desc':'Shines Nivel 2 a las 20:30 y Partnerwork Nivel 3 a las 21:30.',
     'cljj.desc':'El programa de Judith y Jorge, aparte de Cadance. Shines Nivel 2 a las 20:30 y Partnerwork Nivel 3 a las 21:30.',
     'hero.sub': 'Clases de Salsa On2 en Barcelona, presenciales y online.',
-    'cls.sub': 'Clases de Salsa On2 de lunes a jueves, presenciales en Gràcia y Sarrià. También disponibles online.'
+    'cls.sub': 'Clases de Salsa On2 de lunes a jueves, presenciales en Gràcia y Sarrià. También disponibles online.',
+    "tl.all": "Nivel 2 · Intermedio",
+    "tl.int": "Nivel 2 · Intermedio",
+    "cljj.l3": "Partnerwork · Nivel 2–3",
+    "tl.beg": "Nivel 0 · curso de 10 semanas",
+    "tl.fundl": "Nivel 1 · Básico",
+    "lv.all": "Nivel 2 · Intermedio",
+    "lv.int": "Nivel 2 · Intermedio",
+    "lv.int2": "Nivel 2 · Intermedio",
+    "wk.jjlv3": "Nivel 2–3",
+    "lv.adv": "Intermedio / Intermedio-Avanzado",
+    "lv.wed": "Nivel 0 · desde cero · curso de 10 semanas",
+    "lv.beg": "Nivel 1 · Básico",
+    "cl.bm.desc": "Salsa On2 · Nivel 2 · Intermedio · Torrent de l'Olla 55, Gràcia",
+    "cl.pe.desc": "Salsa On2 · Nivel 2 · Intermedio · Torrent de l'Olla 55, Gràcia",
+    "cl.fund.desc": "Salsa On2 · Nivel 1 · Básico · Ferran Puig 28",
+    "cl.jj3": "Partnerwork · Nivel 2–3",
+    "cl.jj3.desc": "Con Judith y Jorge · Nivel 2–3 · Torrent de l'Olla 55, Gràcia",
+    "cl.wed.desc": "Nivel 0 · curso de 10 semanas desde cero · Grow Yoga Studio, Gràcia",
+    "cl.team.desc": "Nivel 5 · Profesional / formación · Coreografías para shows y festivales · Torrent de l'Olla 55, Gràcia",
+    "opt.jj3": "Partnerwork Nivel 2–3 · Judith y Jorge (Mar 21:30)",
+    "opt.fund": "Fundamentos · Nivel 1 (Jue 19:30)",
+    "cls1.desc": "Aislaciones, control de caja torácica y la expresión corporal que hace que la Salsa On2 cobre vida. Nivel 2, intermedio.",
+    "cls2.desc": "Trabajo de pies, patrones de vueltas y estilo individual (brazos, timing, presencia) que definen tu voz en la pista. Nivel 2, intermedio.",
+    "cls3.desc": "Las bases de la Salsa On2: pasos, coordinación, giros, estilo de brazos y movimiento corporal. Nivel 1, básico. Ideal después del curso de Iniciación, o si vienes de On1 y quieres pasar a On2.",
+    "cls5.desc": "Shines Nivel 2 a las 20:30 y Partnerwork Nivel 2–3 a las 21:30.",
+    "cljj.desc": "El programa de Judith y Jorge, aparte de Cadance. Shines Nivel 2 a las 20:30 y Partnerwork Nivel 2–3 a las 21:30.",
+    "faq.a1": "No. Empieza con el curso de Iniciación de los miércoles (Nivel 0, desde cero) o con Fundamentos los jueves (Nivel 1, básico). Body Movement, Pasos y Estilo y Shines de los martes son Nivel 2. Partnerwork de los martes es Nivel 2–3. ¿No sabes cuál elegir? Escríbenos y te ayudamos.",
+    "faq.q0": "¿Qué significan los niveles?",
+    "faq.a0": "Nivel 0: Iniciación, desde cero. Nivel 1: Básico. Nivel 2: Intermedio. Nivel 3: Intermedio-Avanzado. Nivel 4: Avanzado. Nivel 5: Profesional. Cada clase indica su nivel, para que elijas la que mejor te va.",
+    "lvg.lbl": "Niveles",
+    "lvg.h": "Encuentra tu nivel",
+    "lvg.0": "Iniciación",
+    "lvg.0c": "Desde cero · curso del miércoles",
+    "lvg.1": "Básico",
+    "lvg.1c": "Fundamentos · jueves",
+    "lvg.2": "Intermedio",
+    "lvg.2c": "Body Movement, Pasos y Estilo, Shines",
+    "lvg.3": "Intermedio-Avanzado",
+    "lvg.3c": "Partnerwork (Nivel 2–3)",
+    "lvg.4": "Avanzado",
+    "lvg.4c": "Pregúntanos",
+    "lvg.5": "Profesional",
+    "lvg.5c": "JJ Performance Team",
+    "lv.int2": "Intermedio",
+    "lv.wed": "Nivel 0 · desde cero",
+    "wk.jj3": "Partnerwork",
+    "sched.sub": "De lunes a jueves, presencial en Gràcia y Sarrià, Barcelona."
   }
 };
 
@@ -3025,8 +3143,13 @@ function setLang(lang) {
     <div class="faq-list">
 
       <details>
+        <summary><span data-i18n="faq.q0">What do the levels mean?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
+        <p class="faq-body" data-i18n="faq.a0">Level 0: Iniciación, from zero. Level 1: Basic. Level 2: Intermediate. Level 3: Intermediate-Advanced. Level 4: Advanced. Level 5: Professional. Each class shows its level, so you can pick the one that fits you.</p>
+      </details>
+
+      <details>
         <summary><span data-i18n="faq.q1">Do I need dance experience to join?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-        <p class="faq-body" data-i18n="faq.a1">No experience needed. All classes are open to all levels — Judith teaches from first principles, so beginners get a real foundation and experienced dancers get technique they've been missing.</p>
+        <p class="faq-body" data-i18n="faq.a1">No. Start with the Wednesday Iniciación course (Level 0, from zero) or Fundamentals on Thursday (Level 1, basic). Body Movement, Pasos &amp; Estilo and Tuesday Shines are Level 2. Tuesday Partnerwork is Level 2–3. Not sure? Message us and we'll help you choose.</p>
       </details>
 
       <details>
