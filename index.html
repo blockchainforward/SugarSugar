@@ -2176,6 +2176,11 @@ html body .lvg-list b{color:var(--t-ink);font-size:15px}
 html body .lvg-list li span:last-child{color:var(--t-muted);font-size:13px;line-height:1.35}
 @media(max-width:900px){html body .lvg-list{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){html body .lvg{padding:22px 16px}html body .lvg-list{grid-template-columns:1fr}}
+
+/* Team blocks in weekly schedule */
+html body .wk-class.team{border:1px dashed var(--t-champ-d)!important;background:var(--t-card)!important}
+html body .wk-tag{display:inline-block;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:var(--t-cream);background:var(--t-bur);border-radius:999px;padding:2px 8px;margin-bottom:6px}
+html body .wk-where{display:block;font-size:12px;color:var(--t-muted);margin-top:2px}
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2356,12 +2361,25 @@ html body .lvg-list li span:last-child{color:var(--t-muted);font-size:13px;line-
             <span class="wk-time">21:30 – 22:30</span>
             <span class="wk-level" data-i18n="lv.adv">Intermediate / Intermediate-Advanced</span>
           </a>
+          <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="wk-class team">
+            <span class="wk-tag" data-i18n="wk.teamtag">Team</span>
+            <span class="wk-name" data-i18n="wk.jjteam">JJ Performance Team</span>
+            <span class="wk-time"><span data-i18n="wk.from2230">From 22:30</span></span>
+            <span class="wk-level" data-i18n="lv.team5">Level 5 · by audition</span>
+          </a>
         </div>
       </div>
       <div class="wk-day">
         <div class="wk-head" data-i18n="wk.wed">Wednesday</div>
         <div class="wk-loc"><span class="wk-teach" data-i18n="wk.withjb">Braian &amp; Judith</span>Grow Yoga Studio, Gràcia</div>
         <div class="wk-body">
+          <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="wk-class team">
+            <span class="wk-tag" data-i18n="wk.teamtag">Team</span>
+            <span class="wk-name" data-i18n="wk.proteam">Cadance Pro Team</span>
+            <span class="wk-time">18:30 – 20:00</span>
+            <span class="wk-where">Ferran Puig 28</span>
+            <span class="wk-level" data-i18n="lv.aud">By audition</span>
+          </a>
           <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="wk-class beg">
             <span class="wk-name" data-i18n="cl.wed.name">Salsa On2 Iniciación</span>
             <span class="wk-time">20:30 – 21:30</span>
@@ -2378,10 +2396,16 @@ html body .lvg-list li span:last-child{color:var(--t-muted);font-size:13px;line-
             <span class="wk-time">19:30 – 20:30</span>
             <span class="wk-level" data-i18n="lv.beg">Level 1 · Basic</span>
           </a>
+          <a href="https://wa.me/34616918892" target="_blank" rel="noopener" class="wk-class team">
+            <span class="wk-tag" data-i18n="wk.teamtag">Team</span>
+            <span class="wk-name" data-i18n="wk.ladies">Cadance Ladies</span>
+            <span class="wk-time">20:30 – 22:00</span>
+            <span class="wk-level" data-i18n="lv.aud">By audition</span>
+          </a>
         </div>
       </div>
     </div>
-    <p class="wk-key" data-i18n="wk.key">All classes last 1 hour · <i>Burgundy</i> = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp</p>
+    <p class="wk-key" data-i18n="wk.key">Teams are by audition or invitation · Dark header = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp</p>
     <div class="month-dates">
       <p class="lbl" data-i18n="md.lbl">Monthly dates · Jan – Mar 2027</p>
       <p class="md-note" data-i18n="md.note2">Classes are paid by the month, and each month covers four classes of each day. Pick a month to see its class dates:</p>
@@ -2784,7 +2808,15 @@ const LANG_T = {
     "lvg.5c": "JJ Performance Team",
     "lv.int2": "Intermediate",
     "lv.wed": "Level 0 · from zero",
-    "sched.sub": "Monday to Thursday, in person in Gràcia and Sarrià, Barcelona."
+    "sched.sub": "Monday to Thursday, in person in Gràcia and Sarrià, Barcelona.",
+    "wk.teamtag": "Team",
+    "wk.jjteam": "JJ Performance Team",
+    "wk.proteam": "Cadance Pro Team",
+    "wk.ladies": "Cadance Ladies",
+    "wk.from2230": "From 22:30",
+    "lv.team5": "Level 5 · by audition",
+    "lv.aud": "By audition",
+    "wk.key": "Teams are by audition or invitation · Dark header = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp"
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -3099,7 +3131,15 @@ const LANG_T = {
     "lv.int2": "Intermedio",
     "lv.wed": "Nivel 0 · desde cero",
     "wk.jj3": "Partnerwork",
-    "sched.sub": "De lunes a jueves, presencial en Gràcia y Sarrià, Barcelona."
+    "sched.sub": "De lunes a jueves, presencial en Gràcia y Sarrià, Barcelona.",
+    "wk.teamtag": "Equipo",
+    "wk.jjteam": "JJ Performance Team",
+    "wk.proteam": "Cadance Pro Team",
+    "wk.ladies": "Cadance Ladies",
+    "wk.from2230": "Desde las 22:30",
+    "lv.team5": "Nivel 5 · con audición",
+    "lv.aud": "Con audición",
+    "wk.key": "Los equipos son con audición o invitación · Cabecera oscura = JJ con Judith y Jorge · Toca una clase para reservar por WhatsApp"
   }
 };
 
