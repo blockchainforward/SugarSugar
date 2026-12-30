@@ -2181,6 +2181,10 @@ html body .lvg-list li span:last-child{color:var(--t-muted);font-size:13px;line-
 html body .wk-class.team{border:1px dashed var(--t-champ-d)!important;background:var(--t-card)!important}
 html body .wk-tag{display:inline-block;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;color:var(--t-cream);background:var(--t-bur);border-radius:999px;padding:2px 8px;margin-bottom:6px}
 html body .wk-where{display:block;font-size:12px;color:var(--t-muted);margin-top:2px}
+
+/* Natural video: lighter text shade, bottom only */
+html body .class-card::before,html body .card-jjt::before{background:linear-gradient(to top,rgba(41,35,34,.88) 0%,rgba(41,35,34,.62) 30%,rgba(41,35,34,.18) 48%,rgba(41,35,34,0) 58%)!important}
+html body .class-card h3,html body .class-card .class-meta,html body .class-card .class-sub,html body .class-card [class*="tl"],html body .class-card .class-name{text-shadow:0 1px 3px rgba(0,0,0,.55),0 0 14px rgba(0,0,0,.35)}
 </style>
 
 <!-- ═══ NAVIGATION ═══ -->
@@ -2238,7 +2242,7 @@ html body .wk-where{display:block;font-size:12px;color:var(--t-muted);margin-top
     <p class="sub"><span data-i18n="cls.sub">Salsa On2 classes Monday to Thursday, in person in Gràcia and Sarrià. Also available online.</span></p>
     <div class="classes-grid">
       <div class="class-card card-body-mv">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-body-movement-v6.jpg" aria-hidden="true"><source src="videos/class-body-movement-v6.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-body-movement-v7.jpg" aria-hidden="true"><source src="videos/class-body-movement-v7.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls1.name">Body Movement</div>
           <span class="class-tag" data-i18n="tl.bm.tag">Mondays · Judith</span>
@@ -2249,7 +2253,7 @@ html body .wk-where{display:block;font-size:12px;color:var(--t-muted);margin-top
         </div>
       </div>
       <div class="class-card card-pasos">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-fundamentals-v6.jpg" aria-hidden="true"><source src="videos/class-fundamentals-v6.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-fundamentals-v7.jpg" aria-hidden="true"><source src="videos/class-fundamentals-v7.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls2.name">Pasos &amp; Estilo</div>
           <span class="class-tag" data-i18n="tl.pe.tag">Mondays · Judith</span>
@@ -2260,7 +2264,7 @@ html body .wk-where{display:block;font-size:12px;color:var(--t-muted);margin-top
         </div>
       </div>
       <div class="class-card card-jjt">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-jj-v6.jpg" aria-hidden="true"><source src="videos/class-jj-v6.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-jj-v7.jpg" aria-hidden="true"><source src="videos/class-jj-v7.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cljj.name">Shines &amp; Partnerwork</div>
           <span class="class-tag" data-i18n="cljj.tag">JJ · Tuesdays · Judith &amp; Jorge</span>
@@ -2272,7 +2276,7 @@ html body .wk-where{display:block;font-size:12px;color:var(--t-muted);margin-top
         </div>
       </div>
       <div class="class-card card-wed">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-beginners-v6.jpg" aria-hidden="true"><source src="videos/class-beginners-v6.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-beginners-v7.jpg" aria-hidden="true"><source src="videos/class-beginners-v7.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls6.name">Salsa On2 Iniciación</div>
           <span class="class-tag" data-i18n="tl.wed.tag">Wednesdays · Braian &amp; Judith · 20 Jan – 24 Mar</span>
@@ -2283,7 +2287,7 @@ html body .wk-where{display:block;font-size:12px;color:var(--t-muted);margin-top
         </div>
       </div>
       <div class="class-card card-fund">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-pasos-estilo-v6.jpg" aria-hidden="true"><source src="videos/class-pasos-estilo-v6.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-pasos-estilo-v7.jpg" aria-hidden="true"><source src="videos/class-pasos-estilo-v7.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls3.name">Fundamentals</div>
           <span class="class-tag" data-i18n="tl.fund.tag">Thursdays · Judith</span>
@@ -2294,7 +2298,7 @@ html body .wk-where{display:block;font-size:12px;color:var(--t-muted);margin-top
         </div>
       </div>
       <div class="class-card card-private">
-        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-private-v6.jpg" aria-hidden="true"><source src="videos/class-private-v6.mp4" type="video/mp4"></video>
+        <video class="card-vid" muted loop playsinline preload="none" poster="images/poster-private-v7.jpg" aria-hidden="true"><source src="videos/class-private-v7.mp4" type="video/mp4"></video>
         <div class="class-card-body">
           <div class="class-name" data-i18n="cls4.name">Private Lessons</div>
           <span class="class-tag" data-i18n="tl.priv.tag">One-on-one · Judith</span>
@@ -2453,7 +2457,7 @@ html body .wk-where{display:block;font-size:12px;color:var(--t-muted);margin-top
 <section id="booking" class="bk">
   <div class="bk-wrap">
     <div class="bk-media">
-      <video class="card-vid" muted loop playsinline preload="none" poster="images/booking-show-v4.jpg" aria-hidden="true"><source src="videos/booking-show-v4.mp4" type="video/mp4"></video>
+      <video class="card-vid" muted loop playsinline preload="none" poster="images/booking-show-v7.jpg" aria-hidden="true"><source src="videos/booking-show-v7.mp4" type="video/mp4"></video>
       <span class="bk-badge" data-i18n="bk.badge">World Vice Champion · Salsa On2 2024</span>
     </div>
     <div class="bk-body">
