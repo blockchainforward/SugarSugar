@@ -2199,6 +2199,8 @@ html body #contact .contact-grid{grid-template-columns:minmax(0,4fr) minmax(0,6f
 html body .contact-grid>*{min-width:0}
 html body .cinfo-val{overflow-wrap:anywhere}
 html body .contact-grid input,html body .contact-grid select,html body .contact-grid textarea{max-width:100%;box-sizing:border-box}
+
+html body .about-quote{font-style:italic;font-size:1.35rem;line-height:1.4;color:var(--t-champ)!important;margin:0 0 .6rem}
 </style>
 <link href="https://cadance.es/es.html" rel="canonical"/>
 <link href="https://cadance.es/" hreflang="en" rel="alternate"/>
@@ -2380,6 +2382,16 @@ html body .contact-grid input,html body .contact-grid select,html body .contact-
     "de",
     "pt"
    ],
+   "hasOccupation": [
+    {
+     "@type": "Occupation",
+     "name": "Bailarina y profesora de Salsa On2"
+    },
+    {
+     "@type": "Occupation",
+     "name": "Psicóloga"
+    }
+   ],
    "worksFor": {
     "@id": "https://cadance.es/#cadance"
    },
@@ -2429,7 +2441,7 @@ html body .contact-grid input,html body .contact-grid select,html body .contact-
      "name": "Qué significa “On2”?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Salsa On2 (también llamado estilo Nueva York o Mambo) significa que el break principal cae en el tiempo 2 de la música, en lugar del tiempo 1. Se sincroniza más estrechamente con el ritmo de la clave y los patrones de conga, lo que da al baile una sensación distinta — más suave, más musical y profundamente conectado con cómo frasean los instrumentos."
+      "text": "La Salsa On2, también conocida como estilo New York o Mambo, es un estilo de salsa en el que el paso principal (el break) cae en el tiempo 2 de la música. Se desarrolló en Nueva York, sobre todo dentro de las comunidades puertorriqueña y cubana, y tomó forma a partir de la rica cultura de música y baile latinos de la ciudad. Su timing conecta con los ritmos de la clave, las congas y otros instrumentos, y crea una forma única de interpretar la música."
      }
     },
     {
@@ -2718,10 +2730,12 @@ html body .contact-grid input,html body .contact-grid select,html body .contact-
 <div>
 <div class="about-text">
 <p class="lbl" data-i18n="about.lbl">Tu Instructora</p>
+<p class="about-quote" data-i18n="about.quote">“Moverse es sentirse viva.”</p>
 <h2 class="about-hdg">Judith Marie Petri</h2>
-<p class="about-body" data-i18n="about.p1">Judith Marie creció entre Alemania, Grecia, Portugal y América Latina, comenzando ballet y jazz a los cinco años. Completó sus exámenes con la Royal Academy of Dance en Londres y se graduó en danza contemporánea y moderna en Danceworks Berlín en 2017.</p>
-<p class="about-body" data-i18n="about.p2">Se entrenó en salsa, bachata, zouk y tango argentino en Argentina, Brasil y Cuba. En 2024, se convirtió en Vicecampeona Mundial de On2 en el World Salsa Summit en Miami. En 2025 realizó una gira por Europa y Asia junto a Marco Ferrigno de Ansima.</p>
-<p class="about-body" data-i18n="about.p3">Hoy lidera sus propios equipos y enseña internacionalmente, combinando el movimiento afrocubano, la técnica contemporánea y el estilo New York On2 en un método basado en técnica, musicalidad y conciencia corporal.</p>
+<p class="about-body" data-i18n="about.p1">Judith Marie creció entre Alemania, Grecia, Portugal y Latinoamérica, y empezó a bailar ballet y jazz a los cinco años. Completó sus exámenes con la Royal Academy of Dance de Londres y se graduó en Danza Contemporánea y Moderna en Danceworks Berlin en 2017.</p>
+<p class="about-body" data-i18n="about.p2">Con los años se formó en salsa, bachata, zouk y tango argentino en Argentina, Brasil, México y Cuba, y desarrolló una carrera internacional como bailarina, intérprete y profesora de salsa en Estados Unidos y Latinoamérica.</p>
+<p class="about-body" data-i18n="about.p3">En 2024 se convirtió en Subcampeona del Mundo de Salsa On2 Profesional en el World Salsa Summit de Miami. En 2025 vivió en Milán y estuvo de gira por Europa y Asia con la Ansima Company de Marco Ferrigno.</p>
+<p class="about-body" data-i18n="about.p4">Hoy dirige sus propios equipos de baile y enseña y colabora a nivel internacional, combinando el movimiento afrocubano, la técnica contemporánea y el estilo New York On2. Además es psicóloga, y aporta su conocimiento de la conexión entre mente y cuerpo a su forma de entender el baile.</p>
 </div>
 </div>
 </div></section>
@@ -3087,7 +3101,17 @@ const LANG_T = {
     "wk.from2230": "From 22:30",
     "lv.team5": "Level 5 · by audition",
     "lv.aud": "By audition",
-    "wk.key": "Teams are by audition or invitation · Dark header = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp"
+    "wk.key": "Teams are by audition or invitation · Dark header = JJ with Judith &amp; Jorge · Tap a class to reserve on WhatsApp",
+    "about.quote": "“To move is to feel alive.”",
+    "about.p1": "Judith Marie grew up between Germany, Greece, Portugal, and Latin America, beginning her dance journey with ballet and jazz at the age of five. She completed her examinations with the Royal Academy of Dance in London and graduated in Contemporary and Modern Dance from Danceworks Berlin in 2017.",
+    "about.p2": "Over the years, she trained in salsa, bachata, zouk, and Argentine tango across Argentina, Brazil, Mexico and Cuba, developing an international career as a salsa dancer, performer, and teacher throughout the United States and Latin America.",
+    "about.p3": "In 2024, she became World Vice Champion in Professional Salsa On2 at the World Salsa Summit in Miami. In 2025, she was based in Milan and toured Europe and Asia alongside Marco Ferrigno's Ansima Company.",
+    "about.p4": "Today, she leads her own dance teams and teaches and collaborates internationally, blending Afro-Cuban movement, contemporary technique, and New York On2 style. She is also a psychologist, bringing her understanding of the mind-body connection into her approach to dance.",
+    "faq.a2": "Salsa On2, also known as New York style or Mambo, is a style of salsa in which the main break step falls on beat 2 of the music. It developed in New York, particularly within the Puerto Rican and Cuban communities, and was shaped by the city's rich Latin music and dance culture. Its timing connects with the rhythms of the clave, congas and other instruments, creating a distinctive way of interpreting the music.",
+    "faq.a0": "Level 0: Beginner (from zero). Level 1: Basic. Level 2: Intermediate. Level 3: Intermediate–Advanced. Level 4: Advanced. Level 5: Professional.",
+    "lvg.0": "Beginner",
+    "lvg.3": "Intermediate–Advanced",
+    "lv.adv": "Intermediate / Intermediate–Advanced"
   },
   es: {
     'nav.about':'Acerca','nav.classes':'Clases','nav.schedule':'Horario',
@@ -3410,7 +3434,13 @@ const LANG_T = {
     "wk.from2230": "Desde las 22:30",
     "lv.team5": "Nivel 5 · con audición",
     "lv.aud": "Con audición",
-    "wk.key": "Los equipos son con audición o invitación · Cabecera oscura = JJ con Judith y Jorge · Toca una clase para reservar por WhatsApp"
+    "wk.key": "Los equipos son con audición o invitación · Cabecera oscura = JJ con Judith y Jorge · Toca una clase para reservar por WhatsApp",
+    "about.quote": "“Moverse es sentirse viva.”",
+    "about.p1": "Judith Marie creció entre Alemania, Grecia, Portugal y Latinoamérica, y empezó a bailar ballet y jazz a los cinco años. Completó sus exámenes con la Royal Academy of Dance de Londres y se graduó en Danza Contemporánea y Moderna en Danceworks Berlin en 2017.",
+    "about.p2": "Con los años se formó en salsa, bachata, zouk y tango argentino en Argentina, Brasil, México y Cuba, y desarrolló una carrera internacional como bailarina, intérprete y profesora de salsa en Estados Unidos y Latinoamérica.",
+    "about.p3": "En 2024 se convirtió en Subcampeona del Mundo de Salsa On2 Profesional en el World Salsa Summit de Miami. En 2025 vivió en Milán y estuvo de gira por Europa y Asia con la Ansima Company de Marco Ferrigno.",
+    "about.p4": "Hoy dirige sus propios equipos de baile y enseña y colabora a nivel internacional, combinando el movimiento afrocubano, la técnica contemporánea y el estilo New York On2. Además es psicóloga, y aporta su conocimiento de la conexión entre mente y cuerpo a su forma de entender el baile.",
+    "faq.a2": "La Salsa On2, también conocida como estilo New York o Mambo, es un estilo de salsa en el que el paso principal (el break) cae en el tiempo 2 de la música. Se desarrolló en Nueva York, sobre todo dentro de las comunidades puertorriqueña y cubana, y tomó forma a partir de la rica cultura de música y baile latinos de la ciudad. Su timing conecta con los ritmos de la clave, las congas y otros instrumentos, y crea una forma única de interpretar la música."
   }
 };
 
@@ -3461,7 +3491,7 @@ function setLang(lang) {
 </details>
 <details>
 <summary><span data-i18n="faq.q2">Qué significa “On2”?</span><span aria-hidden="true" class="faq-plus">+</span></summary>
-<p class="faq-body" data-i18n="faq.a2">Salsa On2 (también llamado estilo Nueva York o Mambo) significa que el break principal cae en el tiempo 2 de la música, en lugar del tiempo 1. Se sincroniza más estrechamente con el ritmo de la clave y los patrones de conga, lo que da al baile una sensación distinta — más suave, más musical y profundamente conectado con cómo frasean los instrumentos.</p>
+<p class="faq-body" data-i18n="faq.a2">La Salsa On2, también conocida como estilo New York o Mambo, es un estilo de salsa en el que el paso principal (el break) cae en el tiempo 2 de la música. Se desarrolló en Nueva York, sobre todo dentro de las comunidades puertorriqueña y cubana, y tomó forma a partir de la rica cultura de música y baile latinos de la ciudad. Su timing conecta con los ritmos de la clave, las congas y otros instrumentos, y crea una forma única de interpretar la música.</p>
 </details>
 <details>
 <summary><span data-i18n="faq.q3">Cuál es la diferencia entre Movimiento Corporal y Pasos &amp; Estilo?</span><span aria-hidden="true" class="faq-plus">+</span></summary>
