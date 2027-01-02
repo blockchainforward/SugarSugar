@@ -3628,7 +3628,7 @@ const LANG_T = {
   }
 };
 
-function setLang(lang) {
+function setLang(lang, auto) {
   if (!LANG_T[lang]) return;
   document.querySelectorAll('[data-i18n]').forEach(function(el) {
     var k = el.getAttribute('data-i18n');
@@ -3642,10 +3642,22 @@ function setLang(lang) {
   var btn = document.getElementById('btn' + lang.toUpperCase());
   if (btn) btn.classList.add('active');
   document.documentElement.lang = lang;
-  try { localStorage.setItem('cadance-lang', lang); } catch(e) {}
+  if (!auto) { try { localStorage.setItem('cadance-lang', lang); } catch(e) {} }
 }
 (function() {
-  function init() { setLang('es'); }
+  function init() { setLang('es'); return;
+    var s = null;
+    try { s = localStorage.getItem('cadance-lang'); } catch(e) {}
+    if (s === 'es' || s === 'ca') { setLang(s); return; }
+    if (s === 'en') return;
+    // First visit: follow the visitor's phone or browser language
+    var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+    for (var i = 0; i < langs.length; i++) {
+      var l = String(langs[i]).toLowerCase().slice(0, 2);
+      if (l === 'ca' || l === 'es') { setLang(l, true); return; }
+      if (l === 'en') return;
+    }
+  }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
 
