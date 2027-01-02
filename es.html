@@ -3442,7 +3442,14 @@ const LANG_T = {
     "cal.bm": "Movimiento Corporal",
     "faq.a1": "No. Empieza con el curso de Iniciación de los miércoles (Nivel 0, desde cero) o con Fundamentos los jueves (Nivel 1, básico). Movimiento Corporal, Pasos y Estilo y Shines de los martes son Nivel 2. Partnerwork de los martes es Nivel 2–3. ¿No sabes cuál elegir? Escríbenos y te ayudamos.",
     "lvg.2c": "Movimiento Corporal, Pasos y Estilo, Shines",
-    "ft.privacy": "Privacidad"
+    "ft.privacy": "Privacidad",
+    "faq.q1": "¿Necesito experiencia en baile para unirme?",
+    "faq.q2": "¿Qué significa “On2”?",
+    "faq.q3": "¿Cuál es la diferencia entre Movimiento Corporal y Pasos &amp; Estilo?",
+    "faq.q4": "¿Qué ropa debo llevar?",
+    "faq.q5": "¿Cómo reservo mi plaza?",
+    "faq.q6": "¿Puedo unirme si las clases ya han empezado?",
+    "faq.q7": "¿Hay clases privadas?"
   }
 };
 
@@ -3463,7 +3470,8 @@ function setLang(lang) {
   try { localStorage.setItem('cadance-lang', lang); } catch(e) {}
 }
 (function() {
-  setLang('es');
+  function init() { setLang('es'); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
 
 </script>
